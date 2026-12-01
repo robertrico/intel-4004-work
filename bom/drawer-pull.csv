@@ -1,0 +1,17 @@
+value,package,4004_host_interface,8008_sbc,pull_total,counted_in_drawer,date_counted,note
+0.1uF ceramic,radial,19,15,34,,,decoupling both boards
+10k,axial 1/4W,18,9,27,,,
+1k,axial 1/4W,0,14,14,,,4004 board's five 1k come from the ordered half-watt CFR-50JB
+2.2k,axial 1/4W,10,0,10,,,comparator pull-ups
+1M,axial 1/4W,10,0,10,,,comparator hysteresis
+680,axial 1/4W,8,0,8,,,
+47k,axial 1/4W,6,0,6,,,check what these are on the schematic before pulling
+12k,axial 1/4W,4,0,4,,,
+22k,axial 1/4W,2,0,2,,,
+10uF 25V tantalum,radial,0,3,3,,,LM337 in/out/ADJ; positive lead to ground
+3.0k,axial 1/4W,1,0,1,,,reference divider top
+510,axial 1/4W,0,1,1,,,
+47uF 25V electrolytic,radial,1,0,1,0,2026-12-01,not in the drawer and the 33uF on hand is 16 V; 22uF 50V fitted as C3 instead, corner goes 60 us to 28 us
+LED 5mm,through-hole,1,11,12,,,8008: 1 green 2 yellow 8 orange
+10k potentiometer,,1,0,1,,,comparator threshold test only
+16-pin DIP socket cheap,,1,0,1,,,breadboard phase; Mill-Max are for the final board

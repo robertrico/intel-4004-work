@@ -235,7 +235,7 @@ Pass: all four rows, and the supply current never shows the 11 to 22 mA that wou
 
 Add one LM2901 channel with the 3.0k / 10k reference divider, the 10k series resistor, 1M hysteresis and 2.2k pull-up. Bus released (BUS_OE = 0). Pot across 15 V, wiper through 1k to the pin node.
 
-- Sweep up and down slowly. Record the pin voltage at which the comparator output flips each way. Pass: both flips within 0.3 V of the measured reference (about 11.5 V), about 30 mV apart.
+- Sweep up and down slowly. Record the pin voltage at which the comparator output flips each way. Pass: both flips within 0.3 V of the measured reference (about 11.5 V), 10 to 20 mV apart (sim: 12 mV with the 5 V pull-up; the delay adds false hysteresis unless the sweep is under 1 mV/us).
 - Pin at 8.5 V (worst-case 4004 low): output high (host reads 1). Pin at 14.5 V (worst-case high): output low (host reads 0).
 
 ### D3. Host-side square wave through the driver

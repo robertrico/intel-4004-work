@@ -171,7 +171,7 @@ QB        ___________/‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾\_________
 /φ2 (pin 7) ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾\________/‾‾‾‾‾‾‾‾‾‾‾
 ```
 
-Period 1.956 µs at the 50 % crossings. φ1 low in state 00, φ2 low in state 11, one empty state between them each way. At the datasheet's reference points each width and gap reads about 449 ns with a typical CD4504B edge.
+Period 1.956 µs at the 50 % crossings. φ1 low in state 00, φ2 low in state 11, one empty state between them each way. At the datasheet's reference points, lesson 5 (`spice-lessons.md`) puts the width at 469 ns and the gaps at 461 ns with a typical CD4504B edge into 30 pF, 445 and 437 at the worst-case edge; the 449 figure in the table above assumed the datasheet's 50 pF load.
 
 CD4504B mismatch budget [CALC]. On one channel the low pulse starts with a high-to-low transition (tPHL) and ends with a low-to-high one (tPLH), so width = 489 − t_e + (tPLH − tPHL). Across channels the gap tφD1 starts with φ1's rising edge through channel A (tPLH_A) and ends with φ2's falling edge through channel B (tPHL_B), so tφD1 = 489 − t_e − (tPLH_A − tPHL_B): a late φ1 rise shrinks the gap.
 
@@ -191,10 +191,11 @@ The CD4504B specifies tPHL and tPLH identically (140 typ, 280 max, TTL mode, 15 
 4. 74LS74 pins 5 and 9: two 1.02 MHz squares, one lagging the other by a quarter period.
 5. 74LS00 pins 3 and 6: 489 ns low pulses, never low together, 489 ns between the end of one and the start of the other.
 6. CD4504B pins 2 and 4, **both pins, each of the following**, measured the way the datasheet measures, with the probe as the only extra load:
-   - tφPW at the 90 % level: 380 to 480 ns. Expect about 449.
-   - tφD1, 10 % point of φ1 rising to 10 % point of φ2 falling: 400 ns or more. Expect about 449.
-   - tφD2, 10 % point of φ2 rising to 10 % point of φ1 falling: 150 ns or more. Expect about 449.
-   - rise and fall, 10 to 90 %: 50 ns or less.
+   - rise and fall, 10 to 90 %, first: 50 ns or less. Lesson 5 predicts 24 ns typical and 48 ns at the datasheet's worst-case driver into 30 pF, so the worst case has 2 ns of margin; over 40 ns means the pin and wiring capacitance is the next thing to measure.
+   - tφPW at the 90 % level, which for a low-going pulse is 1.5 V: 380 to 480 ns. Lesson 5 predicts 469 typical, 445 worst.
+   - tφD1, 10 % point of φ1 rising to 10 % point of φ2 falling, both at 13.5 V: 400 ns or more. Predicts 461 typical, 437 worst.
+   - tφD2, 10 % point of φ2 rising to 10 % point of φ1 falling, at 13.5 V: 150 ns or more. Predicts 461 typical, 437 worst.
+   - Read width at 1.5 V and gaps at 13.5 V. Swapped, the same pulse reads about 50 ns long (517 ns in the sim).
    - peak: never above 15.3 V. 47 Ω in series at the CD4504B output if there is overshoot.
    Width on each pin separately catches a tPLH/tPHL mismatch on that channel; tφD1 catches channel-to-channel skew.
 7. Leave it running an hour and repeat step 6.

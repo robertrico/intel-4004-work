@@ -1,0 +1,25 @@
+* lesson 4b up shifter, LM2901 TI model
+.include ../models/lm2901.lib
+V1 v15 0 dc 15
+V2 v5 0 dc 5
+V3 vin 0 pulse(0 5 1u 50n 50n 2u 5u)
+R1 vin inp 10k
+R2 v5 ref 10k
+R3 ref 0 10k
+X1 inp ref v15 0 vout LM2901
+R4 v15 vout 4.7k
+C1 vout 0 {CL}
+.param CL=0.1p
+.tran 5n 20u
+.control
+set ngbehavior=psa
+run
+meas tran vmax MAX v(vout)
+meas tran vmin MIN v(vout)
+meas tran trise TRIG v(vout) VAL=1.5 RISE=1 TARG v(vout) VAL=13.5 RISE=1
+meas tran tfall TRIG v(vout) VAL=13.5 FALL=1 TARG v(vout) VAL=1.5 FALL=1
+meas tran tin_rise WHEN v(vin)=2.5 RISE=1
+meas tran tout_fall WHEN v(vout)=7.5 FALL=1
+quit
+.endc
+.end

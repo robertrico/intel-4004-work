@@ -1,0 +1,22 @@
+.include ../models/lm2901.lib
+V1 v15 0 dc 15
+V2 v5 0 dc 5
+V3 vin 0 pwl(0 11 2m 12.2 4m 11)
+R1 vin inn 10k
+
+R2 v15 ref 3.0k
+R3 ref 0 10k
+X1 ref inn v15 0 vout LM2901
+R4 v5 vout 2.2k
+R5 vout ref 1Meg
+.tran 1u 4m
+.control
+set ngbehavior=psa
+run
+meas tran t_fall WHEN v(vout)=2.5 FALL=1
+meas tran t_rise WHEN v(vout)=2.5 RISE=1
+meas tran vin_at_fall FIND v(vin) WHEN v(vout)=2.5 FALL=1
+meas tran vin_at_rise FIND v(vin) WHEN v(vout)=2.5 RISE=1
+quit
+.endc
+.end

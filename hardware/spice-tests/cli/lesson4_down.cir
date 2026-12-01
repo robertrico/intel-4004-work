@@ -1,0 +1,27 @@
+* lesson 4a down shifter, LM2901 TI model
+.include ../models/lm2901.lib
+V1 v15 0 dc 15
+V2 v5 0 dc 5
+V3 vin 0 pulse(0 {VHI} 1u 50n 50n 2u 5u)
+R1 vin inn 10k
+R2 v15 ref 3.0k
+R3 ref 0 10k
+X1 ref inn v15 0 vout LM2901
+R4 v5 vout 2.2k
+R5 vout ref 1Meg
+.param VHI=15
+.tran 10n 20u
+.control
+set ngbehavior=psa
+run
+meas tran vmax MAX v(vout)
+meas tran vmin MIN v(vout)
+meas tran refhi MAX v(ref) from=2u
+meas tran reflo MIN v(ref) from=2u
+meas tran tin_fall WHEN v(vin)=11.54 FALL=1
+meas tran tout_rise WHEN v(vout)=2.5 RISE=1
+meas tran tin_rise WHEN v(vin)=11.54 RISE=2
+meas tran tout_fall WHEN v(vout)=2.5 FALL=1
+quit
+.endc
+.end

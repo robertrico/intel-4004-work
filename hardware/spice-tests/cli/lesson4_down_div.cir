@@ -1,0 +1,28 @@
+* lesson 4a variant: input divided 10k/47k so the LM2901 input stays under Vcc-2V
+.include ../models/lm2901.lib
+V1 v15 0 dc 15
+V2 v5 0 dc 5
+V3 vin 0 pulse(0 15 1u 50n 50n 2u 5u)
+R1 vin inn 10k
+R1b inn 0 47k
+R2 v15 ref 5.6k
+R3 ref 0 10k
+X1 ref inn v15 0 vout LM2901
+R4 v5 vout 2.2k
+R5 vout ref 1Meg
+.tran 10n 20u
+.control
+set ngbehavior=psa
+run
+meas tran vmax MAX v(vout) from=2.5u
+meas tran vmin MIN v(vout) from=2.5u
+meas tran innhi MAX v(inn)
+meas tran refhi MAX v(ref) from=2u
+meas tran reflo MIN v(ref) from=2u
+meas tran tin_rise WHEN v(inn)=9.6 RISE=1
+meas tran tout_fall WHEN v(vout)=2.5 FALL=1
+meas tran tin_fall WHEN v(inn)=9.6 FALL=1
+meas tran tout_rise WHEN v(vout)=2.5 RISE=1
+quit
+.endc
+.end

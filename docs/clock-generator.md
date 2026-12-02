@@ -45,10 +45,10 @@ T = 488.9 ns from the 24.545 MHz can divided by 12 in two stages, neither of whi
 24.545 MHz can (ECLIPTEK EC1125 on the foam; confirm 5 V logic output on the scope)
    │
    ▼
-SN74S163J free-running, QB = ÷4 = 6.136 MHz (163 ns period)       no feedback
+74F163A free-running, QB = ÷4 = 6.136 MHz (163 ns period)       no feedback   (built 2026-12-01 with F163s in both stages instead of the S163 and LS163A below; same pinout, CLK to Q about 10 ns, /CLR setup about 7 ns, so the feedback path is about 32 ns)
    │
    ▼
-DM74LS163AN counting 0, 1, 2 (mod 3): /CLR = NOT(QB), QB out = 2.045 MHz tick   feedback at 163 ns, needs 62 ns max
+74F163A counting 0, 1, 2 (mod 3): /CLR = NOT(QB), QB out = 2.045 MHz tick   feedback at 163 ns, needs 62 ns max with LS163A, about 32 with F163A
    │
    ▼
 DM74LS74AN as a 2-stage Johnson counter: states (QA,QB) 00 → 10 → 11 → 01 → 00
@@ -181,7 +181,7 @@ CD4504B mismatch budget [CALC]. On one channel the low pulse starts with a high-
 | tφD1 ≥ 400: tPLH_A − tPHL_B | ≤ +49 ns | ≤ +9 ns |
 | tφD1 ≤ 550: tPLH_A − tPHL_B | ≥ −101 ns | ≥ −141 ns |
 
-The CD4504B specifies tPHL and tPLH identically (140 typ, 280 max, TTL mode, 15 V, 50 pF) and does not specify channel skew; the measurement below is what proves it for the parts in the sockets. tφD1 depends on tPLH_A − tPHL_B and tφD2 on tPLH_B − tPHL_A. If tφD1 measures short, swapping which CD4504B channel carries which phase exchanges the two terms, moving the offending skew onto tφD2, which has about 300 ns of margin (449 against a 150 ns minimum) instead of 9 to 49 ns. Re-measure both gaps after a swap.
+The CD4504B specifies tPHL and tPLH identically (140 typ, 280 max, TTL mode, 15 V, 50 pF) and does not specify channel skew; the measurement below is what proves it for the parts in the sockets. Measured 2026-12-01 on the breadboard, probe load only: low pulses 470 and 472 ns at mid level against a 489 ns tick, so tPLH − tPHL is about −19 ns on both channels, inside the −69 to +31 band; width at 1.5 V 460 / 464 ns, gaps at 13.5 V 494 and 498 ns, edges 9 to 11 ns into the probe alone. tφD1 depends on tPLH_A − tPHL_B and tφD2 on tPLH_B − tPHL_A. If tφD1 measures short, swapping which CD4504B channel carries which phase exchanges the two terms, moving the offending skew onto tφD2, which has about 300 ns of margin (449 against a 150 ns minimum) instead of 9 to 49 ns. Re-measure both gaps after a swap.
 
 ## Scope checklist, in order
 
@@ -196,7 +196,8 @@ The CD4504B specifies tPHL and tPLH identically (140 typ, 280 max, TTL mode, 15 
    - tφD1, 10 % point of φ1 rising to 10 % point of φ2 falling, both at 13.5 V: 400 ns or more. Predicts 461 typical, 437 worst.
    - tφD2, 10 % point of φ2 rising to 10 % point of φ1 falling, at 13.5 V: 150 ns or more. Predicts 461 typical, 437 worst.
    - Read width at 1.5 V and gaps at 13.5 V. Swapped, the same pulse reads about 50 ns long (517 ns in the sim).
-   - peak: never above 15.3 V. 47 Ω in series at the CD4504B output if there is overshoot.
+   - peak: never above VSS + 0.3 V, **measured against the 4004's own VSS node**, not against a distant ground. The 4004's limits are relative to VSS (datasheet 8-21: VIHC max VSS + 0.3, absolute maximum VSS + 0.5). On the 2026-12-01 breadboard the clock read 0.4 V over its flat against the bench ground and only 0.04 V over against the CD4504B's pin 8 once a 0.1 µF bridged pins 16 and 8 with trimmed leads. Against bench ground the whole chip bounces on its ground lead; the 4004 never sees that if its supply pins share nodes with the CD4504B's. 47 Ω in series at each output stays as cheap insurance; it did not change the peak.
+   - Layout rules from that measurement, for the board: the CD4504B's 100 nF (plus 1 nF when stocked) sits across pins 16 and 8 with no lead length; the 4004's VSS and VDD pins tie to the CD4504B's VDD and VSS nodes locally; ground plane under both. A 0.1 µF on 2 cm leads is about 40 nH, which at the CD4504B's 18 mA/ns is 0.7 V, and that is the ring that was measured before trimming.
    Width on each pin separately catches a tPLH/tPHL mismatch on that channel; tφD1 catches channel-to-channel skew.
 7. Leave it running an hour and repeat step 6.
 

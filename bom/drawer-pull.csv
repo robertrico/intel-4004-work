@@ -15,3 +15,5 @@ value,package,4004_host_interface,8008_sbc,pull_total,counted_in_drawer,date_cou
 LED 5mm,through-hole,1,11,12,,,8008: 1 green 2 yellow 8 orange
 10k potentiometer,,1,0,1,,,comparator threshold test only
 16-pin DIP socket cheap,,1,0,1,,,breadboard phase; Mill-Max are for the final board
+1nF 50V ceramic,radial,0,0,0,0,2026-12-01,none in the drawer and never were; next order 100 pcs for high-frequency decoupling beside each 0.1uF
+10nF 50V ceramic,radial,0,0,0,0,2026-12-01,same; one 0.01uF came with the 8008 order and is spoken for

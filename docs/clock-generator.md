@@ -186,8 +186,8 @@ The CD4504B specifies tPHL and tPLH identically (140 typ, 280 max, TTL mode, 15 
 ## Scope checklist, in order
 
 1. Can pin 8: 24.5 MHz, 5 V swing. If the breadboard cannot show it clean, shorten the wire to the S163 or move the can next to it.
-2. S163 pin 13: 6.136 MHz square, 50 % duty.
-3. LS163A pin 13: 2.045 MHz, high 163 ns, low 326 ns. If it shows 383 kHz (÷16) the clear is not reaching pin 1; if 3.07 MHz (÷2) the clear is stuck low.
+2. First 74F163A (was S163) pin 13: 6.136 MHz square, 50 % duty.
+3. Second 74F163A (was LS163A) pin 13: 2.045 MHz, high 163 ns, low 326 ns. If it shows 383 kHz (÷16) the clear is not reaching pin 1; if 3.07 MHz (÷2) the clear is stuck low.
 4. 74LS74 pins 5 and 9: two 1.02 MHz squares, one lagging the other by a quarter period.
 5. 74LS00 pins 3 and 6: 489 ns low pulses, never low together, 489 ns between the end of one and the start of the other.
 6. CD4504B pins 2 and 4, **both pins, each of the following**, measured the way the datasheet measures, with the probe as the only extra load:
@@ -197,9 +197,9 @@ The CD4504B specifies tPHL and tPLH identically (140 typ, 280 max, TTL mode, 15 
    - tφD2, 10 % point of φ2 rising to 10 % point of φ1 falling, at 13.5 V: 150 ns or more. Predicts 461 typical, 437 worst.
    - Read width at 1.5 V and gaps at 13.5 V. Swapped, the same pulse reads about 50 ns long (517 ns in the sim).
    - peak: never above VSS + 0.3 V, **measured against the 4004's own VSS node**, not against a distant ground. The 4004's limits are relative to VSS (datasheet 8-21: VIHC max VSS + 0.3, absolute maximum VSS + 0.5). On the 2026-12-01 breadboard the clock read 0.4 V over its flat against the bench ground and only 0.04 V over against the CD4504B's pin 8 once a 0.1 µF bridged pins 16 and 8 with trimmed leads. Against bench ground the whole chip bounces on its ground lead; the 4004 never sees that if its supply pins share nodes with the CD4504B's. 47 Ω in series at each output stays as cheap insurance; it did not change the peak.
-   - Layout rules from that measurement, for the board: the CD4504B's 100 nF (plus 1 nF when stocked) sits across pins 16 and 8 with no lead length; the 4004's VSS and VDD pins tie to the CD4504B's VDD and VSS nodes locally; ground plane under both. A 0.1 µF on 2 cm leads is about 40 nH, which at the CD4504B's 18 mA/ns is 0.7 V, and that is the ring that was measured before trimming.
+   - Layout rules from that measurement, for the board: the CD4504B's 100 nF (plus 1 nF when stocked) goes from pin 16 to the ground plane on leads cut to the hole spacing, with pin 8 tied to the same plane right beside the chip; the 4004's VSS and VDD pins tie to the CD4504B's VDD and VSS nodes locally; ground plane under both. A 0.1 µF on 2 cm leads is about 40 nH, which at the CD4504B's 18 mA/ns is 0.7 V, and that is the ring that was measured before trimming.
    Width on each pin separately catches a tPLH/tPHL mismatch on that channel; tφD1 catches channel-to-channel skew.
-7. Leave it running an hour and repeat step 6.
+7. On the soldered module, repeat step 6 at the header. Done 2026-12-08 (M6); the hour run was dropped. Still to do: the peak shot at the 4004 socket, against its VSS pin, once the cable exists.
 
 ## Power-up order with a chip in the socket
 

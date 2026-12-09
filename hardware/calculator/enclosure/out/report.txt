@@ -1,0 +1,8 @@
+case footprint      135.8 x 167.7 mm
+body height (deck)  27.6 mm
+hood front / back   35.6 / 47.5 mm above the table
+logic PCB           125.0 x 105.8 mm
+power PCB           125.0 x 52.5 mm
+LCD low point       z=21.4; tallest power part z=18.6; gap 2.8 mm
+height stack: floor 2.0 + standoff 5.0 + PCB 1.6 + under-keypad 8.5 + keypad pins 2.5 + keypad module 8.0 - faceplate above deck 0.0 = 27.6
+fit check: clean

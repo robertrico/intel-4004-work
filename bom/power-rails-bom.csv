@@ -1,0 +1,24 @@
+Reference,Quantity,MPN,Manufacturer,Description
+PS1,2,NSD15-12D15,MEAN WELL,DC/DC 12V in +/-15V 0.5A 15W non-isolated SIP
+U2,3,TSR 2-2450N,TRACO Power,5V 2A switching regulator SIP-3
+HS1,3,577202B00000G,Aavid,TO-220 clip-on heatsink for LM337
+R1,10,MFR-25FBF52-120R,Yageo,120 ohm 1% 1/4W LM337 ADJ-OUT
+R2,10,MFR-25FBF52-845R,Yageo,845 ohm 1% 1/4W LM337 ADJ-GND for -10.05 V
+C1,3,EEU-FR1E471,Panasonic,470uF 25V electrolytic 12V input bulk
+C2,25,860020672010,Wurth Elektronik,10uF 50V electrolytic LM337 in/out/ADJ
+C3,10,EEU-FR1C101,Panasonic,100uF 16V electrolytic 5V output
+F1,3,RXEF185,Littelfuse,PTC 1.85A hold 72V
+D1,3,1N5822-TP,MCC,Schottky 3A 40V reverse polarity
+D2,5,1N4741A,onsemi,11V 1W zener -10V rail clamp
+D4,5,1N4734A,onsemi,5.6V 1W zener 5V rail clamp
+C4,100,K104K15X7RF5TL2,Vishay,0.1uF 50V X7R radial module and regulator decoupling
+F2,3,MF-R110,Bourns,PTC 1.1A hold for the 4004 power board 5V input (replaces MF-R025)
+R4,10,MFR50SFTE52-680R,YAGEO,680 ohm 1/2W clock pull-down to -10V
+Y1,4,ECS-2100AX-200,ECS Inc,20 MHz 5V oscillator can for the 22V10 clock (2 calcs + 2 spare)
+R5,10,MFR-25FBF52-33R,YAGEO,33 ohm series at oscillator output to 22V10 pin 1
+J1,3,PJ-102AH,CUI Devices,Barrel jack 5.5x2.1mm 5A right angle THT (KiCad BarrelJack_CUI_PJ-102AH_Horizontal)
+AD1,1,GST25U12-P1J,MEAN WELL,12V 2.08A wall adapter 5.5x2.1 center-positive for the finished calculator (Perry)
+U11,3,CD74HCT175E,Texas Instruments,Quad D flip-flop: keypad row latch from 4289 I/O bus (2 + 1 spare)
+U12,3,SN74HCT04N,Texas Instruments,Hex inverter: power-on reset into 1N5819 + 10k crossing (2 + 1 spare)
+U13,3,CD4049UBE,Texas Instruments,Hex inverting buffer: 4002 output ports to LCD (1 per calc + 1 spare)
+D5,10,1N5819_R2_00001,Panjit,Schottky 40V 1A DO-41: RESET crossing 74HCT04 to MOS (10 for the qty-10 price break)

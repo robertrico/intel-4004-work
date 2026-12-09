@@ -49,3 +49,10 @@ fp-info-cache
 # SPICE / LTspice leftovers
 *.raw
 *.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Enclosure hole map (generated, referenced by docs)
+!hardware/calculator/enclosure/out/*.csv

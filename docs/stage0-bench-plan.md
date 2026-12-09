@@ -1,5 +1,7 @@
 # Stage 0 bench plan: prove the board with an empty socket
 
+> **Status 2026-12-09: not being run.** This plan is for the harness board, and the 3.3 V bench harness was abandoned on 2026-12-09; the HP board is the 4004 test rig (`hp-board-reverse-engineering.md`) and the calculator is the main build (`calculator-design.md`). Parts A1–A11 and B3 were measured and stay valid as records (`bench-measurements.md`). The empty-socket method carries over to the calculator's first power-up.
+
 Purpose: before a 4004 touches this board, show with a multimeter that every rail, every clamp and every level-shifting stage does exactly what the datasheets say, under load, at the limits, and when things go wrong. Every test has a pass criterion. Write the measured numbers down in the table at the end. A test that is "probably fine" has not passed.
 
 Equipment: bench supply with adjustable current limit, multimeter (DC volts, DC current to 200 mA, ohms), the ten 1k 1/2 W resistors from the order (dummy loads, 15 mA each at 15 V), a 10k potentiometer, a USB 5 V source, wrist strap and mat.

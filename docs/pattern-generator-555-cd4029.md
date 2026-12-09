@@ -1,5 +1,7 @@
 # 0 / 15 V pattern generator: NE555 + CD4029B
 
+> **Status 2026-12-09: not needed.** It stood in for the 4004 on the harness's receive side, and the 3.3 V bench harness was abandoned on 2026-12-09; the HP board is the 4004 test rig (`hp-board-reverse-engineering.md`) and the calculator is the main build (`calculator-design.md`).
+
 A "fake 4004" for the bench: four lines counting 0 to 15 at real 0 / 15 V levels, with rail-to-rail CMOS edges and no overshoot. Built entirely from the shelf. Replaces the DDS generator for Part D step D4 of `stage0-bench-plan.md`, and can be built before the Mouser parts arrive.
 
 Sources: TI CD4029B datasheet SCHS034C (`datasheets/CD4029B-TI-SCHS034C.pdf`) [DS]; NE555 standard pinout and astable formula. [CALC] is my arithmetic.

@@ -1,5 +1,7 @@
 # 4004 clock generator in TTL
 
+> **Status 2026-12-09: built and measured, bench only.** The perfboard module (two 74F163A, 74LS74, LS00, CD4504B at 0 / 15 V) passed its acceptance on 2026-12-08 (`bench-measurements.md` M6). The calculator does not use it: a 20 MHz can into an ATF22V10 times the phases and TP0606 stages swing them +5 / −10 V (`calculator-design.md`). The timing analysis here still applies.
+
 Two-phase non-overlapping clock for the 4004, built from parts on the shelf, to be understood on the scope before any host logic exists. The host (FPGA or Pico) takes this job over later; until then this board is the clock.
 
 Sources: Intel 4004 datasheet pp. 8-21 to 8-23 [DS]; TI SDLS060 (SN74LS163A, SN74S163) [DS]; TI SDLS025D (SN74LS00, SN74S00) [DS]; TI SCHS069D (CD4504B) [DS]. [CALC] is my arithmetic, [FIG] a reading of a figure.

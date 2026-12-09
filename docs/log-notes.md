@@ -56,3 +56,13 @@ Raw material for bytehamr entries. Internal. Each note: what was tried, measured
 - Decision: today's set is the module's acceptance. The hour run is dropped.
 - A short-ground probe point needs a probe-tip socket (or a coil of bare wire round the probe barrel soldered to the plane) next to each phase. Wanted before the far-end shot at the 4004 socket.
 - Clamp option if wanted: small-signal Schottky (BAT54, BAT85, BAT42/43, 7 to 10 pF) from each clock line to the 4004's VSS at the socket, anode on the clock. Behind the 47 ohm it holds near VSS + 0.3 to 0.4 V. Not a 1N5817: about 110 pF pushes the worst-case edge past 50 ns. Not decided, nothing ordered.
+
+## 2026-12-09, harness dropped, calculator designed on paper
+
+- The 3.3 V FPGA harness (0 / 15 V, CD4504B, TP0606/BS170, LM2901) will not be finished. The HP board is the test rig now; with only its 4004 fitted SYNC already ticks. Freed harness parts go to the calculator: 74AHCT541 x2, TP0606 x6, BS170 x10, CD4504BE x2, LM2901N x3, LM319N.
+- Calculator decided: Intel's +5 / -10 V, 4289 + modern EPROM (4008/4009 dropped, the 4009 is near unobtainable), 2 x 4002, 22V10 clock from a 20 MHz can driving TP0606 + 680 ohm stages, keypad on the 4289 port, HD44780 LCD from the 4002 ports through a CD4049. Two identical builds, one for Perry, one for me, if both 4004s work.
+- No level shifting on the bus at all. The 4289 and 4002 are the level shifters by design (GND at 0 V, VSS at +5). Crossings only at the edges: RESET (74HCT04, 1N5819, 10k to -10 V), the clocks (TP0606), LCD (CD4049).
+- Power: 12 V wall adapter, TSR 2-2450N for +5, a Mean Well NSD15-12D15 -15 V output into an LM337 for -10.05 V. The NSD needs 20 mA on its unused +15 V output (680 ohm dummy load) and only survives a short for 60 s. Its datasheet drawing is a bottom view: my first footprint was mirrored; the vendor footprint caught it.
+- DigiKey cart $121.55, not placed until the KiCad layout is done. The NSD15 is non-cancellable and DigiKey had 10; the cart has 2; decided against a third as a spare.
+- 4002 count: 6 with the eBay pair. 4289: about $50 each, sourcing myself.
+

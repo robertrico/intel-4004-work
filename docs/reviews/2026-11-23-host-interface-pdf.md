@@ -1,5 +1,7 @@
 # Review of "Intel 4004 host interface" (4004Schematic.pdf), parts on hand only
 
+> **Status 2026-12-09:** review of the abandoned harness schematic. Kept as a record.
+
 Constraint: build only from what is already here. Mouser order of 2026-11-13 (BS170 x10, TP0606 x6, CD4504B x2, SN74AHCT541N x2, LM2901N x3, LM319N x1, TMR 1-0513, zeners, caps, sockets) plus the shelf (74LS/74S/7400 logic, 74HC14, CD4049AE, 7406/7407, LM339, 9602, cans, resistors, 10 uF tantalums).
 
 ## Verdict

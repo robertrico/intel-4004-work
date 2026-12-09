@@ -1,5 +1,7 @@
 # PMOS level shifting notes: RetroShield 8008 and 4004 vs. a 3.3 V ECP5
 
+> **Status 2026-12-09: reference.** Written for the 0 / 15 V harness, which is abandoned. Section 2.4 (the 4004's DC and AC limits in both rail conventions) is still the datasheet authority for every board. The calculator runs on +5 / −10 V and does no bus shifting; its crossings are listed in `calculator-design.md`.
+
 Project started inside a RetroShield study checkout and moved out on 2026-11-13. Paths such as `docs/k4004/...`, `hardware/...` and `docs/k8008/...` cited below are relative to `../retroshield-hw`; `bom/`, `datasheets/` and `reference/` are relative to this project.
 
 Purpose: understand how the RetroShield boards in this repo interface a real

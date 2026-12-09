@@ -40,7 +40,7 @@ the owner's HP exerciser has a +5 V test point and the Pro-Log board has +V / �
 He does not shift the 4004 bus at all. The 4289 and 4265 do that job by design, and everything else crosses at the edges with a resistor and a clamp:
 
 - **TTL into a MOS input (RESET, TEST).** 74HCT04 output, series Schottky (1N5819) to the MOS net, 10 k from the net to −10 V. TTL low pulls the net up to about 0.3 V (a MOS logic 0, since 0 V is near VSS); TTL high lets the diode block and the 10 k pulls the net to −10 V (MOS logic 1). The TEST input uses a 2N3906 PNP with 5.1 k to −10 V for the same purpose, driven from a CD4049. This is the Intel resistor-to-VDD trick with a diode added so the TTL side is never pulled negative.
-- **MOS output into TTL (4002 output ports for LEDs and serial).** 4002 OUT pin with 10 k to −10 V, straight into a CD4049 input at 5 V. The 4049's input protection diode to ground clamps the negative excursion; the 10 k limits the clamp current to about 1 mA. Cheap, period-correct, and a known abuse of the protection diode that CD4049 datasheets tolerate.
+- **MOS output into TTL (4002 output ports for LEDs and serial).** 4002 OUT pin straight into a CD4049 input at 5 V, no resistor (checked on sheet 4 of `schematic-normal-v0.23.pdf` 2026-12-09; an earlier version of this note said 10 k to −10 V, which is wrong). The 4049's input protection diode to ground clamps the negative excursion; the 4002's own weak pull toward VDD limits the clamp current. Cheap, period-correct, and a known abuse of the protection diode.
 - **RESET.** 4201 RST_OUT drives the MOS RESET net directly, with a 1N5819 from the 74HCT04 TTL reset so an external TTL reset can also assert it. Note on the sheet: the 0.1 µF decoupling at the 4201 is critical, "without it, reset line will ring like a bell".
 
 ## The 4201 clock generator
@@ -93,6 +93,8 @@ RAM-less board 155 mA, two 4002 221 mA, six 4002 353 mA. All of that is on the �
 2. **The calculator's parts list is Baker's parts list minus the expansion.** 4004, 4201 (or a clock substitute), 4289 or 4008/4009, one EPROM, two to four 4002, 4265 or 4001-style ports for the keypad and display, two DC/DC modules for −10 V, a 74HCT04, a CD4049, a few Schottkies. His gerbers and schematic are a working reference, MIT licensed.
 3. **The clock board we are building is bench-only as drawn.** Its timing section (24.545 MHz, S163, LS163A, LS74, LS00) carries over to either machine. Its level stage (CD4504 at 0 / 15 V) does not carry to a +5 / −10 machine. For that machine: a real 4201, or a driver that swings +5 to −10 from TTL timing, which is the drive-side problem from `pmos-level-shifting-notes.md` section 2.6 again (P-channel FET from +5 with a pull-down to −10, or a push-pull pair). Not designed.
 4. **Reset and TEST crossing** for the +5 / −10 machine: copy Baker's Schottky-and-10 k pattern. It is two parts per line and it is what the firmware expects.
+
+**Update 2026-12-09.** Point 1: the bench harness is abandoned; the HP board, already on +5 / −10 V, is the test rig. Point 2: the calculator dropped the 4201 (none on hand), 4265 and 4008/4009: it is 4004 + 4289 + EPROM + 2 × 4002, keypad on the 4289 port, LCD on the 4002 ports. Point 3: the +5 / −10 V clock driver is now a 20 MHz can into an ATF22V10 with TP0606 + 680 Ω stages, drawn on paper, not built. Point 4 stands. Full state in `calculator-design.md`.
 
 ## Questions for the boards' owner that this raises
 

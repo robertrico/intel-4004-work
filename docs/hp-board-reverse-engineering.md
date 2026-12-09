@@ -1,5 +1,20 @@
 # HP MCS-4 Exerciser COS-2: reverse engineering plan
 
+## Status, 2026-12-09
+
+The static plan below is done and the board is powered. Since 2026-12-09 it is the project's 4004 test rig; the 3.3 V FPGA harness is abandoned.
+
+- Rails from two bench supply channels, common = board GND: VSS +4.99 V, VDD −10.01 V at the 4004 socket. M11 closed: GND is 0 V.
+- Clock is HP's own (9602 one-shots, a transistor push-pull stage per phase). Gaps come out short of the datasheet minimums, probably aged 9602 timing capacitors; the resting clock sits up to 0.4 V above VSS for about 120 ns after the other phase rises. Scope captures on the scope machine, prefix `2026-12-08_hp-board-`.
+- 4004 alone fitted: SYNC toggles at 91.42 kHz (10.94 µs, 8 clocks of about 1.37 µs). Board draws 0.11 A with the 4004 in.
+- Next: fit the 4001, then a logic analyzer on D0–D3; read out the 4001's ROM and disassemble it. Do not claim the system runs until ROM and RAM are proven.
+
+### Watching the bus: levels and the receiver
+
+- On a scope, ground clip on board GND: highs about +5 V, lows between −1.5 and −10 V (−7 to −1.5 V at the datasheet's 0.5 mA load; deeper unloaded). Negative logic: a 1 is the negative level.
+- Goal: shift D0–D3 (then SYNC, CM-ROM, CM-RAM) into a 5 V IC, part not picked, for a clean TTL read to analyze. A modern logic analyzer or MCU input cannot take the negative swing. Not designed yet; receive only, one direction.
+- **Do not clamp the bus itself.** A diode or CD4049 input straight on a DATA line holds the low near −0.6 V, and the 4004 needs −0.5 V or lower (VIL max, VSS − 5.5 V) to read a 1, so the clamp breaks the board being watched. Put a series resistor (22 k to 47 k) at each test point first, then the clamp or the CD4049 input on the far side. Output is inverted.
+
 the boards' owner has no documentation for this board. The board is the only source. Goal: a complete schematic and a parts list with every part identified, before any power. All work power off, with a multimeter, a magnifier and good light. Same method afterwards for the Pro-Log card.
 
 ## 0. Record before touching

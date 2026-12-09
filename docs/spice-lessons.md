@@ -1,5 +1,7 @@
 # SPICE lessons (KiCad simulator)
 
+> **Status 2026-12-09:** the power sheet simulated here is the harness's 0 / 15 V sheet; the harness is abandoned. The lessons and the ngspice method stand. The calculator's power sheet (`hardware/calculator/power.kicad_sch`) has not been simulated.
+
 Self-taught sequence. Tool: KiCad 10's built-in simulator (ngspice). LTspice was tried first on 2026-11-25 and dropped: the Mac build is the Windows program under CrossOver, menus render as "...", batch mode hangs on a Z: path, and the input state got stuck. KiCad is already the schematic tool here, so the simulator lives where the drawings live.
 
 Scratch project: `hardware/spice-tests/` (root sheet holds lessons 1 and 2, sub-sheet `power` holds lesson 3) (not the host-interface project; that one has parts with no SPICE models and the simulator runs the whole hierarchy).

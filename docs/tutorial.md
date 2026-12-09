@@ -1,5 +1,7 @@
 # Running a real Intel 4004 from a 3.3 V host: step by step
 
+> **Superseded 2026-12-09.** The 3.3 V host harness this walkthrough builds is abandoned. The HP board is the 4004 test rig (`hp-board-reverse-engineering.md`) and the calculator runs on Intel's +5 / −10 V rails (`calculator-design.md`). Kept for the safety reasoning and the empty-socket method, which still apply.
+
 This is the walkthrough for the project. It assumes the parts in `../bom/pmos-4004-bom.csv` are on the bench, a bench power supply with an adjustable current limit, a multimeter, breadboards, and a host that can generate two clock phases at a few hundred kilohertz (an ECP5 FPGA or a Pico 2 using PIO). The reasoning behind every number is in `pmos-level-shifting-notes.md`; this document only tells you what to do and in what order. Section references like "notes 2.7" point there.
 
 The order of the steps is the safety plan. Nothing with a 4004 in it happens until everything without a 4004 in it has passed.

@@ -235,11 +235,15 @@ CMPA:   SRC     P0              ; 0C1 21
 ; 0C9: end of pass. Status character 0 of chip 1 alternates 0 / 1 each
 ; pass (seen), so the two exits alternate. Board wiring (traced):
 ; U7 = chip 0. O3 -> 4.7k -> Q10 (PNP) -> status lamp. O0 -> 10k -> Q8 ->
-; Q9 -> TEST. S.PASS/CON switch on Q8's base via 8.3k: S.PASS pad = +5 V,
-; CON pad = O3 (measured). Exit A writes 1000: lamp on. With the site
-; open, O0 = 0 keeps TEST = 0 and 0D3 falls through (captured). The
-; resistor model predicts the O3 throw would spin 0D3 instead, which
-; contradicts the CON label; not yet tested on the bench.
+; Q9 -> TEST. Empty S.PASS/CON switch site on Q8's base via 8.3k: the
+; pad by the S.PASS label is +5 V, the pad by CON is O3 (measured).
+; Exit A writes 1000: lamp on until WALK rewrites the port 541 cycles
+; (5.9 ms) later. With the middle pad open or on +5 V, O0 = 0 keeps
+; TEST = 0 and 0D3 falls through (captured). With the middle pad on O3,
+; O3 pulls Q8 on, Q9 off, TEST = 1, and 0D3 spins with the lamp lit:
+; single pass. A bat-handle toggle connects its common to the terminal
+; opposite the lever, so lever toward S.PASS = middle to O3. Inferred,
+; not yet tested on the bench.
 ; ---------------------------------------------------------------------
         SRC     P5              ; 0C9 2B
         RD0                     ; 0CA EC    seen: 0, 1, 0, 1 ...

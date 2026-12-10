@@ -10,7 +10,7 @@ The order of the steps is the safety plan. Nothing with a 4004 in it happens unt
 
 Two boards were photographed by the boards' owner. Everything below about them is read from the photographs and should be confirmed with the boards in hand.
 
-**HP MCS-4 Exerciser, COS-2.** A white ceramic C4004 (date code F6015), a P4001-0009 mask ROM, two P4002-1 RAMs, three 9602 dual one-shots (the clock generator), a reset push button, and labelled test points along the edge: DATA 0 to 3, CM-RAM 0 to 3, CM-ROM, TEST, SYNC, CLOCK φ1 and φ2, +5V, S.PASS, COM. It is a complete, self-clocked MCS-4 system built to exercise a 4004. The 4004 appears to sit in a socket.
+**HP MCS-4 Exerciser, COS-2.** A white ceramic C4004 (date code F6015), a P4001-0009 mask ROM, two P4002-1 RAMs, three 9602 dual one-shots (the clock generator), a reset push button, and labelled test points along the edge: DATA 0 to 3, CM-RAM 0 to 3, CM-ROM, TEST, SYNC, CLOCK φ1 and φ2, +5V, S.PASS, CON. It is a complete, self-clocked MCS-4 system built to exercise a 4004. The 4004 appears to sit in a socket.
 
 **Pro-Log PWM 100674XA.** A white ceramic C4004 (N0166), a C4008 and C4009 (the standard-memory interface pair, gold lids), four C1702A EPROMs in sockets with handwritten labels, two P4002-1 RAMs, 7404 and 7416 TTL, Motorola MC145xx CMOS near a crystal can, and three power posts marked +V, -V and GND. Also a complete system, with program memory in EPROM. The 4004 appears socketed.
 

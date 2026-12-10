@@ -62,7 +62,7 @@ Pin 1 = 20 MHz clock. 5 registered macrocells for the mod-31 counter, 2 register
 - −10 V: Mean Well NSD15-12D15 −15 V output → LM337 (120 Ω ADJ–OUT, 845 Ω ADJ–GND → −10.05 V) → 10 µF caps (+ lead to GND), 11 V 1N4741A clamp.
 - NSD15 datasheet requires 0.02–0.5 A load per output: the unused +15 V gets a 680 Ω 1/2 W resistor (R6). Short-circuit rating 60 s.
 - NSD15 pins: 1 +VIN, 2 −VIN, 4 CONTROL (open = on), 5 +VOUT, 6 COM, 7 −VOUT, 8 TRIM. 50.8 × 38.1 × 9.82 mm.
-- Expected −10 V load ≈ 140–190 mA (4004, 4289, 2 × 4002, clock pull-downs).
+- Expected −10 V load ≈ 140–190 mA (4004, 4289, 2 × 4002, clock pull-downs). Measured on the HP board with 4004 + 4001 + 2 × 4002 and its own clock stages: −10 V 0.16 A (2026-12-09), inside the estimate.
 - Polyfuse lesson: the old MF-R025 on the 4004 power board dropped volts (1–3 Ω); MF-R110 (0.10–0.27 Ω) replaces it.
 
 Schematic: `hardware/calculator/power.kicad_sch` (sheet of `4004-calculator.kicad_sch`). ERC clean when drawn. Refs J1 J2 F1 D1 D2 D4 C1 C2 C3 C5–C10 U1 U2 PS1 R1 R2 R6, MPNs in properties. LM337 pins 1 ADJ / 2 IN / 3 OUT. J2 is a bench 12 V header.

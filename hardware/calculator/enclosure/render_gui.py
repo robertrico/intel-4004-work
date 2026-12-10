@@ -20,7 +20,7 @@ def go():
     v = Gui.ActiveDocument.ActiveView
     for o in doc.Objects:
         key = o.Name.replace("ghost_", "")
-        o.ViewObject.ShapeColor = COLORS.get(key, (0.6, 0.6, 0.6))
+        o.ViewObject.ShapeColor = COLORS.get(key, (0.25, 0.25, 0.3) if key.startswith("pwr_") else (0.6, 0.6, 0.6))
         o.ViewObject.LineColor = (0.2, 0.2, 0.2)
         o.ViewObject.LineWidth = 1.0
         if o.Name == "window":

@@ -85,7 +85,7 @@ Status lamp driver, from Rico's own trace (2026-12-09). The indicator is a small
 
 TEST net: 4004 pin 10, Q9's collector and the TEST / U4-10 edge pin, nothing else on the board (no pull-down resistor found). Q9 only pulls TEST to +5 V (logic 0). Yet the captures took both JCN T1 at 045 and JCN T0 at 04B, so TEST did read 1 while Q9 was off with the edge pin unconnected: something pulls it toward −10 V, probably inside the 4004 or a leakage path. Check: scope the TEST edge pin while running. Do not tie the TEST pin straight to −10 V while the board runs: when Q9 is on it shorts +5 V to −10 V through Q9; use 10 k or more.
 
-The lamp is incandescent: 6 Ω both ways, no diode drop. **Fault found: a gap in the lamp's trace leaves it out of circuit.** Q10 lights the lamp when O3 = 1 (pulled low).
+The lamp is incandescent: 6 Ω both ways, no diode drop. **Fault found: a gap in the lamp's trace leaves it out of circuit.** Bridged 2026-12-10 (Rico): the lamp now flickers, very faintly, with the site open, as predicted for continuous running (about 5.9 ms on every 115 ms). Q10 lights the lamp when O3 = 1 (pulled low).
 
 Q8 and Q9 form two inverting stages, so Q9 is on (its pin at +5 V) when O0 = 0, and off when O0 = 1. Q9's output is on TEST (U4-10, the 4004's pin 10), so this is a loopback: the WALK loop writes the chip 0 port at 040 and branches on TEST at 045 and 04B, which matches TEST changing in the captures.
 

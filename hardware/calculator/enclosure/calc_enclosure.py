@@ -40,13 +40,20 @@ KP_FRONT = 8.0      # wall to keypad front edge; clears the front corner screw b
 
 # Logic and power PCBs sit on standoffs on the tray.
 STANDOFF_H = 5.0    # clears through-hole leads on the PCB underside
-PCB_EDGE_GAP = 3.0  # board edge to the inside of the wall: lets air rise past the boards
 PCB_HOLE_D = 3.2    # M3 clearance
 PCB_HOLE_EDGE = 6.0 # hole center from the board edge (4.4 mm of board outside the hole)
-# Rounded board corners clear the case corner posts (no notches needed):
-# logic front corners sit on a post center, power back corners 2.4 mm from one.
+# Logic board front corners are rounded (R10), clear of the front corner posts.
 LOGIC_CORNER_R = 10.0
-POWER_CORNER_R = 14.0
+LOGIC_W = 125.0
+LOGIC_FRONT_GAP = 3.0     # front edge to the front wall (the R10 corners clear the posts)
+# Power board: hardware/mcs-power (2026-12-10). Square corners, M3 holes 6 mm in from
+# both edges, plated and on GND. The case is sized around it, not the other way round.
+POWER_W, POWER_D = 125.0, 52.5
+POWER_CORNER_R = 0.0
+POWER_J1_X = 108.4        # barrel jack center from the board's left edge (KiCad J1 x 208.4)
+POWER_PARTS = "power_parts"   # per-part STEP ghosts exported from KiCad, see export_power_parts.sh
+POST_CLEAR = 0.5          # square board corner to a corner post
+LEAD_TRIM = 2.5           # power-part leads trimmed to this below the board
 SCREW_HEAD = (5.5, 2.0)  # M3 pan head diameter, height
 PCB_T = 1.6
 
@@ -84,9 +91,9 @@ LCD_VA = (8.0, 4.6, 99.0, 24.0)       # viewing area
 LCD_CENTER_VA = True          # center the viewing area (not the module) in the case
 
 # Hood
-HOOD_D = 56.0       # depth along y
+HOOD_D = 58.0       # depth along y (56 -> 58 so the deck edge clears L1 on the power board)
 HOOD_TILT = 12.0    # degrees, display face tilted toward the user
-HOOD_FRONT = 8.0    # front edge height above the deck
+HOOD_FRONT = float(os.environ.get("CALC_HOOD_FRONT", 20.0))  # front edge above the deck; raised for the power board's 22 mm parts
 HOOD_T = 2.4        # wall and plate thickness
 VA_OPEN_MARGIN = 1.0
 LCD_BOSS_D = 5.0
@@ -121,6 +128,10 @@ FIT = 0.2             # per-side clearance for drop-in printed inserts
 SCREW_HOLE_D = 2.5  # M3 thread-forming into PLA/PETG
 SCREW_CLEAR_D = 3.4
 BOSS_D = 7.0
+# Board edge to the inside of the side wall. Set by the corner posts: a square power-board
+# corner must clear the post (which reaches BOSS_D - 0.5 in from the wall). Also lets air
+# rise past the boards.
+PCB_EDGE_GAP = BOSS_D - 0.5 + POST_CLEAR
 
 # ---------------------------------------------------------------- derived layout
 X0 = WALL + MARGIN
@@ -151,7 +162,8 @@ PLATE_L = HOOD_D / math.cos(a)
 VA_CX = LCD_VA[0] + LCD_VA[2] / 2
 lcd_left_need = (VA_CX if LCD_CENTER_VA else LCD_W / 2) + HOOD_T + 1.0
 lcd_right_need = (LCD_W - VA_CX if LCD_CENTER_VA else LCD_W / 2) + HOOD_T + 1.0
-W = max(KP_X1 + MARGIN + WALL, 2 * max(lcd_left_need, lcd_right_need))
+W = max(KP_X1 + MARGIN + WALL, 2 * max(lcd_left_need, lcd_right_need),
+        POWER_W + 2 * (WALL + PCB_EDGE_GAP))
 # Recenter the front layout if the LCD forced a wider case.
 _shift = (W - (KP_X1 + MARGIN + WALL)) / 2
 LC_X0 += _shift; LC_X1 += _shift; KP_X0 += _shift; KP_X1 += _shift
@@ -395,12 +407,12 @@ def pcb_holes():
     lx0, ly0, lx1, ly1 = logic_pcb_rect()
     px0, py0, px1, py1 = power_pcb_rect()
     e = PCB_HOLE_EDGE
-    lr, pr = LOGIC_CORNER_R, POWER_CORNER_R
+    lr = LOGIC_CORNER_R
     return {
         # every hole sits outside its board's corner-radius zone
         "logic": [(lx0 + e, ly0 + lr + e), (lx1 - e, ly0 + lr + e), (lx0 + lr + e, ly1 - e), (lx1 - lr - e, ly1 - e)],
-        # back-right hole stays clear of the barrel jack footprint
-        "power": [(px0 + pr, py0 + e), (px1 - pr, py0 + e), (px0 + pr, py1 - e), (px1 - 32, py1 - e)],
+        # KiCad H1..H4: back-left, back-right, front-left, front-right
+        "power": [(px0 + e, py1 - e), (px1 - e, py1 - e), (px0 + e, py0 + e), (px1 - e, py0 + e)],
     }
 
 
@@ -409,14 +421,17 @@ def pcb_standoff_xy():
 
 
 def logic_pcb_rect():
-    g = PCB_EDGE_GAP
-    return (WALL + g, WALL + g, W - WALL - g, HOOD_Y0 - 0.5)
+    # 125 mm wide, centered; front edge LOGIC_FRONT_GAP from the front wall
+    x0 = (W - LOGIC_W) / 2
+    return (x0, WALL + LOGIC_FRONT_GAP, x0 + LOGIC_W, HOOD_Y0 - 0.5)
 
 
 def power_pcb_rect():
     # back edge stays near the wall: the barrel jack's front pins are 3 mm behind its face
-    g = PCB_EDGE_GAP
-    return (WALL + g, HOOD_Y0 + 0.5, W - WALL - g, D - WALL - 0.6)
+    x0 = (W - POWER_W) / 2
+    y1 = D - WALL - 0.6
+    assert y1 - POWER_D >= HOOD_Y0 + 0.5 - 1e-6, "power board runs into the logic board"
+    return (x0, y1 - POWER_D, x0 + POWER_W, y1)
 
 
 def pcb_shape(x0, y0, x1, y1, r, holes=()):
@@ -443,7 +458,28 @@ def dip(x, y, length, width, socketed=True, rot90=False, body_h=3.8):
 def jack_xz():
     # Same Sky PJ-102AH drawing (2024-09-12): body 9.0 W x 11.0 H x 14.4 L,
     # plug axis 6.50 above the PCB, mating plug insertion depth 9.5.
-    return W - 22.0, PCB_Z1 + 6.5
+    return power_pcb_rect()[0] + POWER_J1_X, PCB_Z1 + 6.5
+
+
+def power_parts():
+    """Power-board parts from KiCad, one STEP per reference (origin KiCad (100, 100),
+    y up, board top at z = 1.6), placed on the power board ghost."""
+    import glob
+    px0, py0, px1, py1 = power_pcb_rect()
+    d = os.path.join(OUT, POWER_PARTS)
+    parts = {}
+    for f in sorted(glob.glob(os.path.join(d, "*.step"))):
+        s = Part.read(f)
+        s.translate(V(px0, py1, PCB_Z0))
+        # KiCad models carry full-length leads; real ones are trimmed after soldering
+        trim = PCB_Z0 - LEAD_TRIM
+        if s.BoundBox.ZMin < trim:
+            bb = s.BoundBox
+            s = s.cut(Part.makeBox(bb.XLength + 2, bb.YLength + 2, trim - bb.ZMin + 1,
+                                   V(bb.XMin - 1, bb.YMin - 1, bb.ZMin - 1)))
+        parts[os.path.basename(f)[:-5]] = s
+    assert parts, "no power-part STEPs in " + d + ": run export_power_parts.sh"
+    return parts
 
 
 def make_ghosts():
@@ -474,12 +510,9 @@ def make_ghosts():
                         for x, y in key_centers()]
     g["keypad_pins"] = [Part.makeBox(9 * 2.54, 2.6, KP_UNDER, V(KP_X0 + 20, KP_Y0 + 8, KP_Z0 - KP_UNDER))]
 
-    # Power board, under the hood
-    g["nsd15"] = [Part.makeBox(50.8, 38.1, 9.82, V(px0 + 22, py0 + 8, PCB_Z1))]
-    g["lm337_flat"] = [Part.makeBox(10.2, 15.0, 4.6, V(px0 + 76, py0 + 6, PCB_Z1))]
-    g["c470u_flat"] = [Part.makeCylinder(5.0, 16.0, V(px0 + 88, py0 + 30, PCB_Z1 + 5.0), V(1, 0, 0))]
-    jx, jz = jack_xz()
-    g["jack"] = [Part.makeBox(9.0, 14.4, 11.0, V(jx - 4.5, D - WALL - 14.4, PCB_Z1))]
+    # Power board parts, under the hood (real KiCad 3D models)
+    for ref, s in power_parts().items():
+        g["pwr_" + ref] = [s]
 
     # LCD in the plate frame
     lcd = []
@@ -517,6 +550,10 @@ def fit_check(printed, ghosts):
         for b_ in names[i + 1:]:
             if (a_, b_) in same or (b_, a_) in same:
                 continue
+            # power parts against each other and their own board: KiCad's DRC covers those
+            if a_.startswith("pwr_") and (b_.startswith("pwr_") or b_ == "power_pcb") or \
+               b_.startswith("pwr_") and a_ == "power_pcb":
+                continue
             vol = flat_g[a_].common(flat_g[b_]).Volume
             if vol > 0.01:
                 issues.append(f"{a_} hits {b_}: {vol:.1f} mm^3")
@@ -530,8 +567,6 @@ COLORS = {
     "4004": (0.85, 0.75, 0.40), "4002s": (0.75, 0.70, 0.55), "4289": (0.20, 0.20, 0.22),
     "eprom": (0.20, 0.20, 0.22), "22v10": (0.20, 0.20, 0.22), "hct": (0.20, 0.20, 0.22),
     "keypad": (0.93, 0.91, 0.84), "keypad_keys": (0.80, 0.35, 0.22), "keypad_pins": (0.7, 0.7, 0.7),
-    "nsd15": (0.15, 0.15, 0.15), "lm337_flat": (0.15, 0.15, 0.15),
-    "c470u_flat": (0.15, 0.25, 0.55), "jack": (0.12, 0.12, 0.12),
     "lcd": (0.25, 0.45, 0.25), "lcd_va": (0.62, 0.78, 0.25),
     "window": (0.75, 0.88, 0.95), "label": (0.55, 0.15, 0.12), "screw_heads": (0.6, 0.6, 0.62),
 }
@@ -589,10 +624,12 @@ def main():
 
     issues = fit_check(printed, ghosts)
 
-    # LCD clearance to the power board parts below it
+    # clearance from the power parts to the LCD and the hood above them
     lcd_low = min(v.Point.z for sh in ghosts["lcd"] for v in sh.Vertexes)
-    pwr_high = max(v.Point.z for k in ("nsd15", "lm337_flat", "c470u_flat")
-                   for sh in ghosts[k] for v in sh.Vertexes)
+    pwr = {k[4:]: Part.makeCompound(v) for k, v in ghosts.items() if k.startswith("pwr_")}
+    tallest = sorted(((s.BoundBox.ZMax - PCB_Z1, r) for r, s in pwr.items()), reverse=True)[:4]
+    above = Part.makeCompound(ghosts["lcd"] + [printed["hood"]])
+    clear = sorted((s.distToShape(above)[0], r) for r, s in pwr.items())[:3]
     hood_back = HOOD_Z0 + HOOD_D * math.tan(a)
 
     report = [
@@ -601,7 +638,10 @@ def main():
         f"hood front / back   {HOOD_Z0:.1f} / {hood_back:.1f} mm above the table",
         f"logic PCB           {logic_pcb_rect()[2]-logic_pcb_rect()[0]:.1f} x {logic_pcb_rect()[3]-logic_pcb_rect()[1]:.1f} mm",
         f"power PCB           {power_pcb_rect()[2]-power_pcb_rect()[0]:.1f} x {power_pcb_rect()[3]-power_pcb_rect()[1]:.1f} mm",
-        f"LCD low point       z={lcd_low:.1f}; tallest power part z={pwr_high:.1f}; gap {lcd_low-pwr_high:.1f} mm",
+        f"PCB edge to wall    {PCB_EDGE_GAP:.1f} mm (square power-board corners clear the corner posts by {POST_CLEAR} mm)",
+        f"LCD low point       z={lcd_low:.1f}",
+        "tallest power parts " + ", ".join(f"{r} {h:.1f}" for h, r in tallest) + " mm above the PCB",
+        "closest to LCD/hood " + ", ".join(f"{r} {d:.1f}" for d, r in clear) + " mm",
         "height stack: floor {0} + standoff {1} + PCB {2} + under-keypad {3} + keypad pins {4} "
         "+ keypad module {5} - faceplate above deck {6} = {7:.1f}".format(
             T_FLOOR, STANDOFF_H, PCB_T, UNDER_KP_CLEAR, KP_UNDER, KP_BODY_H, KP_FACE_ABOVE, H),

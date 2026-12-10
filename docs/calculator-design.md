@@ -17,7 +17,7 @@ Design targets: through-hole, 2-layer boards, cost kept down, a period-correct l
 | CPU | Intel 4004 | Rails VSS = +5 V, VDD = −10 V (Intel's), not the 0 / 15 V bench scheme |
 | Program memory | Intel 4289 + modern parallel EPROM/EEPROM (28C256 or SST39SF010) | 4008/4009 dropped: the 4009 is nearly unobtainable. 4289 address A0–A7 + C0–C3 (12 bits, 4 KB) to EPROM A0–A11; EPROM upper address lines to GND |
 | RAM | 2 × 4002 per calculator | 8 registers × 16 digits + status nibbles. Rico has 6 (2026-12-09): 4 for the two calculators, 2 spare |
-| Clock | 20 MHz can (ECS-2100AX-200) → 33 Ω → ATF22V10 → 2 × TP0606 + 680 Ω to −10 V | 22V10 counts mod-31 at 50 ns steps: φ1 9, gap 9, φ2 9, gap 4 counts = 1550 ns ≈ 645 kHz. TP0606 source on +5 V, drain to the clock pin, gate from the PLD (inverting stage, fix polarity in the PLD). Fallback: copy the HP board's push-pull stage. Needs a PLD programmer (TL866II+ / T48) |
+| Clock | 20 MHz full-size DIP-14 can (Fox F1100E on hand; ECS-2100AX-200 or any 5 V full-size can fits) → 33 Ω → ATF22V10 → 2 × TP0606 + 680 Ω to −10 V | 22V10 counts mod-31 at 50 ns steps: φ1 9, gap 9, φ2 9, gap 4 counts = 1550 ns ≈ 645 kHz. TP0606 source on +5 V, drain to the clock pin, gate from the PLD (inverting stage, fix polarity in the PLD). Fallback: copy the HP board's push-pull stage. Needs a PLD programmer (TL866II+ / T48) |
 | I/O decode | Same 22V10, spare macrocells | ROW_CLK = OUT ∧ port 0; COL_OE_n = ¬(IN ∧ port 1); port number from 4289 C0–C3. Combinational, independent of the clock counter. Rico's 74LS138s are not used (LS input current is beyond what the 4289 is rated to sink) |
 | Keypad scan | 74HCT175 latches rows from 4289 I/O1–4 on ROW_CLK; column buffer onto I/O1–4 on COL_OE_n | Column buffer: a 74AHCT541 from the freed harness parts (or 74HCT244). 1N4148 per row against ghosting-shorts, 10 k column pull-ups |
 | Display | HD44780 16×2 LCD, 4-bit mode, R/W tied low (6 lines) | Driven from the two 4002 output ports through a CD4049UBE (inverting; invert in firmware) to a 1×16 header, ribbon cable to the LCD. Contrast trimmer 10–20 k. Backlight resistor: consider dimming to ~100 mA to cut heat |
@@ -56,22 +56,25 @@ Pin 1 = 20 MHz clock. 5 registered macrocells for the mod-31 counter, 2 register
 
 ## Power
 
-12 V wall adapter (Mean Well GST25U12-P1J, 5.5 × 2.1 mm, center positive) → PJ-102AH jack → RXEF185 PTC → 1N5822 reverse-polarity Schottky → 470 µF.
+**Redesigned 2026-12-10: the NSD15 is gone.** Design doc: `docs/superpowers/specs/2026-12-10-power-redesign-design.md`. Plan: `docs/superpowers/plans/2026-12-10-mcs-power.md`. The power board is now its own KiCad project, `hardware/mcs-power/`, one design used inside the calculator and as a carry-around supply (HP board, Rico's machine, Rico's 8008).
 
-- +5 V: TRACO TSR 2-2450N, 100 µF out, 5.6 V 1N4734A clamp.
-- −10 V: Mean Well NSD15-12D15 −15 V output → LM337 (120 Ω ADJ–OUT, 845 Ω ADJ–GND → −10.05 V) → 10 µF caps (+ lead to GND), 11 V 1N4741A clamp.
-- NSD15 datasheet requires 0.02–0.5 A load per output: the unused +15 V gets a 680 Ω 1/2 W resistor (R6). Short-circuit rating 60 s.
-- NSD15 pins: 1 +VIN, 2 −VIN, 4 CONTROL (open = on), 5 +VOUT, 6 COM, 7 −VOUT, 8 TRIM. 50.8 × 38.1 × 9.82 mm.
+12 V desktop brick (Mean Well GST40A12-P1J, 3.34 A, 5.5 × 2.1 mm, center positive, 1.0 m DC cable plus a separate AC cord; replaced the GST25U12 wall plug 2026-12-10 for reach and startup headroom) → PJ-102AH jack → RXEF185 PTC → 1N5822 reverse-polarity Schottky → 470 µF.
+
+- +5 V: LM2596-ADJ buck (onsemi LM2596TVADJG; TI LM2596T-ADJ/NOPB fits), 68 µH, 470 µF out, 1.00 k / 3.09 k → 5.03 V, 1N4734A 5.6 V clamp. Sized for 1 A.
+- −12.95 V: second LM2596-ADJ wired inverting (TI datasheet Fig 8-5): 1N5822 input isolation, 470 µF 50 V Cin, 33 µH, 330 µF 35 V out, 1N5400 clamp, delayed start, 1 k / 9.53 k feedback.
+- −9 / −10 V: LM337, 120 Ω ADJ–OUT, 750 Ω ADJ–GND → −9.06 V (8008). Selector SW1, an Omron/Aratas A6T-1101 1-position DIP switch with a flat actuator that needs a pen tip to move puts 953 Ω across the 120 Ω → −10.05 V (4004). Open is the safe default. 1N4742A 12 V clamp. Sized for 300 mA.
+- The U3 and U1 tabs are at −12.95 V and −V, not ground. No heatsinks: U1 runs about 0.55 W typical, 0.9 W at 300 mA (+59 °C on θJA 65 °C/W); measure the tab on the first board.
+- Connectors: 12 V in on J1 (barrel) or J2 (5.08 mm screw terminal); one output, J3, a keyed JST VH 3-pin header (+5V / GND / −V); test loops for +5V, GND and −V.
 - Expected −10 V load ≈ 140–190 mA (4004, 4289, 2 × 4002, clock pull-downs). Measured on the HP board with 4004 + 4001 + 2 × 4002 and its own clock stages: −10 V 0.16 A (2026-12-09), inside the estimate.
+- The inverting stage pulls up to about 4.5 A for 2 ms or more at startup (datasheet). Check the adapter rides through it on the prototype.
 - Polyfuse lesson: the old MF-R025 on the 4004 power board dropped volts (1–3 Ω); MF-R110 (0.10–0.27 Ω) replaces it.
-
-Schematic: `hardware/calculator/power.kicad_sch` (sheet of `4004-calculator.kicad_sch`). ERC clean when drawn. Refs J1 J2 F1 D1 D2 D4 C1 C2 C3 C5–C10 U1 U2 PS1 R1 R2 R6, MPNs in properties. LM337 pins 1 ADJ / 2 IN / 3 OUT. J2 is a bench 12 V header.
+Schematic: `hardware/mcs-power/mcs-power.kicad_sch`. The old sheet `hardware/calculator/power.kicad_sch` (NSD15 + TSR 2) is superseded and kept only for history.
 
 ## Ordering rules
 
 - **Nothing is ordered until the KiCad layout is done** (Rico, 2026-12-09). Parts on hand cover prototyping. The DigiKey cart is a tracking file until then.
-- **The NSD15-12D15 is non-cancellable, non-returnable (NCNR) at DigiKey,** and DigiKey had only 10 in stock on 2026-12-09. The cart has 2, one per calculator, **no spare** (Rico decided 2026-12-09 not to buy a third). Before ordering, re-check stock (`dkp part NSD15-12D15`); before ordering boards, set the arrived module on a 1:1 paper print of the footprint (the datasheet drawing is a bottom view: the hand-drawn footprint came out mirrored and was replaced by the SamacSys vendor footprint).
-- **The NSD15 needs 20 mA minimum on each output.** The unused +15 V carries R6, 680 Ω 1/2 W (22 mA, 0.33 W, runs warm). Its short-circuit rating is 60 s, not indefinite.
+- **Jellybean rule (Rico, 2026-12-10): build from standard, single-function parts in common packages, not all-in-one modules.** If the design gets rebuilt in a few years, a discontinued part gets swapped for its successor or another maker's equivalent in the same footprint, and the rest of the board stays. A module that goes away takes the whole design with it. NCNR, single-source or one-of-a-kind parts get flagged before they go in. Big stock counts don't matter: a few boards' worth is enough. The NSD15-12D15 (NCNR, 10 in stock, ±15 V module) is why. Check with `dkp` / `mouser` before a part goes in a schematic.
+- **Y1, 20 MHz oscillator: bought 2026-12-10, 6 × Fox F1100E 20.000000 MHz (date code 9545, new old stock) from an eBay seller Rico has used before, $12.99.** That covers both calculators plus spares, so Y1 is off the DigiKey cart. The footprint is the full-size 5 V DIP-14 can (pins 1, 7, 8, 14), the same as the ECS-2100AX-200. ECS was 0 at DigiKey on 2026-12-10, but Mouser had 1,128, so Mouser is the second source. On arrival, check pin 1 is NC (not an enable) against a Fox datasheet, then power one (14 = +5 V, 7 = GND) and scope pin 8 for a clean 20 MHz.
 - **4289:** Rico sources it himself, about $50 each, not on this order.
 - **4002:** 6 on hand (4 for the two calculators, 2 spare), including the eBay pair.
 - **ATF22V10:** Rico has ordered these himself. Still needed: a programmer (TL866II+ / T48).
@@ -79,9 +82,10 @@ Schematic: `hardware/calculator/power.kicad_sch` (sheet of `4004-calculator.kica
 
 ## BOM and order (not placed)
 
-- `bom/power-rails-bom.csv`: power parts for two calculators plus spares, plus the clock parts (Y1 oscillators, R4 680 Ω 1/2 W, R5 33 Ω), the one GST25U12 adapter for Perry's calculator, CD74HCT175E and SN74HCT04N.
-- `bom/power-rails-order-digikey.csv`: DigiKey cart upload. Last priced total **$121.55** (2026-12-09, all lines in stock; NSD15 is NCNR).
-- Cut from the order on purpose: 8008 power parts (later order: +2 NSD15, 750 Ω, 1N4740A), the nF ceramic assortment (Jameco later), the TP0606s and the 74HCT244 (harness parts cover them).
+- `bom/mcs-power-bom.csv`: the power board, per-board quantities with alternates, built for 3 boards (2 calculators + Rico's machine). `bom/mcs-power-order-digikey.csv` is its DigiKey cart: $96.04 on 2026-12-10 (onsemi LM2596, plus one GST40A12 brick at $17.90), all lines in stock.
+- `bom/power-rails-bom.csv`: the old power lines removed 2026-12-10; it now holds the clock parts (Y1 oscillators, R4 680 Ω 1/2 W, R5 33 Ω), CD74HCT175E and SN74HCT04N.
+- `bom/power-rails-order-digikey.csv`: DigiKey cart for those, $22.46 on 2026-12-10. Y1 removed 2026-12-10 (Fox parts bought).
+- Cut from the order on purpose: the nF ceramic assortment (Jameco later), the TP0606s and the 74HCT244 (harness parts cover them).
 - Freed harness parts available: 74AHCT541 ×2, TP0606 ×6, BS170 ×10, CD4504BE ×2, LM2901N ×3, LM319N.
 - Still to add once the logic schematic exists: EPROM, 1N4148s, 10 k resistors, IC sockets, contrast trimmer, headers and ribbon cable. (74HCT175, 74HCT04, CD4049UBE ×3 and 1N5819 ×10 are in; the 1N5819 is 10 because the qty-10 break makes 10 cost $1.70 against $1.40 for 5.)
 - 4289: Rico is sourcing it himself (planned, not on this order).
@@ -99,19 +103,19 @@ Schematic: `hardware/calculator/power.kicad_sch` (sheet of `4004-calculator.kica
 
 Folder: `hardware/calculator/enclosure/`. Concept from Rico's sketch of 2026-12-09: label top left, clear window over the 4004 on the left, keypad on the right, LCD in a raised hood "like an older calc".
 
-Overall: **135.8 × 167.7 mm footprint, deck 27.6 mm high, hood rising to 35.6 mm at the front and 47.5 mm at the back.** Axes: x right, y away from the user, z up, front edge at y = 0.
+Overall: **143.8 × 169.7 mm footprint, deck 27.6 mm high, hood rising to 47.6 mm at the front and 59.9 mm at the back.** Redesigned 2026-12-10 around the `mcs-power` board: 8 mm wider (square board corners must clear the corner posts), hood 2 mm deeper and 12 mm taller (22 mm parts under the LCD). Axes: x right, y away from the user, z up, front edge at y = 0.
 
 Printed parts (STEP and STL each, plus `*_print.stl` already oriented and sitting on the bed):
 
 | Part | Print orientation | Size on bed | PLA |
 |---|---|---|---|
-| shell (deck + walls) | deck face-down | 136 × 168 × 26 | 63 g |
-| tray (bottom plate) | flat | 136 × 168 × 7 | 43 g |
-| hood (LCD housing, 12° tilt) | display face-down | 136 × 59 × 20 | 25 g |
+| shell (deck + walls) | deck face-down | 144 × 170 × 26 | re-slice (63 g before the redesign) |
+| tray (bottom plate) | flat | 144 × 170 × 7 | re-slice (43 g) |
+| hood (LCD housing, 12° tilt) | display face-down | 144 × 64 × 32 | re-slice (25 g); taller now |
 | window | flat | 44 × 74 × 1.5 | 6 g (cut 1.5 mm acrylic instead; printed PETG is cloudy) |
 | label | flat | 42 × 14 × 0.6 | <1 g |
 
-About 140 g per calculator. Printer: Prusa Core One (250 × 220 bed). Plate 1: shell + hood side by side; plate 2: tray + label. Supports: none. PrusaSlicer warned "floating bridge anchors / long bridging" on an early shell; the floating anchors were the back corner posts (cut short by the hood opening) and are fixed. Remaining overhangs are normal: label recess 14 mm bridge, window ledge 2 mm, keypad lip 2 mm, jack hole arch, slot ends 2.4 mm.
+About 140 g per calculator before the redesign; more now. Printer: Prusa Core One (250 × 220 bed). Plate 1: shell + hood side by side (shell 170 along x, hood turned 90°: 170 + 64 = 234 mm); plate 2: tray + label. Supports: none. PrusaSlicer warned "floating bridge anchors / long bridging" on an early shell; the floating anchors were the back corner posts (cut short by the hood opening) and are fixed. Remaining overhangs are normal: label recess 14 mm bridge, window ledge 2 mm, keypad lip 2 mm, jack hole arch, slot ends 2.4 mm.
 
 Features:
 
@@ -120,9 +124,9 @@ Features:
 - Label recess 42 × 14 × 0.6 above the window.
 - Hood: LCD viewing opening with an outward bevel; square rib grooves (1.2 mm grooves alternating with 1.2 mm ribs, 1.0 mm deep) across the full width of the display face below the screen; 4 LCD standoffs hanging from the plate (back-left one notched around the bezel); 2 screw posts on the inside of its front wall.
 - Fasteners, all M3, self-tapping into 2.5 mm pilots: tray → shell 4 × M3×10 flat head (countersunk); shell tabs → hood posts 2 × M3×8 pan head from inside the shell (fit the hood before the boards); LCD → hood 4 × M3×6; boards → tray 8 × M3×6. Glue for window, label, keypad, hood edges.
-- Barrel jack: Ø9 hole in the back wall, 22 mm in from the right side, center 15.1 mm up (PCB top 8.6 + 6.5), Ø12 × 1.2 mm outside counterbore. With the jack face against the inner wall the plug barrel must be ≥ 10.7 mm long (9.5 insertion + 1.2 wall). Check the Mean Well P1J plug's barrel length; 11 mm barrels clear by 0.3 mm.
+- Barrel jack: Ø9 hole in the back wall, 26 mm in from the right side (J1 is 108.4 mm from the power board's left edge), center 15.1 mm up (PCB top 8.6 + 6.5), Ø12 × 1.2 mm outside counterbore. With the jack face against the inner wall the plug barrel must be ≥ 10.7 mm long (9.5 insertion + 1.2 wall). Check the Mean Well P1J plug's barrel length; 11 mm barrels clear by 0.3 mm.
 - Feet: 4 recesses Ø8.5 × 1 for stick-on bumpers.
-- Cooling, estimated not measured: ~5–6.5 W inside (chips 2.1–2.9 W across the 15 V span, backlight 1.2–1.8 W, LM337 ~1 W, NSD15 ~0.7 W). Flow is in low at the front, out high at the back: side intakes beside the chips (9.5–17 mm above the table, 15 slots per side), side slots beside the power board (6–21 mm, 9 per side), full-width exhaust slots in the hood back wall, and bottom-plate slots under the window chips, keypad and power board. Bottom slots only work with the case on feet and with the 3 mm board-edge gap. Verify with a thermocouple on the 4004 lid after an hour closed: under ~55 °C is comfortable.
+- Cooling, estimated not measured: ~5–6.5 W inside (chips 2.1–2.9 W across the 15 V span, backlight 1.2–1.8 W, LM337 ~0.6–0.9 W, LM2596s under 1 W together, not yet measured). Flow is in low at the front, out high at the back: side intakes beside the chips (9.5–17 mm above the table, 15 slots per side), side slots beside the power board (6–21 mm, 9 per side), full-width exhaust slots in the hood back wall, and bottom-plate slots under the window chips, keypad and power board. Bottom slots only work with the case on feet and with the 7 mm side gap beside the boards. Verify with a thermocouple on the 4004 lid after an hour closed: under ~55 °C is comfortable.
 
 ### Running it
 
@@ -142,22 +146,22 @@ Gotchas: if a render doesn't update, a FreeCAD GUI instance is still running and
 |---|---|---|
 | Logic board under the keypad | **8.5 mm** (keypad underside minus its pins) | socketed DIPs ≈ 8.5 mm |
 | Logic board under the window | ≈ 17 mm | socketed 4004 / 4002 |
-| Power board under the hood | **≈ 12.8 mm** at the front, more toward the back (LCD tilts up) | barrel jack 11.0, 470 µF cap **lying flat** 10.0, NSD15 9.8 |
+| Power board under the hood | the hood clears every part; closest are L1 and L2, 2.8 mm below the LCD/hood, then C4 at 4.6 mm (from `out/report.txt`) | F1 22.4, C4 22.0, U2/U3 21.4, L1/L2 18.0 (KiCad 3D models, cap heights scaled to the datasheets) |
 
-The 470 µF (EEU-FR1E471, 10 mm dia) must lie on its side; standing it hits the LCD. Deck height is driven by the keypad stack: floor 2 + standoff 5 + PCB 1.6 + under-keypad 8.5 + keypad pins 2.5 + keypad module 8 (guess) = 27.6 mm.
+Every power part stands upright. The power-board ghosts are the real KiCad 3D models, one STEP per part in `out/power_parts/` (re-export with `export_power_parts.sh` after any board change); their leads are trimmed to 2.5 mm under the board. Deck height is driven by the keypad stack: floor 2 + standoff 5 + PCB 1.6 + under-keypad 8.5 + keypad pins 2.5 + keypad module 8 (guess) = 27.6 mm.
 
 ## PCBs (KiCad)
 
 Two boards. The keypad and LCD are bought modules (but see the keypad unknowns above).
 
-| Board | KiCad project | Outline | M3 holes (3.2 mm NPTH) |
+| Board | KiCad project | Outline | M3 holes (3.2 mm; logic board NPTH) |
 |---|---|---|---|
-| Power | `hardware/calculator/4004-calculator.kicad_pro` (holds the power schematic) | 125.0 × 52.5 mm, R14 corners | (114, 146.5) (211, 146.5) (114, 106) (193, 106) |
+| Power | `hardware/mcs-power/mcs-power.kicad_pro` | 125.0 × 52.5 mm, square corners | (106, 106) (219, 106) (106, 146.5) (219, 146.5), plated and tied to GND. The case standoffs match these. |
 | Logic | `hardware/calculator/calc-logic.kicad_pro` (new, empty schematic) | 125.0 × 105.75 mm, R10 corners | (106, 189.75) (219, 189.75) (116, 106) (209, 106) |
 
-KiCad coordinates: origin (100, 100), the top edge (y = 100) is the back of the case. Hole centers are 6 mm from the nearest edge (also on the curved R14 corners). The rounded corners clear the case corner screw posts, so no notches are needed. The board edges sit 3 mm in from the inner walls (sides and front) for airflow; the power board's back edge sits 0.6 mm from the wall because the jack's front pins are 3 mm behind its face. The logic board runs under the keypad and window; the power board sits under the hood with the jack at the back right (jack center 108.4 mm from the power board's left edge). Both boards share `calculator.pretty` (NSD15 footprint from the vendor zip, upgraded; hand-drawn RXEF185) and the `NSD15` symbol library via the project-local lib tables.
+KiCad coordinates: origin (100, 100), the top edge (y = 100) is the back of the case. Hole centers are 6 mm from both edges on the power board; on the logic board 6 mm from the nearest edge, clear of the R10 corners. Both boards are centered side to side with 7 mm to each side wall: the power board's square corners clear the case corner posts by 0.5 mm. The logic board's front edge sits 3 mm from the front wall (its R10 corners clear the posts); the power board's back edge sits 0.6 mm from the wall because the jack's front pins are 3 mm behind its face. The logic board runs under the keypad and window; the power board sits under the hood with the jack at the back right (jack center 108.4 mm from the power board's left edge). The logic board keeps `calculator.pretty` and the `NSD15` symbol library via its project-local lib tables; the power board is its own project with its own `3d/` models.
 
-`out/pcb_mounting.csv` lists the same holes relative to each board's back-left corner (y down) with board size and corner radius. Keep FreeCAD and KiCad in step: change `PCB_HOLE_EDGE`, `LOGIC_CORNER_R`, `POWER_CORNER_R`, `PCB_EDGE_GAP` in the script, rebuild, then move the KiCad holes to the new CSV values.
+`out/pcb_mounting.csv` lists the same holes relative to each board's back-left corner (y down) with board size and corner radius. Keep FreeCAD and KiCad in step: change `PCB_HOLE_EDGE`, `LOGIC_CORNER_R`, `LOGIC_W`, `LOGIC_FRONT_GAP` in the script, rebuild, then move the KiCad holes to the new CSV values. The power board leads the other way: `POWER_W`, `POWER_D`, `POWER_J1_X` copy the KiCad board, and the case sizes itself around it.
 
 DRC: 0 errors on both. Expected warnings: holes not in the schematics ("extra footprint"; add MountingHole symbols), power parts not yet placed ("missing footprint").
 
@@ -173,7 +177,7 @@ Konnect note: Konnect refuses to edit board files while KiCad is running (it ans
 3. Settle the keypad: photo of the back or buy one; then fix `KP_BODY_H`, `KP_UNDER`, mounting and whether a keypad PCB exists.
 4. Decide on board size vs the 100 × 100 price break; quote with `pcbway` once outlines are final.
 5. Lay out both boards inside the height budget; 3 mm edge gap stays clear; 470 µF lies flat.
-6. Order, after layout: DigiKey cart (NSD15 is NCNR; re-check stock), Surplus Sales keypad + LCD, EPROM, sockets, remaining passives, PLD programmer.
+6. Order, after layout: DigiKey carts (`mcs-power-order-digikey.csv` and `power-rails-order-digikey.csv`; re-check stock; Y1 already bought), Surplus Sales keypad + LCD, EPROM, sockets, remaining passives, PLD programmer.
 7. Print test pieces (keypad pocket, one LCD standoff) before the full shell.
 8. Bench: thermocouple on the 4004 lid with the case closed.
 9. Optional: rename the power project from `4004-calculator` to `calc-power`.

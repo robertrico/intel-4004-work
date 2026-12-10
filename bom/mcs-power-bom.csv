@@ -1,0 +1,41 @@
+Reference,Qty,MPN,Manufacturer,Description,DNP,Alternates
+J1,1,PJ-102AH,CUI Devices,Barrel jack 5.5x2.1 mm 12 V in,,
+J2,1,1715721,Phoenix Contact,"2-pos 5.08 mm screw terminal (MKDS 1,5/2-5,08): bench 12 V in, wire entry at the board edge",,On Shore OSTTA024163
+F1,1,RXEF185,Littelfuse,PTC 1.85 A hold 72 V,,Bourns MF-R185
+D1,1,1N5822-TP,MCC,Schottky 3 A 40 V reverse polarity,,onsemi 1N5822G; Vishay 1N5822-E3/54; Taiwan Semi 1N5822 (Mouser cannot sell MCC)
+C1,1,EEU-FR1E471,Panasonic,470 uF 25 V low-ESR: 12 V bulk and U2 input,,Nichicon UHE1E471MPD
+U2,1,LM2596TVADJG,onsemi,Buck regulator ADJ TO-220-5: +5 V,,TI LM2596T-ADJ/NOPB (3.7 mm row offset: splay leads 0.5 mm); Taejin LM2596T-ADJ
+L1,1,AIUR-06-680K,Abracon,68 uH 2.4 A (Isat 3.5 A) radial 12.7 mm: U2 inductor,,KEMET SBC6-680-222; Bourns 2100LL-680-H-RC
+D2,1,1N5822-TP,MCC,Schottky 3 A 40 V: U2 catch diode,,onsemi 1N5822G; Vishay 1N5822-E3/54; Taiwan Semi 1N5822 (Mouser cannot sell MCC)
+C2,1,EEU-FR1E471,Panasonic,470 uF 25 V low-ESR: +5 V output,,Nichicon UHE1E471MPD
+R1,1,MFR-25FBF52-1K,YAGEO,1.00 k 1%: U2 FB to GND,,any 1% metal film
+R2,1,MFR-25FBF52-3K09,YAGEO,3.09 k 1%: U2 OUT to FB (5.03 V),,any 1% metal film
+C3,1,K102J15C0GF5TL2,Vishay,CFF footprint across R2: not fitted below 10 V,DNP,
+D3,1,1N4734A,onsemi,5.6 V 1 W zener: +5 V transient clamp,,onsemi 1N4734ATR; Vishay 1N4734A-TR
+U3,1,LM2596TVADJG,onsemi,Buck regulator ADJ TO-220-5 wired inverting: -12.95 V,,TI LM2596T-ADJ/NOPB (3.7 mm row offset: splay leads 0.5 mm); Taejin LM2596T-ADJ
+D4,1,1N5822-TP,MCC,Schottky 3 A 40 V: U3 input isolation (datasheet Fig 8-5 D1),,onsemi 1N5822G; Vishay 1N5822-E3/54; Taiwan Semi 1N5822 (Mouser cannot sell MCC)
+C4,1,EEU-FR1H471,Panasonic,470 uF 50 V: U3 Cin VIN to U3 GND (sees ~25 V),,Nichicon UHE1H471MHD
+L2,1,AIUR-06-330K,Abracon,33 uH 3.6 A (Isat 5.2 A) radial 12.7 mm: U3 inductor,,KEMET SBC8-330-452; Renco RL-5480HC-4-33
+D5,1,1N5822-TP,MCC,Schottky 3 A 40 V: U3 catch diode,,onsemi 1N5822G; Vishay 1N5822-E3/54; Taiwan Semi 1N5822 (Mouser cannot sell MCC)
+C5,1,EEU-FC1V331,Panasonic,330 uF 35 V low-impedance: -12.95 V output,,Nichicon UHE1V331MPD
+D6,1,1N5400-E3/54,Vishay,3 A 50 V: output clamp so -V can't go positive at power-up (Fig 8-5 D3),,1N5400 (Diotec); 1N5401
+R3,1,MFR-25FBF52-1K,YAGEO,1.00 k 1%: U3 FB to U3 GND,,any 1% metal film
+R4,1,MFR-25FBF52-9K53,YAGEO,9.53 k 1%: system GND to U3 FB (-12.95 V),,any 1% metal film
+C6,1,K102J15C0GF5TL2,Vishay,1 nF C0G: CFF across R4,,any 1 nF C0G or film
+C7,1,K104K15X7RF5TL2,Vishay,0.1 uF X7R 50 V: U3 delayed start VIN to R5,,any 0.1 uF 50 V X7R
+"R5,R6",2,CFR-25JB-52-47K,YAGEO,47 k 5%: U3 delayed start (Fig 8-5 R1 R2),,any 47 k 1/4 W
+U1,1,LM337BTG,onsemi,Negative adjustable linear regulator TO-220: -9 / -10 V,,ST LM337SP; TI LM337T/NOPB (0 stock 2026-12-10)
+R7,1,MFR-25FBF52-120R,YAGEO,120 R 1%: U1 ADJ to OUT,,any 1% metal film
+R8,1,MFR-25FBF52-750R,YAGEO,750 R 1%: U1 ADJ to GND (-9.06 V with selector open),,any 1% metal film
+R9,1,MFR-25FBF52-953R,YAGEO,953 R 1%: switched across R7 (-10.05 V with selector closed),,any 1% metal film
+SW1,1,A6T-1101,Aratas (Formerly Omron Components),"1-position SPST DIP switch, flat actuator (needs a pen tip), 3.6 mm tall, 7.62 mm row spacing: -9 V (open) / -10 V (closed) selector",,"Same Sky DS01-254-L-01BE (1-position, 7.62 mm rows, raised actuator: easier to bump)"
+"C8,C9,C10",3,860020672010,Würth Elektronik,10 uF 50 V: U1 in / out / ADJ bypass,,any 10 uF 50 V radial
+D7,1,1N4742A,onsemi,12 V 1 W zener: -V transient clamp,,
+"C11,C12",2,K104K15X7RF5TL2,Vishay,0.1 uF X7R 50 V: output decoupling at J3,,any 0.1 uF 50 V X7R
+J3,1,B3P-VH,JST,"3-pin 3.96 mm JST VH keyed, friction-lock header: +5 V / GND / -V out to the logic board",,Molex KK-396 0026604030 (same pitch; check footprint)
+J3-HSG,1,VHR-3N,JST,JST VH 3-pos receptacle housing for the J3 cable,,"Molex 0009508031 (KK-396, mates with KK only)"
+J3-CRIMP,3,BVH-21T-P1.1,JST,"JST VH crimp socket 18-22 AWG, loose piece",,SVH-21T-P1.1 (reel)
+AD1,1,GST40A12-P1J,MEAN WELL,"12 V 3.34 A desktop brick 5.5x2.1 center-positive (1.0 m DC cable + separate AC cord). ONE TOTAL, not per board",,GST36U12-P1J (wall plug 3 A); Bel SWI36-12-N-P5
+TP1,1,5010,Keystone Electronics,"Test loop, multipurpose, red: +5V",,
+TP2,1,5011,Keystone Electronics,"Test loop, multipurpose, black: GND",,
+TP3,1,5012,Keystone Electronics,"Test loop, multipurpose, white: -V",,

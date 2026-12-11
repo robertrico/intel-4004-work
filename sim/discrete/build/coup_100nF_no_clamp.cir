@@ -1,0 +1,30 @@
+* BS170 gate coupling, steady state
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/discrete.lib
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/TP0606.lib
+.model D1N4148 D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100)
+V1 vss 0 DC 5.0
+V2 vdd 0 DC -10.0
+VP src 0 PULSE(0 4.9 100n 8e-09 8e-09 4.81e-07 1.956e-06)
+RS src pld 50
+CG pld gn 100n
+RG gn vdd 100k
+MP out pld vss vss TP0606
+MN out gn vdd BS170
+RD out clk 100
+LA clk phi 50n
+C4004 phi vss 20p
+CTA phi 0 5p
+LB phi ram 50n
+CRAM ram vss 45p
+CTB ram 0 5p
+.ic v(gn)=-11.225
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 0.5n 0.0006 0.0005960879999999999
+linearize
+wrdata /Users/hackbook/Development/intel-4004-work/sim/discrete/build/coup_100nF_no_clamp.csv v(gn) v(phi) v(pld)
+quit
+.endc
+.end

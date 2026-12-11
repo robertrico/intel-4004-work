@@ -27,22 +27,24 @@ SVS, SVD = run.VSS, run.VDD
 STOP = 600e-6
 D1N4148 = ".model D1N4148 D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100)"
 
-CASES = [  # label, coupling cap, clamp diode model or None
-    ("1nF, no clamp", "1n", None),
-    ("1nF + 1N4148 clamp", "1n", "D1N4148"),
-    ("100nF, no clamp", "100n", None),
-    ("100nF + 1N4148 clamp", "100n", "D1N4148"),
-    ("100nF + 1N5819 clamp", "100n", "1N5819"),
+CASES = [  # label, coupling cap, clamp diode model or None, R5
+    ("1nF, no clamp", "1n", None, "100k"),
+    ("1nF + 1N4148 clamp", "1n", "D1N4148", "100k"),
+    ("100nF, no clamp", "100n", None, "100k"),
+    ("100nF + 1N4148 clamp", "100n", "D1N4148", "100k"),
+    ("100nF + 1N5819 clamp", "100n", "1N5819", "100k"),
+    ("10nF + 1N4148 clamp (as built)", "10n", "D1N4148", "100k"),
+    ("100nF + 1N4148 clamp, R5 10k", "100n", "D1N4148", "10k"),
 ]
 
 
-def netlist(cap, diode, csv):
+def netlist(cap, diode, csv, rg="100k"):
     tw = T - TE
     s = ["* BS170 gate coupling, steady state",
          f".include {HERE}/models/discrete.lib", f".include {HERE}/models/TP0606.lib", D1N4148,
          f"V1 vss 0 DC {SVS}", f"V2 vdd 0 DC {SVD}",
          f"VP src 0 PULSE(0 {VOH} 100n {TE} {TE} {tw} {PER})", "RS src pld 50",
-         f"CG pld gn {cap}", "RG gn vdd 100k",
+         f"CG pld gn {cap}", f"RG gn vdd {rg}",
          "MP out pld vss vss TP0606", "MN out gn vdd BS170",
          "RD out clk 100", "LA clk phi 50n", "C4004 phi vss 20p", "CTA phi 0 5p",
          "LB phi ram 50n", "CRAM ram vss 45p", "CTB ram 0 5p"]
@@ -64,11 +66,11 @@ def main():
     hi, lo = SVS - 0.1 * span, SVD + 0.1 * span
     fig, ax = plt.subplots(2, 1, figsize=(10, 11))
     print(f"{'case':>22} {'gate lo':>8} {'gate hi':>8} {'VGS on':>7} {'phi low':>8} {'fall':>6} {'width@90%':>10}  verdict")
-    for label, cap, diode in CASES:
-        tag = label.replace(" ", "_").replace(",", "").replace("+", "")
+    for label, cap, diode, rg in CASES:
+        tag = label.replace(" ", "_").replace(",", "").replace("+", "").replace("(", "").replace(")", "")
         csv = os.path.join(run.BUILD, f"coup_{tag}.csv")
         cir = os.path.join(run.BUILD, f"coup_{tag}.cir")
-        open(cir, "w").write(netlist(cap, diode, csv))
+        open(cir, "w").write(netlist(cap, diode, csv, rg))
         subprocess.run(["ngspice", "-b", cir], capture_output=True, cwd=HERE, timeout=900)
         d = np.loadtxt(csv, skiprows=1)
         t, gn, phi = d[:, 0], d[:, 1], d[:, 2]

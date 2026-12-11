@@ -1,0 +1,32 @@
+* clock stage power-up, C12 empty
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/discrete.lib
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/TP0606.lib
+.model D1N4148 D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100)
+.model DLIM D(IS=1e-12 N=0.05)
+V1 vss 0 DC 5.0
+V2 vdd 0 PWL(0 0 0.0005 0 0.0015 -10.0)
+VP src 0 DC 0
+RS src pld 50
+CG pld gn 100n
+RG gn vdd 100k
+DC vdd gn D1N4148
+VI1 vss sp 0
+MP out pld sp sp TP0606
+MN out gn sn sn BS170
+VI2 sn vdd 0
+RD out clk 100
+LA clk phi 50n
+C4004 phi vss 20p
+CTA phi 0 5p
+LB phi ram 50n
+CRAM ram vss 45p
+CTB ram 0 5p
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 1u 0.04 0 1u
+wrdata /Users/hackbook/Development/intel-4004-work/sim/discrete/build/pu_as_built:_0p1uF_(104)_+_100k_parked_low.csv v(vdd) v(gn) v(out) v(pld) i(VI1) i(VI2)
+quit
+.endc
+.end

@@ -1,0 +1,17 @@
+* dc
+.include models/discrete.lib
+V1 vss 0 5
+V2 vdd 0 -10
+VP pld 0 5
+RB pld bl 1k
+QL b bl vss 2N2907A
+RL b vdd 1k
+QN vss b out 2N3904
+QP vdd b out 2N2907A
+RO out 0 1meg
+.control
+op
+print v(b) v(out) v(bl) i(V1)
+quit
+.endc
+.end

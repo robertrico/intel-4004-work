@@ -1,0 +1,29 @@
+* bjt {'rd': 22, 'rl': '1k', 'rb': '1k', 'cs': '100p', 'npn': '2N2222A', 'pnp': '2N2907A'}
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/discrete.lib
+V1 vss 0 DC 5.0
+V2 vdd 0 DC -10.0
+VP pld_s 0 PULSE(0 5 1e-07 3n 3n 447n 1.55e-06)
+RP pld_s pld 25
+RB pld bl 1k
+CS pld bl 100p
+QL b bl vss 2N2907A
+RL b vdd 1k
+QN vss b out 2N2222A
+QP vdd b out 2N2907A
+RD out clk 22
+LT1 clk phi 50n
+C4004 phi vss 20p
+CT1 phi 0 5p
+LT2 phi ram 50n
+CRAM ram vss 45p
+CT2 ram 0 5p
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 0.1n 3.3u
+linearize
+wrdata /Users/hackbook/Development/intel-4004-work/sim/discrete/build/bjt2222_sat.csv v(phi) v(ram) i(V1) i(V2)
+quit
+.endc
+.end

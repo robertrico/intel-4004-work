@@ -1,0 +1,5 @@
+.venv/
+clock-driver/build/
+clock-driver/*-backups/
+clock-driver/*.lck
+clock-driver/fp-info-cache

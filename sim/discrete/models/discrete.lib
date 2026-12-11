@@ -1,0 +1,25 @@
+* 2N2222A: Fairchild, from KiCad-Spice-Library Models/Transistor/BJT/BJT.lib (stand-in for P2N2222A)
+.model 2N2222A NPN (Is=14.34f Xti=3 Eg=1.11 Vaf=74.03 Bf=255.9 Ne=1.307 Ise=14.34f Ikf=.2847 Xtb=1.5 Br=6.092 Nc=2 Isc=0 Ikr=0 Rc=1 Cjc=7.306p Mjc=.3416 Vjc=.75 Fc=.5 Cje=22.01p Mje=.377 Vje=.75 Tr=46.91n Tf=411.1p Itf=.6 Vtf=1.7 Xtf=3 Rb=10)
+* 2N2907A: Symmetry/MODPEX, from Rico's 2N2907A.LIB.TXT
+.MODEL 2N2907A pnp
++IS=3.02341e-12 BF=523.064 NF=1.16335 VAF=44.2994
++IKF=0.591421 ISE=3.31443e-11 NE=1.9954 BR=4.8572
++NR=1.18959 VAR=1.33092 IKR=5.91421 ISC=3.31443e-11
++NC=3.81262 RB=2.76209 IRB=0.1 RBM=0.880912
++RE=0.0001 RC=0.857407 XTB=0.119647 XTI=1
++EG=1.05 CJE=3.934e-11 VJE=0.680693 MJE=0.379312
++TF=2.75919e-10 XTF=0.674951 VTF=54426.6 ITF=0.067962
++CJC=2.40198e-11 VJC=0.4 MJC=0.462796 XCJC=1
++FC=0.570446 CJS=0 VJS=0.75 MJS=0.5
++TR=1e-07 PTF=0 KF=0 AF=1
+
+* 2N3904: Fairchild 2N3904 datasheet; Ise printed as 6.734, unit f restored (library copy and 2N4124 have 6.734f)
+.model 2N3904 NPN (Is=6.734f Xti=3 Eg=1.11 Vaf=74.03 Bf=416.4 Ne=1.259 Ise=6.734f Ikf=66.78m Xtb=1.5 Br=.7371 Nc=2
++ Isc=0 Ikr=0 Rc=1 Cjc=3.638p Mjc=.3085 Vjc=.75 Fc=.5 Cje=4.493p Mje=.2593 Vje=.75 Tr=239.5n Tf=301.2p Itf=.4 Vtf=4 Xtf=2 Rb=10)
+* 2N3906: Fairchild, pasted by Rico
+.model 2N3906 PNP (Is=1.41f Xti=3 Eg=1.11 Vaf=18.7 Bf=180.7 Ne=1.5 Ise=0 Ikf=80m Xtb=1.5 Br=4.977 Nc=2 Isc=0 Ikr=0 Rc=2.5
++ Cjc=9.728p Mjc=.5776 Vjc=.75 Fc=.5 Cje=8.063p Mje=.3677 Vje=.75 Tr=33.42n Tf=179.3p Itf=.4 Vtf=4 Xtf=6 Rb=10)
+* BS170: VDMOS, from KiCad-Spice-Library Bordodynovs standard.mos
+.model BS170 VDMOS VTO=1.824 RG=270 RS=1.572 RD=1.436 RB=.768 KP=.1233 Cgdmax=20p Cgdmin=3p CGS=28p Cjo=35p Rds=1.2E8 IS=5p Bv=60 Ibv=10u Tt=161.6n
+* 1N5819: OnSemi Schottky, from KiCad-Spice-Library (Baker clamp on the level-shift PNP)
+.model 1N5819 D(Is=31.7u Rs=.051 N=1.373 Cjo=110p M=.35 Eg=.69 Xti=2)

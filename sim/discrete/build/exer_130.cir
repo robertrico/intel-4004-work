@@ -1,0 +1,41 @@
+* exerciser clock, HC14 source 130 ohm
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/discrete.lib
+.include /Users/hackbook/Development/intel-4004-work/sim/discrete/models/TP0606.lib
+V1 vss 0 DC 5.0
+V2 vdd 0 DC -10.0
+VP1 src1 0 PULSE(0 4.9 1e-07 8e-09 8e-09 4.81e-07 1.956e-06)
+RS1 src1 pld1 130
+CG1 pld1 gn1 1n
+RG1 gn1 vdd 100k
+MP1 out1 pld1 vss vss TP0606
+MN1 out1 gn1 vdd BS170
+RD1 out1 clk1 150
+LA1 clk1 phi1 25n
+C4004_1 phi1 vss 14p
+CTA1 phi1 0 5p
+LB1 phi1 ram1 25n
+CRAM1 ram1 vss 24p
+CTB1 ram1 0 5p
+VP2 src2 0 PULSE(0 4.9 1.078e-06 8e-09 8e-09 4.81e-07 1.956e-06)
+RS2 src2 pld2 130
+CG2 pld2 gn2 1n
+RG2 gn2 vdd 100k
+MP2 out2 pld2 vss vss TP0606
+MN2 out2 gn2 vdd BS170
+RD2 out2 clk2 150
+LA2 clk2 phi2 25n
+C4004_2 phi2 vss 14p
+CTA2 phi2 0 5p
+LB2 phi2 ram2 25n
+CRAM2 ram2 vss 24p
+CTB2 ram2 0 5p
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 0.1n 4.2u
+linearize
+wrdata /Users/hackbook/Development/intel-4004-work/sim/discrete/build/exer_130.csv v(phi1) v(phi2) v(ram1) v(ram2) i(V1) i(V2)
+quit
+.endc
+.end

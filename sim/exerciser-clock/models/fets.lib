@@ -1,0 +1,20 @@
+*
+*TP0606 MODEL
+*
+.MODEL TP0606   PMOS (LEVEL=3   RS=0.200           NSUB=3.00E15
++DELTA=0.1      KAPPA=0.0821    TPG=-1             CGDO=5.2212E-11
++RD=0.854       VTO=-2.100      VMAX=3.0E6         ETA=0.12098
++NFS=3.384E11   TOX=1.00E-7     LD=1.1400E-9       UO=365.45
++XJ=6.5E-7      THETA=4.063E-5  CGSO=8.532E-11     L=2.5E-6
++W=2.0E-2)
+*
+.model BS170 VDMOS VTO=1.824 RG=270 RS=1.572 RD=1.436 RB=.768 KP=.1233 Cgdmax=20p Cgdmin=3p CGS=28p Cjo=35p Rds=1.2E8 IS=5p Bv=60 Ibv=10u Tt=161.6n
+
+* Wrappers so KiCad can use the FETs as plain 3-pin subcircuits (Sim.Device SUBCKT).
+* Pin order for both: 1 = D, 2 = G, 3 = S. TP0606 body tied to its source.
+.subckt TP0606_X D G S
+M1 D G S S TP0606
+.ends TP0606_X
+.subckt BS170_X D G S
+M1 D G S BS170
+.ends BS170_X

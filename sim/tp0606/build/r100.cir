@@ -1,0 +1,24 @@
+* TP0606 clock stage, RPD=100
+.include /Users/hackbook/Development/intel-4004-work/sim/tp0606/models/TP0606.lib
+V1 vss 0 DC 5.0
+V2 vdd 0 DC -10.0
+VG pld 0 PULSE(0 5 100n 3n 3n 447n 1550n)
+RG pld gate 25
+M1 clk gate vss vss TP0606
+RPD clk vdd 100
+L1 clk phi_4004 50n
+C1 phi_4004 vss 20p
+C2 phi_4004 0 5p
+L2 phi_4004 phi_ram 50n
+C3 phi_ram vss 45p
+C4 phi_ram 0 5p
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+tran 0.1n 3.3u
+linearize
+wrdata /Users/hackbook/Development/intel-4004-work/sim/tp0606/build/r100.csv v(phi_4004) v(phi_ram) v(gate) i(V1)
+quit
+.endc
+.end

@@ -25,7 +25,7 @@
  "design": "4004-clock-shifted",
  "footprintWarnings": [],
  "format": "protosnap-review/1",
- "generated": "2026-12-11T19:51:50.972Z",
+ "generated": "2026-12-11T21:54:47.021Z",
  "holes": {
   "A1": {
    "kind": "grid",
@@ -237,6 +237,27 @@
    "x": 68.58,
    "y": 68.58
   },
+  "AA28": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 71.12,
+   "y": 68.58
+  },
+  "AA29": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 73.66,
+   "y": 68.58
+  },
+  "AA33": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 83.82,
+   "y": 68.58
+  },
   "AB1": {
    "kind": "grid",
    "net": null,
@@ -342,6 +363,20 @@
    "x": 68.58,
    "y": 71.12
   },
+  "AB28": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 71.12,
+   "y": 71.12
+  },
+  "AB29": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 73.66,
+   "y": 71.12
+  },
   "AB3": {
    "kind": "grid",
    "net": null,
@@ -349,18 +384,11 @@
    "x": 7.62,
    "y": 71.12
   },
-  "AB35": {
+  "AB32": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 88.9,
-   "y": 71.12
-  },
-  "AB39": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 99.06,
+   "x": 81.28,
    "y": 71.12
   },
   "AB4": {
@@ -503,6 +531,13 @@
    "x": 53.34,
    "y": 73.66
   },
+  "AC29": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 73.66,
+   "y": 73.66
+  },
   "AC3": {
    "kind": "grid",
    "net": null,
@@ -510,11 +545,39 @@
    "x": 7.62,
    "y": 73.66
   },
+  "AC32": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 81.28,
+   "y": 73.66
+  },
+  "AC34": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 86.36,
+   "y": 73.66
+  },
+  "AC36": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 91.44,
+   "y": 73.66
+  },
   "AC4": {
    "kind": "grid",
    "net": null,
    "strip": null,
    "x": 10.16,
+   "y": 73.66
+  },
+  "AC40": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 101.6,
    "y": 73.66
   },
   "AC5": {
@@ -552,32 +615,18 @@
    "x": 22.86,
    "y": 73.66
   },
-  "AD17": {
+  "AD29": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 43.18,
+   "x": 73.66,
    "y": 76.2
   },
-  "AD21": {
+  "AD33": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 53.34,
-   "y": 76.2
-  },
-  "AD22": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 55.88,
-   "y": 76.2
-  },
-  "AD26": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 66.04,
+   "x": 83.82,
    "y": 76.2
   },
   "AD34": {
@@ -587,25 +636,18 @@
    "x": 86.36,
    "y": 76.2
   },
-  "AD35": {
+  "AD37": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 88.9,
+   "x": 93.98,
    "y": 76.2
   },
-  "AD38": {
+  "AD41": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 96.52,
-   "y": 76.2
-  },
-  "AD42": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 106.68,
+   "x": 104.14,
    "y": 76.2
   },
   "B1": {
@@ -832,12 +874,12 @@
    "x": 12.7,
    "y": 7.62
   },
-  "D23": {
+  "C7": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 58.42,
-   "y": 10.16
+   "x": 17.78,
+   "y": 7.62
   },
   "E10": {
    "kind": "grid",
@@ -1448,6 +1490,13 @@
    "x": 5.08,
    "y": 17.78
   },
+  "G21": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 53.34,
+   "y": 17.78
+  },
   "G28": {
    "kind": "grid",
    "net": null,
@@ -1581,6 +1630,13 @@
    "x": 60.96,
    "y": 20.32
   },
+  "H27": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 68.58,
+   "y": 20.32
+  },
   "H28": {
    "kind": "grid",
    "net": null,
@@ -1593,6 +1649,13 @@
    "net": null,
    "strip": null,
    "x": 73.66,
+   "y": 20.32
+  },
+  "H30": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 76.2,
    "y": 20.32
   },
   "H4": {
@@ -1775,6 +1838,13 @@
    "net": null,
    "strip": null,
    "x": 20.32,
+   "y": 22.86
+  },
+  "I9": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 22.86,
    "y": 22.86
   },
   "J1": {
@@ -2155,13 +2225,6 @@
    "x": 104.14,
    "y": 27.94
   },
-  "K5": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 12.7,
-   "y": 27.94
-  },
   "K6": {
    "kind": "grid",
    "net": null,
@@ -2253,6 +2316,20 @@
    "x": 5.08,
    "y": 30.48
   },
+  "L23": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 58.42,
+   "y": 30.48
+  },
+  "L27": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 68.58,
+   "y": 30.48
+  },
   "L28": {
    "kind": "grid",
    "net": null,
@@ -2272,6 +2349,13 @@
    "net": null,
    "strip": null,
    "x": 7.62,
+   "y": 30.48
+  },
+  "L30": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 76.2,
    "y": 30.48
   },
   "L33": {
@@ -2764,6 +2848,13 @@
    "x": 86.36,
    "y": 38.1
   },
+  "O37": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 93.98,
+   "y": 38.1
+  },
   "O39": {
    "kind": "grid",
    "net": null,
@@ -3065,6 +3156,34 @@
    "x": 86.36,
    "y": 43.18
   },
+  "Q35": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 88.9,
+   "y": 43.18
+  },
+  "Q36": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 91.44,
+   "y": 43.18
+  },
+  "Q39": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 99.06,
+   "y": 43.18
+  },
+  "Q40": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 101.6,
+   "y": 43.18
+  },
   "Q6": {
    "kind": "grid",
    "net": null,
@@ -3189,13 +3308,6 @@
    "net": null,
    "strip": null,
    "x": 86.36,
-   "y": 45.72
-  },
-  "R35": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 88.9,
    "y": 45.72
   },
   "R4": {
@@ -3408,11 +3520,11 @@
    "x": 86.36,
    "y": 48.26
   },
-  "S39": {
+  "S37": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 99.06,
+   "x": 93.98,
    "y": 48.26
   },
   "S4": {
@@ -3420,13 +3532,6 @@
    "net": null,
    "strip": null,
    "x": 10.16,
-   "y": 48.26
-  },
-  "S41": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 104.14,
    "y": 48.26
   },
   "S5": {
@@ -3604,13 +3709,6 @@
    "x": 73.66,
    "y": 50.8
   },
-  "T31": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 78.74,
-   "y": 50.8
-  },
   "T33": {
    "kind": "grid",
    "net": null,
@@ -3630,6 +3728,41 @@
    "net": null,
    "strip": null,
    "x": 88.9,
+   "y": 50.8
+  },
+  "T36": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 91.44,
+   "y": 50.8
+  },
+  "T37": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 93.98,
+   "y": 50.8
+  },
+  "T39": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 99.06,
+   "y": 50.8
+  },
+  "T40": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 101.6,
+   "y": 50.8
+  },
+  "T41": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 104.14,
    "y": 50.8
   },
   "T7": {
@@ -3730,13 +3863,6 @@
    "x": 60.96,
    "y": 53.34
   },
-  "U26": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 66.04,
-   "y": 53.34
-  },
   "U28": {
    "kind": "grid",
    "net": null,
@@ -3763,13 +3889,6 @@
    "net": null,
    "strip": null,
    "x": 86.36,
-   "y": 53.34
-  },
-  "U6": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 15.24,
    "y": 53.34
   },
   "U7": {
@@ -3940,27 +4059,6 @@
    "x": 73.66,
    "y": 55.88
   },
-  "V30": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 76.2,
-   "y": 55.88
-  },
-  "V31": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 78.74,
-   "y": 55.88
-  },
-  "V32": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 81.28,
-   "y": 55.88
-  },
   "V33": {
    "kind": "grid",
    "net": null,
@@ -3975,32 +4073,18 @@
    "x": 86.36,
    "y": 55.88
   },
+  "V37": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 93.98,
+   "y": 55.88
+  },
   "V38": {
    "kind": "grid",
    "net": null,
    "strip": null,
    "x": 96.52,
-   "y": 55.88
-  },
-  "V39": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 99.06,
-   "y": 55.88
-  },
-  "V40": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 101.6,
-   "y": 55.88
-  },
-  "V6": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 15.24,
    "y": 55.88
   },
   "V7": {
@@ -4213,27 +4297,6 @@
    "x": 73.66,
    "y": 60.96
   },
-  "X30": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 76.2,
-   "y": 60.96
-  },
-  "X31": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 78.74,
-   "y": 60.96
-  },
-  "X32": {
-   "kind": "grid",
-   "net": null,
-   "strip": null,
-   "x": 81.28,
-   "y": 60.96
-  },
   "X33": {
    "kind": "grid",
    "net": null,
@@ -4248,11 +4311,25 @@
    "x": 86.36,
    "y": 60.96
   },
-  "X38": {
+  "X35": {
    "kind": "grid",
    "net": null,
    "strip": null,
-   "x": 96.52,
+   "x": 88.9,
+   "y": 60.96
+  },
+  "X36": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 91.44,
+   "y": 60.96
+  },
+  "X37": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 93.98,
    "y": 60.96
   },
   "X39": {
@@ -4267,6 +4344,13 @@
    "net": null,
    "strip": null,
    "x": 101.6,
+   "y": 60.96
+  },
+  "X41": {
+   "kind": "grid",
+   "net": null,
+   "strip": null,
+   "x": 104.14,
    "y": 60.96
   },
   "Y10": {
@@ -4774,11 +4858,11 @@
    "y": 66.04
   }
  },
- "jumperCount": 0,
+ "jumperCount": 2,
  "layoutName": "as-built",
- "layoutSha256": "ee3ad6989bb56aafa4792ab557e53ad5232771abff1b130e44b1a650787ad081",
+ "layoutSha256": "ae600d36f6880b720e3cec1451286baf1f4bbccac600eb2086e4b57a355826f6",
  "netlistChanged": true,
- "netlistHash": "3ab15229",
+ "netlistHash": "57eeeb89",
  "pins": [
   {
    "hole": "I16",
@@ -4841,61 +4925,85 @@
    "ref": "C11"
   },
   {
-   "hole": "S39",
+   "hole": "Q36",
    "net": "PH1",
    "pin": "1",
    "ref": "C12"
   },
   {
-   "hole": "S41",
+   "hole": "Q35",
    "net": "/GN1",
    "pin": "2",
    "ref": "C12"
   },
   {
-   "hole": "R33",
+   "hole": "Q39",
    "net": "PH2",
    "pin": "1",
    "ref": "C13"
   },
   {
-   "hole": "R35",
+   "hole": "Q40",
    "net": "/GN2",
    "pin": "2",
    "ref": "C13"
   },
   {
-   "hole": "W26",
+   "hole": "V38",
    "net": "+5V",
    "pin": "1",
    "ref": "C14"
   },
   {
-   "hole": "W28",
+   "hole": "V37",
    "net": "-10V",
    "pin": "2",
    "ref": "C14"
   },
   {
-   "hole": "U26",
+   "hole": "AB28",
    "net": "+5V",
    "pin": "1",
    "ref": "C15"
   },
   {
-   "hole": "U28",
+   "hole": "AA28",
    "net": "-10V",
    "pin": "2",
    "ref": "C15"
   },
   {
-   "hole": "AD35",
+   "hole": "AC32",
+   "net": "/GN1",
+   "pin": "1",
+   "ref": "D1"
+  },
+  {
+   "hole": "AC29",
+   "net": "-10V",
+   "pin": "2",
+   "ref": "D1"
+  },
+  {
+   "hole": "AB32",
+   "net": "/GN2",
+   "pin": "1",
+   "ref": "D2"
+  },
+  {
+   "hole": "AB29",
+   "net": "-10V",
+   "pin": "2",
+   "ref": "D2"
+  },
+  {
+   "hole": "AD34",
    "net": "/PHI1_CLK",
    "pin": "1",
    "ref": "J1"
   },
   {
-   "hole": "AD34",
+   "hole": "AC34",
    "net": "/PHI2_CLK",
    "pin": "2",
    "ref": "J1"
@@ -4919,73 +5027,73 @@
    "ref": "J2"
   },
   {
-   "hole": "V40",
+   "hole": "T41",
    "net": "+5V",
    "pin": "1",
    "ref": "Q1"
   },
   {
-   "hole": "V39",
+   "hole": "T40",
    "net": "PH1",
    "pin": "2",
    "ref": "Q1"
   },
   {
-   "hole": "V38",
+   "hole": "T39",
    "net": "/DOUT1",
    "pin": "3",
    "ref": "Q1"
   },
   {
-   "hole": "V32",
+   "hole": "X41",
    "net": "/DOUT1",
    "pin": "1",
    "ref": "Q2"
   },
   {
-   "hole": "V31",
+   "hole": "X40",
    "net": "/GN1",
    "pin": "2",
    "ref": "Q2"
   },
   {
-   "hole": "V30",
+   "hole": "X39",
    "net": "-10V",
    "pin": "3",
    "ref": "Q2"
   },
   {
-   "hole": "X40",
+   "hole": "T37",
    "net": "+5V",
    "pin": "1",
    "ref": "Q3"
   },
   {
-   "hole": "X39",
+   "hole": "T36",
    "net": "PH2",
    "pin": "2",
    "ref": "Q3"
   },
   {
-   "hole": "X38",
+   "hole": "T35",
    "net": "/DOUT2",
    "pin": "3",
    "ref": "Q3"
   },
   {
-   "hole": "X32",
+   "hole": "X37",
    "net": "/DOUT2",
    "pin": "1",
    "ref": "Q4"
   },
   {
-   "hole": "X31",
+   "hole": "X36",
    "net": "/GN2",
    "pin": "2",
    "ref": "Q4"
   },
   {
-   "hole": "X30",
+   "hole": "X35",
    "net": "-10V",
    "pin": "3",
    "ref": "Q4"
@@ -5027,73 +5135,73 @@
    "ref": "R4"
   },
   {
-   "hole": "Z35",
+   "hole": "AD33",
    "net": "/GN1",
    "pin": "1",
    "ref": "R5"
   },
   {
-   "hole": "Z39",
+   "hole": "AD29",
    "net": "-10V",
    "pin": "2",
    "ref": "R5"
   },
   {
-   "hole": "AB35",
+   "hole": "AA33",
    "net": "/GN2",
    "pin": "1",
    "ref": "R6"
   },
   {
-   "hole": "AB39",
+   "hole": "AA29",
    "net": "-10V",
    "pin": "2",
    "ref": "R6"
   },
   {
-   "hole": "AD17",
+   "hole": "AD41",
    "net": "/DOUT1",
    "pin": "1",
    "ref": "R7"
   },
   {
-   "hole": "AD21",
+   "hole": "AD37",
    "net": "/PHI1_CLK",
    "pin": "2",
    "ref": "R7"
   },
   {
-   "hole": "AD22",
+   "hole": "AC40",
    "net": "/DOUT2",
    "pin": "1",
    "ref": "R8"
   },
   {
-   "hole": "AD26",
+   "hole": "AC36",
    "net": "/PHI2_CLK",
    "pin": "2",
    "ref": "R8"
   },
   {
-   "hole": "T31",
+   "hole": "H30",
    "net": "+5V",
    "pin": "1",
    "ref": "R9"
   },
   {
-   "hole": "T35",
+   "hole": "L30",
    "net": "/PHI1_N",
    "pin": "2",
    "ref": "R9"
   },
   {
-   "hole": "AD38",
+   "hole": "H27",
    "net": "+5V",
    "pin": "1",
    "ref": "R10"
   },
   {
-   "hole": "AD42",
+   "hole": "L27",
    "net": "/PHI2_N",
    "pin": "2",
    "ref": "R10"
@@ -5502,19 +5610,19 @@
   },
   {
    "hole": "H24",
-   "net": "RESET_INV",
+   "net": null,
    "pin": "8",
    "ref": "U6"
   },
   {
    "hole": "H23",
-   "net": "RUN_5V",
+   "net": "GND",
    "pin": "9",
    "ref": "U6"
   },
   {
    "hole": "H22",
-   "net": "RUN_5V",
+   "net": "GND",
    "pin": "10",
    "ref": "U6"
   },
@@ -5629,63 +5737,87 @@
    "value": "0.1uF"
   },
   {
-   "footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
-   "hole": "S39",
+   "footprint": "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm",
+   "hole": "Q36",
    "origin": {
-    "x": 99.06,
-    "y": 48.26
+    "x": 91.44,
+    "y": 43.18
    },
    "pin": "1",
    "ref": "C12",
-   "rot": 0,
-   "value": "1nF C0G"
+   "rot": 180,
+   "value": "0.1uF"
   },
   {
-   "footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
-   "hole": "R33",
+   "footprint": "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm",
+   "hole": "Q39",
    "origin": {
-    "x": 83.82,
-    "y": 45.72
+    "x": 99.06,
+    "y": 43.18
    },
    "pin": "1",
    "ref": "C13",
    "rot": 0,
-   "value": "1nF C0G"
-  },
-  {
-   "footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
-   "hole": "W26",
-   "origin": {
-    "x": 66.04,
-    "y": 58.42
-   },
-   "pin": "1",
-   "ref": "C14",
-   "rot": 0,
    "value": "0.1uF"
   },
   {
-   "footprint": "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",
-   "hole": "U26",
+   "footprint": "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm",
+   "hole": "V38",
    "origin": {
-    "x": 66.04,
-    "y": 53.34
+    "x": 96.52,
+    "y": 55.88
+   },
+   "pin": "1",
+   "ref": "C14",
+   "rot": 180,
+   "value": "0.1uF"
+  },
+  {
+   "footprint": "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm",
+   "hole": "AB28",
+   "origin": {
+    "x": 71.12,
+    "y": 71.12
    },
    "pin": "1",
    "ref": "C15",
-   "rot": 0,
+   "rot": 270,
    "value": "1uF"
   },
   {
-   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
-   "hole": "AD35",
+   "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+   "hole": "AC32",
    "origin": {
-    "x": 88.9,
+    "x": 81.28,
+    "y": 73.66
+   },
+   "pin": "1",
+   "ref": "D1",
+   "rot": 180,
+   "value": "1N4148"
+  },
+  {
+   "footprint": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+   "hole": "AB32",
+   "origin": {
+    "x": 81.28,
+    "y": 71.12
+   },
+   "pin": "1",
+   "ref": "D2",
+   "rot": 180,
+   "value": "1N4148"
+  },
+  {
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+   "hole": "AD34",
+   "origin": {
+    "x": 86.36,
     "y": 76.2
    },
    "pin": "1",
    "ref": "J1",
-   "rot": 90,
+   "rot": 180,
    "value": "Clock Out"
   },
   {
@@ -5702,10 +5834,10 @@
   },
   {
    "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
-   "hole": "V40",
+   "hole": "T41",
    "origin": {
-    "x": 101.6,
-    "y": 55.88
+    "x": 104.14,
+    "y": 50.8
    },
    "pin": "1",
    "ref": "Q1",
@@ -5714,10 +5846,10 @@
   },
   {
    "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
-   "hole": "V32",
+   "hole": "X41",
    "origin": {
-    "x": 81.28,
-    "y": 55.88
+    "x": 104.14,
+    "y": 60.96
    },
    "pin": "1",
    "ref": "Q2",
@@ -5726,10 +5858,10 @@
   },
   {
    "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
-   "hole": "X40",
+   "hole": "T37",
    "origin": {
-    "x": 101.6,
-    "y": 60.96
+    "x": 93.98,
+    "y": 50.8
    },
    "pin": "1",
    "ref": "Q3",
@@ -5738,9 +5870,9 @@
   },
   {
    "footprint": "Package_TO_SOT_THT:TO-92_Inline_Wide",
-   "hole": "X32",
+   "hole": "X37",
    "origin": {
-    "x": 81.28,
+    "x": 93.98,
     "y": 60.96
    },
    "pin": "1",
@@ -5786,74 +5918,74 @@
   },
   {
    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-   "hole": "Z35",
+   "hole": "AD33",
    "origin": {
-    "x": 88.9,
-    "y": 66.04
+    "x": 83.82,
+    "y": 76.2
    },
    "pin": "1",
    "ref": "R5",
-   "rot": 0,
+   "rot": 180,
    "value": "100k"
   },
   {
    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-   "hole": "AB35",
+   "hole": "AA33",
    "origin": {
-    "x": 88.9,
-    "y": 71.12
+    "x": 83.82,
+    "y": 68.58
    },
    "pin": "1",
    "ref": "R6",
-   "rot": 0,
+   "rot": 180,
    "value": "100k"
   },
   {
    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-   "hole": "AD17",
+   "hole": "AD41",
    "origin": {
-    "x": 43.18,
+    "x": 104.14,
     "y": 76.2
    },
    "pin": "1",
    "ref": "R7",
-   "rot": 0,
+   "rot": 180,
    "value": "100"
   },
   {
    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-   "hole": "AD22",
+   "hole": "AC40",
    "origin": {
-    "x": 55.88,
-    "y": 76.2
+    "x": 101.6,
+    "y": 73.66
    },
    "pin": "1",
    "ref": "R8",
-   "rot": 0,
+   "rot": 180,
    "value": "100"
   },
   {
    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-   "hole": "T31",
+   "hole": "H30",
    "origin": {
-    "x": 78.74,
-    "y": 50.8
+    "x": 76.2,
+    "y": 20.32
    },
    "pin": "1",
    "ref": "R9",
-   "rot": 0,
+   "rot": 90,
    "value": "4.7k"
   },
   {
    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
-   "hole": "AD38",
+   "hole": "H27",
    "origin": {
-    "x": 96.52,
-    "y": 76.2
+    "x": 68.58,
+    "y": 20.32
    },
    "pin": "1",
    "ref": "R10",
-   "rot": 0,
+   "rot": 90,
    "value": "4.7k"
   },
   {
@@ -5936,34 +6068,14 @@
     "holes": [
      "V11"
     ],
-    "message": "5 things are soldered in V11 (R2 pin 1, wire w59, wire w80, wire w79, wire w81); a hole takes about three"
+    "message": "4 things are soldered in V11 (R2 pin 1, wire w59, wire w80, wire w81); a hole takes about three"
    },
    {
     "code": "hole-joints",
     "holes": [
-     "V7"
+     "AA29"
     ],
-    "message": "4 things are soldered in V7 (R2 pin 2, wire w76, wire w77, wire w133); a hole takes about three"
-   },
-   {
-    "code": "hole-joints",
-    "holes": [
-     "M13"
-    ],
-    "message": "4 things are soldered in M13 (wire w109, wire w112, wire w113, wire w114); a hole takes about three"
-   },
-   {
-    "code": "loose-end",
-    "message": "Wire w86 ends in an empty hole (D23)",
-    "refs": {
-     "holes": [
-      "D23"
-     ],
-     "parts": [],
-     "wires": [
-      "w86"
-     ]
-    }
+    "message": "4 things are soldered in AA29 (R6 pin 2, wire w160, wire w162, wire w170); a hole takes about three"
    }
   ],
   "beep": {
@@ -6615,21 +6727,6 @@
     },
     {
      "a": {
-      "hole": "M6",
-      "label": "U2 pin 13",
-      "net": "TICK6M"
-     },
-     "b": {
-      "hole": "K9",
-      "label": "U3 pin 2",
-      "net": "TICK6M"
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w70"
-    },
-    {
-     "a": {
       "hole": "V2",
       "label": "hole V2",
       "net": null
@@ -6645,36 +6742,6 @@
     },
     {
      "a": {
-      "hole": "Q6",
-      "label": "U2 pin 9",
-      "net": "S163_HI"
-     },
-     "b": {
-      "hole": "V7",
-      "label": "R2 pin 2",
-      "net": "S163_HI"
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w77"
-    },
-    {
-     "a": {
-      "hole": "V11",
-      "label": "R2 pin 1",
-      "net": "+5V"
-     },
-     "b": {
-      "hole": "Q12",
-      "label": "U3 pin 9",
-      "net": "+5V"
-     },
-     "kind": "wire",
-     "note": "30 AWG red",
-     "wire": "w79"
-    },
-    {
-     "a": {
       "hole": "V16",
       "label": "C9 pin 1",
       "net": "+5V"
@@ -6687,126 +6754,6 @@
      "kind": "wire",
      "note": "30 AWG red",
      "wire": "w81"
-    },
-    {
-     "a": {
-      "hole": "H21",
-      "label": "U6 pin 11",
-      "net": "MOD3_CLR"
-     },
-     "b": {
-      "hole": "J9",
-      "label": "U3 pin 1",
-      "net": "MOD3_CLR"
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w82"
-    },
-    {
-     "a": {
-      "hole": "H20",
-      "label": "U6 pin 12",
-      "net": "TICK"
-     },
-     "b": {
-      "hole": "H19",
-      "label": "U6 pin 13",
-      "net": "TICK"
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w83"
-    },
-    {
-     "a": {
-      "hole": "H23",
-      "label": "U6 pin 9",
-      "net": "RUN_5V"
-     },
-     "b": {
-      "hole": "H22",
-      "label": "U6 pin 10",
-      "net": "RUN_5V"
-     },
-     "kind": "wire",
-     "note": "30 AWG red",
-     "wire": "w85"
-    },
-    {
-     "a": {
-      "hole": "H23",
-      "label": "U6 pin 9",
-      "net": "RUN_5V"
-     },
-     "b": {
-      "hole": "D23",
-      "label": "hole D23",
-      "net": null
-     },
-     "kind": "wire",
-     "note": "30 AWG red",
-     "wire": "w86"
-    },
-    {
-     "a": {
-      "hole": "J3",
-      "label": "U2 pin 1",
-      "net": "S163_HI"
-     },
-     "b": {
-      "hole": "V2",
-      "label": "hole V2",
-      "net": null
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w89"
-    },
-    {
-     "a": {
-      "hole": "P3",
-      "label": "U2 pin 7",
-      "net": "S163_HI"
-     },
-     "b": {
-      "hole": "V2",
-      "label": "hole V2",
-      "net": null
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w90"
-    },
-    {
-     "a": {
-      "hole": "K22",
-      "label": "U6 pin 5",
-      "net": "QB"
-     },
-     "b": {
-      "hole": "U23",
-      "label": "U5 pin 9",
-      "net": "QB"
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w91"
-    },
-    {
-     "a": {
-      "hole": "U20",
-      "label": "U5 pin 12",
-      "net": "QA"
-     },
-     "b": {
-      "hole": "K21",
-      "label": "U6 pin 4",
-      "net": "QA"
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w92"
     },
     {
      "a": {
@@ -6885,111 +6832,6 @@
     },
     {
      "a": {
-      "hole": "M12",
-      "label": "U3 pin 13",
-      "net": "TICK"
-     },
-     "b": {
-      "hole": "M13",
-      "label": "hole M13",
-      "net": null
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w109"
-    },
-    {
-     "a": {
-      "hole": "U21",
-      "label": "U5 pin 11",
-      "net": "TICK"
-     },
-     "b": {
-      "hole": "M13",
-      "label": "hole M13",
-      "net": null
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w112"
-    },
-    {
-     "a": {
-      "hole": "M13",
-      "label": "hole M13",
-      "net": null
-     },
-     "b": {
-      "hole": "H19",
-      "label": "U6 pin 13",
-      "net": "TICK"
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w113"
-    },
-    {
-     "a": {
-      "hole": "X20",
-      "label": "U5 pin 3",
-      "net": "TICK"
-     },
-     "b": {
-      "hole": "M13",
-      "label": "hole M13",
-      "net": null
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w114"
-    },
-    {
-     "a": {
-      "hole": "K23",
-      "label": "U6 pin 6",
-      "net": "PHI2_N"
-     },
-     "b": {
-      "hole": "N27",
-      "label": "R4 pin 1",
-      "net": "PHI2_N"
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w127"
-    },
-    {
-     "a": {
-      "hole": "R27",
-      "label": "R4 pin 2",
-      "net": "Net-(R4-Pad2)"
-     },
-     "b": {
-      "hole": "N37",
-      "label": "U4 pin 3",
-      "net": "Net-(R4-Pad2)"
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w129"
-    },
-    {
-     "a": {
-      "hole": "Q30",
-      "label": "R3 pin 2",
-      "net": "Net-(R3-Pad2)"
-     },
-     "b": {
-      "hole": "N35",
-      "label": "U4 pin 1",
-      "net": "Net-(R3-Pad2)"
-     },
-     "kind": "wire",
-     "note": "30 AWG white",
-     "wire": "w130"
-    },
-    {
-     "a": {
       "hole": "C2",
       "label": "Y1 pin 8",
       "net": "+5V"
@@ -7002,21 +6844,6 @@
      "kind": "wire",
      "note": "26 AWG red",
      "wire": "w131"
-    },
-    {
-     "a": {
-      "hole": "C5",
-      "label": "Y1 pin 5",
-      "net": "OSC"
-     },
-     "b": {
-      "hole": "K3",
-      "label": "U2 pin 2",
-      "net": "OSC"
-     },
-     "kind": "wire",
-     "note": "30 AWG yellow",
-     "wire": "w132"
     },
     {
      "a": {
@@ -7050,36 +6877,6 @@
     },
     {
      "a": {
-      "hole": "V30",
-      "label": "Q2 pin 3",
-      "net": "-10V"
-     },
-     "b": {
-      "hole": "X30",
-      "label": "Q4 pin 3",
-      "net": "-10V"
-     },
-     "kind": "wire",
-     "note": "26 AWG green",
-     "wire": "w137"
-    },
-    {
-     "a": {
-      "hole": "X30",
-      "label": "Q4 pin 3",
-      "net": "-10V"
-     },
-     "b": {
-      "hole": "AA27",
-      "label": "J2 pin 2",
-      "net": "-10V"
-     },
-     "kind": "wire",
-     "note": "26 AWG green",
-     "wire": "w138"
-    },
-    {
-     "a": {
       "hole": "AB27",
       "label": "J2 pin 1",
       "net": "+5V"
@@ -7095,23 +6892,68 @@
     },
     {
      "a": {
-      "hole": "V40",
+      "hole": "H30",
+      "label": "R9 pin 1",
+      "net": "+5V"
+     },
+     "b": {
+      "hole": "B29",
+      "label": "hole B29",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "26 AWG red",
+     "wire": "w152"
+    },
+    {
+     "a": {
+      "hole": "H27",
+      "label": "R10 pin 1",
+      "net": "+5V"
+     },
+     "b": {
+      "hole": "B29",
+      "label": "hole B29",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "26 AWG red",
+     "wire": "w154"
+    },
+    {
+     "a": {
+      "hole": "T41",
       "label": "Q1 pin 1",
       "net": "+5V"
      },
      "b": {
-      "hole": "X40",
-      "label": "Q3 pin 1",
+      "hole": "V38",
+      "label": "C14 pin 1",
       "net": "+5V"
      },
      "kind": "wire",
      "note": "26 AWG red",
-     "wire": "w141"
+     "wire": "w155"
     },
     {
      "a": {
-      "hole": "X40",
+      "hole": "T37",
       "label": "Q3 pin 1",
+      "net": "+5V"
+     },
+     "b": {
+      "hole": "V38",
+      "label": "C14 pin 1",
+      "net": "+5V"
+     },
+     "kind": "wire",
+     "note": "26 AWG red",
+     "wire": "w156"
+    },
+    {
+     "a": {
+      "hole": "AB28",
+      "label": "C15 pin 1",
       "net": "+5V"
      },
      "b": {
@@ -7121,67 +6963,682 @@
      },
      "kind": "wire",
      "note": "26 AWG red",
-     "wire": "w143"
+     "wire": "w158"
     },
     {
      "a": {
-      "hole": "V32",
-      "label": "Q2 pin 1",
+      "hole": "AC29",
+      "label": "D1 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "AB29",
+      "label": "D2 pin 2",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w159"
+    },
+    {
+     "a": {
+      "hole": "AA29",
+      "label": "R6 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "AA28",
+      "label": "C15 pin 2",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w160"
+    },
+    {
+     "a": {
+      "hole": "AA27",
+      "label": "J2 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "AA28",
+      "label": "C15 pin 2",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w161"
+    },
+    {
+     "a": {
+      "hole": "AA29",
+      "label": "R6 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "AB29",
+      "label": "D2 pin 2",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w162"
+    },
+    {
+     "a": {
+      "hole": "AD29",
+      "label": "R5 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "AC29",
+      "label": "D1 pin 2",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w163"
+    },
+    {
+     "a": {
+      "hole": "X39",
+      "label": "Q2 pin 3",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "V37",
+      "label": "C14 pin 2",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w167"
+    },
+    {
+     "a": {
+      "hole": "AA29",
+      "label": "R6 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "X35",
+      "label": "Q4 pin 3",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w170"
+    },
+    {
+     "a": {
+      "hole": "V37",
+      "label": "C14 pin 2",
+      "net": "-10V"
+     },
+     "b": {
+      "hole": "X35",
+      "label": "Q4 pin 3",
+      "net": "-10V"
+     },
+     "kind": "wire",
+     "note": "26 AWG green",
+     "wire": "w171"
+    },
+    {
+     "a": {
+      "hole": "T37",
+      "label": "Q3 pin 1",
+      "net": "+5V"
+     },
+     "b": {
+      "hole": "U22",
+      "label": "U5 pin 10",
+      "net": "+5V"
+     },
+     "kind": "wire",
+     "note": "26 AWG red",
+     "wire": "w172"
+    },
+    {
+     "a": {
+      "hole": "AB32",
+      "label": "D2 pin 1",
+      "net": "GN2"
+     },
+     "b": {
+      "hole": "AA33",
+      "label": "R6 pin 1",
+      "net": "GN2"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w173"
+    },
+    {
+     "a": {
+      "hole": "AC32",
+      "label": "D1 pin 1",
+      "net": "GN1"
+     },
+     "b": {
+      "hole": "AD33",
+      "label": "R5 pin 1",
+      "net": "GN1"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w174"
+    },
+    {
+     "a": {
+      "hole": "X36",
+      "label": "Q4 pin 2",
+      "net": "GN2"
+     },
+     "b": {
+      "hole": "AA33",
+      "label": "R6 pin 1",
+      "net": "GN2"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w175"
+    },
+    {
+     "a": {
+      "hole": "AD33",
+      "label": "R5 pin 1",
+      "net": "GN1"
+     },
+     "b": {
+      "hole": "X40",
+      "label": "Q2 pin 2",
+      "net": "GN1"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w176"
+    },
+    {
+     "a": {
+      "hole": "AC36",
+      "label": "R8 pin 2",
+      "net": "PHI2_CLK"
+     },
+     "b": {
+      "hole": "AC34",
+      "label": "J1 pin 2",
+      "net": "PHI2_CLK"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w177"
+    },
+    {
+     "a": {
+      "hole": "AD34",
+      "label": "J1 pin 1",
+      "net": "PHI1_CLK"
+     },
+     "b": {
+      "hole": "AD37",
+      "label": "R7 pin 2",
+      "net": "PHI1_CLK"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w178"
+    },
+    {
+     "a": {
+      "hole": "AD41",
+      "label": "R7 pin 1",
       "net": "DOUT1"
      },
      "b": {
-      "hole": "V38",
-      "label": "Q1 pin 3",
+      "hole": "X41",
+      "label": "Q2 pin 1",
       "net": "DOUT1"
      },
      "kind": "wire",
      "note": "30 AWG yellow",
-     "wire": "w145"
+     "wire": "w180"
     },
     {
      "a": {
-      "hole": "X38",
-      "label": "Q3 pin 3",
+      "hole": "AC40",
+      "label": "R8 pin 1",
       "net": "DOUT2"
      },
      "b": {
-      "hole": "X32",
+      "hole": "X37",
       "label": "Q4 pin 1",
       "net": "DOUT2"
      },
      "kind": "wire",
      "note": "30 AWG yellow",
-     "wire": "w146"
+     "wire": "w181"
     },
     {
      "a": {
-      "hole": "V39",
-      "label": "Q1 pin 2",
-      "net": "PH1"
+      "hole": "X41",
+      "label": "Q2 pin 1",
+      "net": "DOUT1"
      },
      "b": {
+      "hole": "T39",
+      "label": "Q1 pin 3",
+      "net": "DOUT1"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w182"
+    },
+    {
+     "a": {
+      "hole": "X37",
+      "label": "Q4 pin 1",
+      "net": "DOUT2"
+     },
+     "b": {
+      "hole": "T35",
+      "label": "Q3 pin 3",
+      "net": "DOUT2"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w183"
+    },
+    {
+     "a": {
       "hole": "N36",
       "label": "U4 pin 2",
       "net": "PH1"
      },
+     "b": {
+      "hole": "Q36",
+      "label": "C12 pin 1",
+      "net": "PH1"
+     },
      "kind": "wire",
      "note": "30 AWG yellow",
-     "wire": "w148"
+     "wire": "w185"
     },
     {
      "a": {
-      "hole": "X39",
-      "label": "Q3 pin 2",
-      "net": "PH2"
+      "hole": "Q36",
+      "label": "C12 pin 1",
+      "net": "PH1"
      },
      "b": {
+      "hole": "T40",
+      "label": "Q1 pin 2",
+      "net": "PH1"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w186"
+    },
+    {
+     "a": {
+      "hole": "Q35",
+      "label": "C12 pin 2",
+      "net": "GN1"
+     },
+     "b": {
+      "hole": "X40",
+      "label": "Q2 pin 2",
+      "net": "GN1"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w187"
+    },
+    {
+     "a": {
       "hole": "N38",
       "label": "U4 pin 4",
       "net": "PH2"
      },
+     "b": {
+      "hole": "Q39",
+      "label": "C13 pin 1",
+      "net": "PH2"
+     },
      "kind": "wire",
      "note": "30 AWG yellow",
-     "wire": "w149"
+     "wire": "w188"
+    },
+    {
+     "a": {
+      "hole": "T36",
+      "label": "Q3 pin 2",
+      "net": "PH2"
+     },
+     "b": {
+      "hole": "Q39",
+      "label": "C13 pin 1",
+      "net": "PH2"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w189"
+    },
+    {
+     "a": {
+      "hole": "X36",
+      "label": "Q4 pin 2",
+      "net": "GN2"
+     },
+     "b": {
+      "hole": "Q40",
+      "label": "C13 pin 2",
+      "net": "GN2"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w190"
+    },
+    {
+     "a": {
+      "hole": "C5",
+      "label": "Y1 pin 5",
+      "net": "OSC"
+     },
+     "b": {
+      "hole": "K3",
+      "label": "U2 pin 2",
+      "net": "OSC"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w193"
+    },
+    {
+     "a": {
+      "hole": "M6",
+      "label": "U2 pin 13",
+      "net": "TICK6M"
+     },
+     "b": {
+      "hole": "K9",
+      "label": "U3 pin 2",
+      "net": "TICK6M"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w194"
+    },
+    {
+     "a": {
+      "hole": "Q6",
+      "label": "U2 pin 9",
+      "net": "S163_HI"
+     },
+     "b": {
+      "hole": "P6",
+      "label": "U2 pin 10",
+      "net": "S163_HI"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w196"
+    },
+    {
+     "a": {
+      "hole": "H21",
+      "label": "U6 pin 11",
+      "net": "MOD3_CLR"
+     },
+     "b": {
+      "hole": "J9",
+      "label": "U3 pin 1",
+      "net": "MOD3_CLR"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w197"
+    },
+    {
+     "a": {
+      "hole": "H19",
+      "label": "U6 pin 13",
+      "net": "TICK"
+     },
+     "b": {
+      "hole": "M13",
+      "label": "hole M13",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w198"
+    },
+    {
+     "a": {
+      "hole": "H20",
+      "label": "U6 pin 12",
+      "net": "TICK"
+     },
+     "b": {
+      "hole": "H19",
+      "label": "U6 pin 13",
+      "net": "TICK"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w199"
+    },
+    {
+     "a": {
+      "hole": "J3",
+      "label": "U2 pin 1",
+      "net": "S163_HI"
+     },
+     "b": {
+      "hole": "V2",
+      "label": "hole V2",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w202"
+    },
+    {
+     "a": {
+      "hole": "P3",
+      "label": "U2 pin 7",
+      "net": "S163_HI"
+     },
+     "b": {
+      "hole": "V2",
+      "label": "hole V2",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w203"
+    },
+    {
+     "a": {
+      "hole": "U23",
+      "label": "U5 pin 9",
+      "net": "QB"
+     },
+     "b": {
+      "hole": "K22",
+      "label": "U6 pin 5",
+      "net": "QB"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w204"
+    },
+    {
+     "a": {
+      "hole": "K21",
+      "label": "U6 pin 4",
+      "net": "QA"
+     },
+     "b": {
+      "hole": "U20",
+      "label": "U5 pin 12",
+      "net": "QA"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w205"
+    },
+    {
+     "a": {
+      "hole": "M12",
+      "label": "U3 pin 13",
+      "net": "TICK"
+     },
+     "b": {
+      "hole": "M13",
+      "label": "hole M13",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w206"
+    },
+    {
+     "a": {
+      "hole": "U21",
+      "label": "U5 pin 11",
+      "net": "TICK"
+     },
+     "b": {
+      "hole": "M12",
+      "label": "U3 pin 13",
+      "net": "TICK"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w207"
+    },
+    {
+     "a": {
+      "hole": "X20",
+      "label": "U5 pin 3",
+      "net": "TICK"
+     },
+     "b": {
+      "hole": "U21",
+      "label": "U5 pin 11",
+      "net": "TICK"
+     },
+     "kind": "wire",
+     "note": "30 AWG yellow",
+     "wire": "w208"
+    },
+    {
+     "a": {
+      "hole": "K23",
+      "label": "U6 pin 6",
+      "net": "PHI2_N"
+     },
+     "b": {
+      "hole": "L27",
+      "label": "R10 pin 2",
+      "net": "PHI2_N"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w210"
+    },
+    {
+     "a": {
+      "hole": "N37",
+      "label": "U4 pin 3",
+      "net": "Net-(R4-Pad2)"
+     },
+     "b": {
+      "hole": "R27",
+      "label": "R4 pin 2",
+      "net": "Net-(R4-Pad2)"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w213"
+    },
+    {
+     "a": {
+      "hole": "N35",
+      "label": "U4 pin 1",
+      "net": "Net-(R3-Pad2)"
+     },
+     "b": {
+      "hole": "Q30",
+      "label": "R3 pin 2",
+      "net": "Net-(R3-Pad2)"
+     },
+     "kind": "wire",
+     "note": "30 AWG white",
+     "wire": "w214"
+    },
+    {
+     "a": {
+      "hole": "H23",
+      "label": "U6 pin 9",
+      "net": "GND"
+     },
+     "b": {
+      "hole": "F23",
+      "label": "hole F23",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "26 AWG black",
+     "wire": "w215"
+    },
+    {
+     "a": {
+      "hole": "H22",
+      "label": "U6 pin 10",
+      "net": "GND"
+     },
+     "b": {
+      "hole": "F22",
+      "label": "hole F22",
+      "net": null
+     },
+     "kind": "wire",
+     "note": "26 AWG black",
+     "wire": "w216"
+    },
+    {
+     "a": {
+      "hole": "L30",
+      "label": "R9 pin 2",
+      "net": "PHI1_N"
+     },
+     "b": {
+      "hole": "M30",
+      "label": "R3 pin 1",
+      "net": "PHI1_N"
+     },
+     "kind": "jumper",
+     "note": "bare jumper",
+     "wire": "j2"
+    },
+    {
+     "a": {
+      "hole": "N27",
+      "label": "R4 pin 1",
+      "net": "PHI2_N"
+     },
+     "b": {
+      "hole": "L27",
+      "label": "R10 pin 2",
+      "net": "PHI2_N"
+     },
+     "kind": "jumper",
+     "note": "bare jumper",
+     "wire": "j3"
     }
    ],
    "mustNotBeep": [
@@ -7226,7 +7683,7 @@
     },
     {
      "a": {
-      "hole": "W28",
+      "hole": "V37",
       "label": "C14 pin 2",
       "net": "-10V"
      },
@@ -7239,7 +7696,7 @@
     },
     {
      "a": {
-      "hole": "W28",
+      "hole": "V37",
       "label": "C14 pin 2",
       "net": "-10V"
      },
@@ -7252,7 +7709,7 @@
     },
     {
      "a": {
-      "hole": "V38",
+      "hole": "T39",
       "label": "Q1 pin 3",
       "net": "DOUT1"
      },
@@ -7265,7 +7722,7 @@
     },
     {
      "a": {
-      "hole": "V38",
+      "hole": "T39",
       "label": "Q1 pin 3",
       "net": "DOUT1"
      },
@@ -7278,7 +7735,7 @@
     },
     {
      "a": {
-      "hole": "X38",
+      "hole": "T35",
       "label": "Q3 pin 3",
       "net": "DOUT2"
      },
@@ -7291,7 +7748,7 @@
     },
     {
      "a": {
-      "hole": "X38",
+      "hole": "T35",
       "label": "Q3 pin 3",
       "net": "DOUT2"
      },
@@ -7304,7 +7761,7 @@
     },
     {
      "a": {
-      "hole": "S41",
+      "hole": "Q35",
       "label": "C12 pin 2",
       "net": "GN1"
      },
@@ -7317,7 +7774,7 @@
     },
     {
      "a": {
-      "hole": "S41",
+      "hole": "Q35",
       "label": "C12 pin 2",
       "net": "GN1"
      },
@@ -7330,7 +7787,7 @@
     },
     {
      "a": {
-      "hole": "R35",
+      "hole": "Q40",
       "label": "C13 pin 2",
       "net": "GN2"
      },
@@ -7343,7 +7800,7 @@
     },
     {
      "a": {
-      "hole": "R35",
+      "hole": "Q40",
       "label": "C13 pin 2",
       "net": "GN2"
      },
@@ -7486,7 +7943,7 @@
     },
     {
      "a": {
-      "hole": "S39",
+      "hole": "Q36",
       "label": "C12 pin 1",
       "net": "PH1"
      },
@@ -7499,7 +7956,7 @@
     },
     {
      "a": {
-      "hole": "S39",
+      "hole": "Q36",
       "label": "C12 pin 1",
       "net": "PH1"
      },
@@ -7512,7 +7969,7 @@
     },
     {
      "a": {
-      "hole": "R33",
+      "hole": "Q39",
       "label": "C13 pin 1",
       "net": "PH2"
      },
@@ -7525,61 +7982,9 @@
     },
     {
      "a": {
-      "hole": "R33",
+      "hole": "Q39",
       "label": "C13 pin 1",
       "net": "PH2"
-     },
-     "b": {
-      "hole": null,
-      "label": "GND rail",
-      "net": "GND"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "AD35",
-      "label": "J1 pin 1",
-      "net": "PHI1_CLK"
-     },
-     "b": {
-      "hole": null,
-      "label": "+5V rail",
-      "net": "+5V"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "AD35",
-      "label": "J1 pin 1",
-      "net": "PHI1_CLK"
-     },
-     "b": {
-      "hole": null,
-      "label": "GND rail",
-      "net": "GND"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "M30",
-      "label": "R3 pin 1",
-      "net": "PHI1_N"
-     },
-     "b": {
-      "hole": null,
-      "label": "+5V rail",
-      "net": "+5V"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "M30",
-      "label": "R3 pin 1",
-      "net": "PHI1_N"
      },
      "b": {
       "hole": null,
@@ -7591,6 +7996,58 @@
     {
      "a": {
       "hole": "AD34",
+      "label": "J1 pin 1",
+      "net": "PHI1_CLK"
+     },
+     "b": {
+      "hole": null,
+      "label": "+5V rail",
+      "net": "+5V"
+     },
+     "why": "signal against a rail"
+    },
+    {
+     "a": {
+      "hole": "AD34",
+      "label": "J1 pin 1",
+      "net": "PHI1_CLK"
+     },
+     "b": {
+      "hole": null,
+      "label": "GND rail",
+      "net": "GND"
+     },
+     "why": "signal against a rail"
+    },
+    {
+     "a": {
+      "hole": "M30",
+      "label": "R3 pin 1",
+      "net": "PHI1_N"
+     },
+     "b": {
+      "hole": null,
+      "label": "+5V rail",
+      "net": "+5V"
+     },
+     "why": "signal against a rail"
+    },
+    {
+     "a": {
+      "hole": "M30",
+      "label": "R3 pin 1",
+      "net": "PHI1_N"
+     },
+     "b": {
+      "hole": null,
+      "label": "GND rail",
+      "net": "GND"
+     },
+     "why": "signal against a rail"
+    },
+    {
+     "a": {
+      "hole": "AC34",
       "label": "J1 pin 2",
       "net": "PHI2_CLK"
      },
@@ -7603,7 +8060,7 @@
     },
     {
      "a": {
-      "hole": "AD34",
+      "hole": "AC34",
       "label": "J1 pin 2",
       "net": "PHI2_CLK"
      },
@@ -7736,58 +8193,6 @@
       "hole": "X19",
       "label": "U5 pin 2",
       "net": "QB_N"
-     },
-     "b": {
-      "hole": null,
-      "label": "GND rail",
-      "net": "GND"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "H24",
-      "label": "U6 pin 8",
-      "net": "RESET_INV"
-     },
-     "b": {
-      "hole": null,
-      "label": "+5V rail",
-      "net": "+5V"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "H24",
-      "label": "U6 pin 8",
-      "net": "RESET_INV"
-     },
-     "b": {
-      "hole": null,
-      "label": "GND rail",
-      "net": "GND"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "H23",
-      "label": "U6 pin 9",
-      "net": "RUN_5V"
-     },
-     "b": {
-      "hole": null,
-      "label": "+5V rail",
-      "net": "+5V"
-     },
-     "why": "signal against a rail"
-    },
-    {
-     "a": {
-      "hole": "H23",
-      "label": "U6 pin 9",
-      "net": "RUN_5V"
      },
      "b": {
       "hole": null,
@@ -7876,448 +8281,7 @@
     }
    ]
   },
-  "blockers": [
-   {
-    "code": "unplaced",
-    "message": "C4 is not placed on the card"
-   },
-   {
-    "code": "short",
-    "message": "Nets \"+5V\" and \"-10V\" and \"GN1\" and \"GND\" and \"PH2\" are joined (C10.2, C11.2, C13.1, C14.1, C14.2, C15.2, C7.2, C8.2, C9.2, J2.3, R5.1, R5.2, U2.3, U2.4, U2.5, U2.6, U2.8, U3.3, U3.4, U3.5, U3.6, U3.8, U4.11, U4.13, U4.5, U4.7, U4.9, U5.7, U6.7, Y1.4)"
-   },
-   {
-    "code": "open",
-    "message": "Net \"+5V\" is not connected: C10.1 + C11.1 + C7.1 + C8.1 + C9.1 + J2.1 + Q1.1 + Q3.1 + R2.1 + U2.16 + U3.10 + U3.16 + U3.7 + U3.9 + U4.14 + U5.1 + U5.10 + U5.13 + U5.14 + U5.4 + U6.14 + Y1.8  |  C14.1  |  C15.1  |  R9.1  |  R10.1"
-   },
-   {
-    "code": "open",
-    "message": "Net \"-10V\" is not connected: C14.2 + C15.2 + R5.2  |  J2.2 + Q2.3 + Q4.3  |  R6.2"
-   },
-   {
-    "code": "open",
-    "message": "Net \"DOUT1\" is not connected: Q1.3 + Q2.1  |  R7.1"
-   },
-   {
-    "code": "open",
-    "message": "Net \"DOUT2\" is not connected: Q3.3 + Q4.1  |  R8.1"
-   },
-   {
-    "code": "open",
-    "message": "Net \"GN1\" is not connected: C12.2  |  Q2.2  |  R5.1"
-   },
-   {
-    "code": "open",
-    "message": "Net \"GN2\" is not connected: C13.2  |  Q4.2  |  R6.1"
-   },
-   {
-    "code": "open",
-    "message": "Net \"PH1\" is not connected: C12.1  |  Q1.2 + U4.2"
-   },
-   {
-    "code": "open",
-    "message": "Net \"PH2\" is not connected: C13.1  |  Q3.2 + U4.4"
-   },
-   {
-    "code": "open",
-    "message": "Net \"PHI1_CLK\" is not connected: J1.1  |  R7.2"
-   },
-   {
-    "code": "open",
-    "message": "Net \"PHI1_N\" is not connected: R3.1 + U6.3  |  R9.2"
-   },
-   {
-    "code": "open",
-    "message": "Net \"PHI2_CLK\" is not connected: J1.2  |  R8.2"
-   },
-   {
-    "code": "open",
-    "message": "Net \"PHI2_N\" is not connected: R4.1 + U6.6  |  R10.2"
-   },
-   {
-    "code": "row-full",
-    "message": "Wires w132 and w45 lie over each other along column 5; a row takes two 30 AWG wires, or one 26 AWG (a 26 AWG is in the way)",
-    "refs": {
-     "holes": [],
-     "parts": [],
-     "wires": [
-      "w132",
-      "w45"
-     ]
-    }
-   },
-   {
-    "code": "row-full",
-    "message": "Wires w133 and w57 lie over each other along row P; a row takes two 30 AWG wires, or one 26 AWG (a 26 AWG is in the way)",
-    "refs": {
-     "holes": [],
-     "parts": [],
-     "wires": [
-      "w133",
-      "w57"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w70 cannot be soldered to U2 pin 13 (M6) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "M6"
-     ],
-     "parts": [
-      "U2"
-     ],
-     "wires": [
-      "w70"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w70 cannot be soldered to U3 pin 2 (K9) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "K9"
-     ],
-     "parts": [
-      "U3"
-     ],
-     "wires": [
-      "w70"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w77 cannot be soldered to U2 pin 9 (Q6) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "Q6"
-     ],
-     "parts": [
-      "U2"
-     ],
-     "wires": [
-      "w77"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w79 cannot be soldered to U3 pin 9 (Q12) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "Q12"
-     ],
-     "parts": [
-      "U3"
-     ],
-     "wires": [
-      "w79"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w82 cannot be soldered to U6 pin 11 (H21) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H21"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w82"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w82 cannot be soldered to U3 pin 1 (J9) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "J9"
-     ],
-     "parts": [
-      "U3"
-     ],
-     "wires": [
-      "w82"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w83 cannot be soldered to U6 pin 12 (H20) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H20"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w83"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w83 cannot be soldered to U6 pin 13 (H19) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H19"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w83"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w85 cannot be soldered to U6 pin 9 (H23) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H23"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w85"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w85 cannot be soldered to U6 pin 10 (H22) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H22"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w85"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w86 cannot be soldered to U6 pin 9 (H23) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H23"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w86"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w89 cannot be soldered to U2 pin 1 (J3) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "J3"
-     ],
-     "parts": [
-      "U2"
-     ],
-     "wires": [
-      "w89"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w90 cannot be soldered to U2 pin 7 (P3) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "P3"
-     ],
-     "parts": [
-      "U2"
-     ],
-     "wires": [
-      "w90"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w91 cannot be soldered to U6 pin 5 (K22) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "K22"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w91"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w91 cannot be soldered to U5 pin 9 (U23) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "U23"
-     ],
-     "parts": [
-      "U5"
-     ],
-     "wires": [
-      "w91"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w92 cannot be soldered to U5 pin 12 (U20) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "U20"
-     ],
-     "parts": [
-      "U5"
-     ],
-     "wires": [
-      "w92"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w92 cannot be soldered to U6 pin 4 (K21) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "K21"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w92"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w109 cannot be soldered to U3 pin 13 (M12) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "M12"
-     ],
-     "parts": [
-      "U3"
-     ],
-     "wires": [
-      "w109"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w112 cannot be soldered to U5 pin 11 (U21) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "U21"
-     ],
-     "parts": [
-      "U5"
-     ],
-     "wires": [
-      "w112"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w113 cannot be soldered to U6 pin 13 (H19) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "H19"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w113"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w114 cannot be soldered to U5 pin 3 (X20) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "X20"
-     ],
-     "parts": [
-      "U5"
-     ],
-     "wires": [
-      "w114"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w127 cannot be soldered to U6 pin 6 (K23) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "K23"
-     ],
-     "parts": [
-      "U6"
-     ],
-     "wires": [
-      "w127"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w129 cannot be soldered to U4 pin 3 (N37) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "N37"
-     ],
-     "parts": [
-      "U4"
-     ],
-     "wires": [
-      "w129"
-     ]
-    }
-   },
-   {
-    "code": "socket-pin-front",
-    "message": "Wire w130 cannot be soldered to U4 pin 1 (N35) on the front: the chip's socket covers that hole. Move this end to the back, or to the hole beside the pin",
-    "refs": {
-     "holes": [
-      "N35"
-     ],
-     "parts": [
-      "U4"
-     ],
-     "wires": [
-      "w130"
-     ]
-    }
-   }
-  ],
+  "blockers": [],
   "cut": [
    {
     "color": "black",
@@ -8691,12 +8655,13 @@
    },
    {
     "color": "red",
+    "direct": true,
     "face": "back",
     "from": "U3 pin 7",
     "gauge": 26,
     "id": "w57",
     "kind": "wire",
-    "lengthMm": 36.5,
+    "lengthMm": 28.7,
     "to": "hole T1"
    },
    {
@@ -8750,17 +8715,6 @@
     "to": "C10 pin 1"
    },
    {
-    "color": "yellow",
-    "direct": true,
-    "face": "front",
-    "from": "U2 pin 13",
-    "gauge": 30,
-    "id": "w70",
-    "kind": "wire",
-    "lengthMm": 15.2,
-    "to": "U3 pin 2"
-   },
-   {
     "color": "white",
     "face": "front",
     "from": "hole V2",
@@ -8769,27 +8723,6 @@
     "kind": "wire",
     "lengthMm": 18.7,
     "to": "R2 pin 2"
-   },
-   {
-    "color": "white",
-    "face": "front",
-    "from": "U2 pin 9",
-    "gauge": 30,
-    "id": "w77",
-    "kind": "wire",
-    "lengthMm": 21.2,
-    "to": "R2 pin 2"
-   },
-   {
-    "color": "red",
-    "direct": true,
-    "face": "front",
-    "from": "R2 pin 1",
-    "gauge": 30,
-    "id": "w79",
-    "kind": "wire",
-    "lengthMm": 19.8,
-    "to": "U3 pin 9"
    },
    {
     "color": "red",
@@ -8801,88 +8734,6 @@
     "kind": "wire",
     "lengthMm": 18.7,
     "to": "R2 pin 1"
-   },
-   {
-    "color": "yellow",
-    "face": "front",
-    "from": "U6 pin 11",
-    "gauge": 30,
-    "id": "w82",
-    "kind": "wire",
-    "lengthMm": 51.7,
-    "to": "U3 pin 1"
-   },
-   {
-    "color": "yellow",
-    "face": "front",
-    "from": "U6 pin 12",
-    "gauge": 30,
-    "id": "w83",
-    "kind": "wire",
-    "lengthMm": 8.5,
-    "to": "U6 pin 13"
-   },
-   {
-    "color": "red",
-    "face": "front",
-    "from": "U6 pin 9",
-    "gauge": 30,
-    "id": "w85",
-    "kind": "wire",
-    "lengthMm": 8.5,
-    "to": "U6 pin 10"
-   },
-   {
-    "color": "red",
-    "face": "front",
-    "from": "U6 pin 9",
-    "gauge": 30,
-    "id": "w86",
-    "kind": "wire",
-    "lengthMm": 16.2,
-    "to": "hole D23"
-   },
-   {
-    "color": "white",
-    "face": "front",
-    "from": "U2 pin 1",
-    "gauge": 30,
-    "id": "w89",
-    "kind": "wire",
-    "lengthMm": 44.1,
-    "to": "hole V2"
-   },
-   {
-    "color": "white",
-    "face": "front",
-    "from": "U2 pin 7",
-    "gauge": 30,
-    "id": "w90",
-    "kind": "wire",
-    "lengthMm": 23.8,
-    "to": "hole V2"
-   },
-   {
-    "color": "white",
-    "direct": true,
-    "face": "front",
-    "from": "U6 pin 5",
-    "gauge": 30,
-    "id": "w91",
-    "kind": "wire",
-    "lengthMm": 31.5,
-    "to": "U5 pin 9"
-   },
-   {
-    "color": "white",
-    "direct": true,
-    "face": "front",
-    "from": "U5 pin 12",
-    "gauge": 30,
-    "id": "w92",
-    "kind": "wire",
-    "lengthMm": 31.5,
-    "to": "U6 pin 4"
    },
    {
     "color": "white",
@@ -8940,80 +8791,6 @@
     "to": "U6 pin 1"
    },
    {
-    "color": "yellow",
-    "face": "front",
-    "from": "U3 pin 13",
-    "gauge": 30,
-    "id": "w109",
-    "kind": "wire",
-    "lengthMm": 8.5,
-    "to": "hole M13"
-   },
-   {
-    "color": "yellow",
-    "direct": true,
-    "face": "front",
-    "from": "U5 pin 11",
-    "gauge": 30,
-    "id": "w112",
-    "kind": "wire",
-    "lengthMm": 34.7,
-    "to": "hole M13"
-   },
-   {
-    "color": "yellow",
-    "face": "front",
-    "from": "hole M13",
-    "gauge": 30,
-    "id": "w113",
-    "kind": "wire",
-    "lengthMm": 39,
-    "to": "U6 pin 13"
-   },
-   {
-    "color": "yellow",
-    "face": "front",
-    "from": "U5 pin 3",
-    "gauge": 30,
-    "id": "w114",
-    "kind": "wire",
-    "lengthMm": 56.8,
-    "to": "hole M13"
-   },
-   {
-    "color": "white",
-    "direct": true,
-    "face": "front",
-    "from": "U6 pin 6",
-    "gauge": 30,
-    "id": "w127",
-    "kind": "wire",
-    "lengthMm": 18.7,
-    "to": "R4 pin 1"
-   },
-   {
-    "color": "white",
-    "direct": true,
-    "face": "front",
-    "from": "R4 pin 2",
-    "gauge": 30,
-    "id": "w129",
-    "kind": "wire",
-    "lengthMm": 33.8,
-    "to": "U4 pin 3"
-   },
-   {
-    "color": "white",
-    "direct": true,
-    "face": "front",
-    "from": "R3 pin 2",
-    "gauge": 30,
-    "id": "w130",
-    "kind": "wire",
-    "lengthMm": 20.8,
-    "to": "U4 pin 1"
-   },
-   {
     "color": "red",
     "face": "back",
     "from": "Y1 pin 8",
@@ -9022,16 +8799,6 @@
     "kind": "wire",
     "lengthMm": 8.5,
     "to": "hole B2"
-   },
-   {
-    "color": "yellow",
-    "face": "back",
-    "from": "Y1 pin 5",
-    "gauge": 30,
-    "id": "w132",
-    "kind": "wire",
-    "lengthMm": 31.4,
-    "to": "U2 pin 2"
    },
    {
     "color": "white",
@@ -9063,28 +8830,6 @@
     "to": "hole B29"
    },
    {
-    "color": "green",
-    "direct": true,
-    "face": "back",
-    "from": "Q2 pin 3",
-    "gauge": 26,
-    "id": "w137",
-    "kind": "wire",
-    "lengthMm": 11.1,
-    "to": "Q4 pin 3"
-   },
-   {
-    "color": "green",
-    "direct": true,
-    "face": "back",
-    "from": "Q4 pin 3",
-    "gauge": 26,
-    "id": "w138",
-    "kind": "wire",
-    "lengthMm": 16.8,
-    "to": "J2 pin 2"
-   },
-   {
     "color": "red",
     "direct": true,
     "face": "back",
@@ -9098,13 +8843,35 @@
    {
     "color": "red",
     "direct": true,
+    "face": "front",
+    "from": "R9 pin 1",
+    "gauge": 26,
+    "id": "w152",
+    "kind": "wire",
+    "lengthMm": 21.5,
+    "to": "hole B29"
+   },
+   {
+    "color": "red",
+    "direct": true,
+    "face": "front",
+    "from": "R10 pin 1",
+    "gauge": 26,
+    "id": "w154",
+    "kind": "wire",
+    "lengthMm": 22.1,
+    "to": "hole B29"
+   },
+   {
+    "color": "red",
+    "direct": true,
     "face": "back",
     "from": "Q1 pin 1",
     "gauge": 26,
-    "id": "w141",
+    "id": "w155",
     "kind": "wire",
-    "lengthMm": 11.1,
-    "to": "Q3 pin 1"
+    "lengthMm": 15.2,
+    "to": "C14 pin 1"
    },
    {
     "color": "red",
@@ -9112,43 +8879,270 @@
     "face": "back",
     "from": "Q3 pin 1",
     "gauge": 26,
-    "id": "w143",
+    "id": "w156",
     "kind": "wire",
-    "lengthMm": 40.5,
+    "lengthMm": 11.7,
+    "to": "C14 pin 1"
+   },
+   {
+    "color": "red",
+    "direct": true,
+    "face": "back",
+    "from": "C15 pin 1",
+    "gauge": 26,
+    "id": "w158",
+    "kind": "wire",
+    "lengthMm": 8.5,
     "to": "J2 pin 1"
    },
    {
-    "color": "yellow",
+    "color": "green",
     "direct": true,
     "face": "back",
-    "from": "Q2 pin 1",
-    "gauge": 30,
-    "id": "w145",
+    "from": "D1 pin 2",
+    "gauge": 26,
+    "id": "w159",
     "kind": "wire",
-    "lengthMm": 21.2,
-    "to": "Q1 pin 3"
+    "lengthMm": 8.5,
+    "to": "D2 pin 2"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "R6 pin 2",
+    "gauge": 26,
+    "id": "w160",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "C15 pin 2"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "J2 pin 2",
+    "gauge": 26,
+    "id": "w161",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "C15 pin 2"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "R6 pin 2",
+    "gauge": 26,
+    "id": "w162",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "D2 pin 2"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "R5 pin 2",
+    "gauge": 26,
+    "id": "w163",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "D1 pin 2"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "Q2 pin 3",
+    "gauge": 26,
+    "id": "w167",
+    "kind": "wire",
+    "lengthMm": 13.2,
+    "to": "C14 pin 2"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "R6 pin 2",
+    "gauge": 26,
+    "id": "w170",
+    "kind": "wire",
+    "lengthMm": 23,
+    "to": "Q4 pin 3"
+   },
+   {
+    "color": "green",
+    "direct": true,
+    "face": "back",
+    "from": "C14 pin 2",
+    "gauge": 26,
+    "id": "w171",
+    "kind": "wire",
+    "lengthMm": 13.2,
+    "to": "Q4 pin 3"
+   },
+   {
+    "color": "red",
+    "face": "back",
+    "from": "Q3 pin 1",
+    "gauge": 26,
+    "id": "w172",
+    "kind": "wire",
+    "lengthMm": 51.7,
+    "to": "U5 pin 10"
+   },
+   {
+    "color": "yellow",
+    "face": "front",
+    "from": "D2 pin 1",
+    "gauge": 30,
+    "id": "w173",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "to": "R6 pin 1"
+   },
+   {
+    "color": "yellow",
+    "face": "front",
+    "from": "D1 pin 1",
+    "gauge": 30,
+    "id": "w174",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "to": "R5 pin 1"
    },
    {
     "color": "yellow",
     "direct": true,
     "face": "back",
-    "from": "Q3 pin 3",
+    "from": "Q4 pin 2",
     "gauge": 30,
-    "id": "w146",
+    "id": "w175",
+    "kind": "wire",
+    "lengthMm": 16.8,
+    "to": "R6 pin 1"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "R5 pin 1",
+    "gauge": 30,
+    "id": "w176",
+    "kind": "wire",
+    "lengthMm": 29.4,
+    "to": "Q2 pin 2"
+   },
+   {
+    "color": "white",
+    "direct": true,
+    "face": "back",
+    "from": "R8 pin 2",
+    "gauge": 30,
+    "id": "w177",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "to": "J1 pin 2"
+   },
+   {
+    "color": "white",
+    "direct": true,
+    "face": "back",
+    "from": "J1 pin 1",
+    "gauge": 30,
+    "id": "w178",
+    "kind": "wire",
+    "lengthMm": 13.6,
+    "to": "R7 pin 2"
+   },
+   {
+    "color": "yellow",
+    "face": "front",
+    "from": "R7 pin 1",
+    "gauge": 30,
+    "id": "w180",
     "kind": "wire",
     "lengthMm": 21.2,
+    "to": "Q2 pin 1"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "front",
+    "from": "R8 pin 1",
+    "gauge": 30,
+    "id": "w181",
+    "kind": "wire",
+    "lengthMm": 20.8,
     "to": "Q4 pin 1"
    },
    {
     "color": "yellow",
     "direct": true,
-    "face": "back",
-    "from": "Q1 pin 2",
+    "face": "front",
+    "from": "Q2 pin 1",
     "gauge": 30,
-    "id": "w148",
+    "id": "w182",
     "kind": "wire",
-    "lengthMm": 27.7,
-    "to": "U4 pin 2"
+    "lengthMm": 19.6,
+    "to": "Q1 pin 3"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "front",
+    "from": "Q4 pin 1",
+    "gauge": 30,
+    "id": "w183",
+    "kind": "wire",
+    "lengthMm": 19.6,
+    "to": "Q3 pin 3"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "U4 pin 2",
+    "gauge": 30,
+    "id": "w185",
+    "kind": "wire",
+    "lengthMm": 13.6,
+    "to": "C12 pin 1"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "C12 pin 1",
+    "gauge": 30,
+    "id": "w186",
+    "kind": "wire",
+    "lengthMm": 18.7,
+    "to": "Q1 pin 2"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "C12 pin 2",
+    "gauge": 30,
+    "id": "w187",
+    "kind": "wire",
+    "lengthMm": 27.8,
+    "to": "Q2 pin 2"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "U4 pin 4",
+    "gauge": 30,
+    "id": "w188",
+    "kind": "wire",
+    "lengthMm": 14,
+    "to": "C13 pin 1"
    },
    {
     "color": "yellow",
@@ -9156,10 +9150,273 @@
     "face": "back",
     "from": "Q3 pin 2",
     "gauge": 30,
-    "id": "w149",
+    "id": "w189",
+    "kind": "wire",
+    "lengthMm": 16.8,
+    "to": "C13 pin 1"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "front",
+    "from": "Q4 pin 2",
+    "gauge": 30,
+    "id": "w190",
+    "kind": "wire",
+    "lengthMm": 27.4,
+    "to": "C13 pin 2"
+   },
+   {
+    "color": "yellow",
+    "face": "back",
+    "from": "Y1 pin 5",
+    "gauge": 30,
+    "id": "w193",
+    "kind": "wire",
+    "lengthMm": 41.6,
+    "to": "U2 pin 2"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "U2 pin 13",
+    "gauge": 30,
+    "id": "w194",
+    "kind": "wire",
+    "lengthMm": 15.2,
+    "to": "U3 pin 2"
+   },
+   {
+    "color": "white",
+    "face": "back",
+    "from": "U2 pin 9",
+    "gauge": 30,
+    "id": "w196",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "U2 pin 10"
+   },
+   {
+    "color": "white",
+    "face": "both",
+    "from": "U6 pin 11",
+    "gauge": 30,
+    "id": "w197",
+    "kind": "wire",
+    "lengthMm": 56.8,
+    "through": [
+     {
+      "hole": "G21",
+      "tapes": []
+     },
+     {
+      "hole": "I9",
+      "tapes": []
+     }
+    ],
+    "to": "U3 pin 1"
+   },
+   {
+    "color": "yellow",
+    "face": "both",
+    "from": "U6 pin 13",
+    "gauge": 30,
+    "id": "w198",
+    "kind": "wire",
+    "lengthMm": 39,
+    "through": [
+     {
+      "hole": "G19",
+      "tapes": []
+     }
+    ],
+    "to": "hole M13"
+   },
+   {
+    "color": "yellow",
+    "face": "back",
+    "from": "U6 pin 12",
+    "gauge": 30,
+    "id": "w199",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "U6 pin 13"
+   },
+   {
+    "color": "white",
+    "face": "both",
+    "from": "U2 pin 1",
+    "gauge": 30,
+    "id": "w202",
+    "kind": "wire",
+    "lengthMm": 44.1,
+    "through": [
+     {
+      "hole": "J2",
+      "tapes": [
+       "t19"
+      ]
+     }
+    ],
+    "to": "hole V2"
+   },
+   {
+    "color": "white",
+    "face": "both",
+    "from": "U2 pin 7",
+    "gauge": 30,
+    "id": "w203",
+    "kind": "wire",
+    "lengthMm": 23.8,
+    "through": [
+     {
+      "hole": "P2",
+      "tapes": [
+       "t19"
+      ]
+     }
+    ],
+    "to": "hole V2"
+   },
+   {
+    "color": "white",
+    "direct": true,
+    "face": "back",
+    "from": "U5 pin 9",
+    "gauge": 30,
+    "id": "w204",
     "kind": "wire",
     "lengthMm": 31.5,
-    "to": "U4 pin 4"
+    "to": "U6 pin 5"
+   },
+   {
+    "color": "white",
+    "direct": true,
+    "face": "back",
+    "from": "U6 pin 4",
+    "gauge": 30,
+    "id": "w205",
+    "kind": "wire",
+    "lengthMm": 31.5,
+    "to": "U5 pin 12"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "U3 pin 13",
+    "gauge": 30,
+    "id": "w206",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "to": "hole M13"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "U5 pin 11",
+    "gauge": 30,
+    "id": "w207",
+    "kind": "wire",
+    "lengthMm": 36.6,
+    "to": "U3 pin 13"
+   },
+   {
+    "color": "yellow",
+    "direct": true,
+    "face": "back",
+    "from": "U5 pin 3",
+    "gauge": 30,
+    "id": "w208",
+    "kind": "wire",
+    "lengthMm": 14,
+    "to": "U5 pin 11"
+   },
+   {
+    "color": "white",
+    "face": "both",
+    "from": "U6 pin 6",
+    "gauge": 30,
+    "id": "w210",
+    "kind": "wire",
+    "lengthMm": 18.7,
+    "through": [
+     {
+      "hole": "L23",
+      "tapes": []
+     }
+    ],
+    "to": "R10 pin 2"
+   },
+   {
+    "color": "white",
+    "direct": true,
+    "face": "both",
+    "from": "U4 pin 3",
+    "gauge": 30,
+    "id": "w213",
+    "kind": "wire",
+    "lengthMm": 35.2,
+    "through": [
+     {
+      "hole": "O37",
+      "tapes": []
+     }
+    ],
+    "to": "R4 pin 2"
+   },
+   {
+    "color": "white",
+    "direct": true,
+    "face": "back",
+    "from": "U4 pin 1",
+    "gauge": 30,
+    "id": "w214",
+    "kind": "wire",
+    "lengthMm": 20.8,
+    "to": "R3 pin 2"
+   },
+   {
+    "color": "black",
+    "face": "back",
+    "from": "U6 pin 9",
+    "gauge": 26,
+    "id": "w215",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "to": "hole F23"
+   },
+   {
+    "color": "black",
+    "face": "back",
+    "from": "U6 pin 10",
+    "gauge": 26,
+    "id": "w216",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "to": "hole F22"
+   },
+   {
+    "color": "bare",
+    "face": "back",
+    "from": "R9 pin 2",
+    "gauge": null,
+    "id": "j2",
+    "kind": "jumper",
+    "lengthMm": 0,
+    "to": "R3 pin 1"
+   },
+   {
+    "color": "bare",
+    "face": "back",
+    "from": "R4 pin 1",
+    "gauge": null,
+    "id": "j3",
+    "kind": "jumper",
+    "lengthMm": 0,
+    "to": "R10 pin 2"
    },
    {
     "color": "copper",
@@ -9307,6 +9564,16 @@
     "id": "t19",
     "kind": "tape",
     "lengthMm": 33.02,
+    "pierce": [
+     {
+      "hole": "J2",
+      "wire": "w202"
+     },
+     {
+      "hole": "P2",
+      "wire": "w203"
+     }
+    ],
     "to": "S2",
     "widthMm": 6
    },
@@ -9361,7 +9628,7 @@
     "widthMm": 6
    }
   ],
-  "fingerprint": "3ab15229-e21e7503",
+  "fingerprint": "57eeeb89-d3b8b534",
   "layoutName": "as-built",
   "nets": [
    {
@@ -9369,13 +9636,17 @@
      [
       "C10.1",
       "C11.1",
+      "C14.1",
+      "C15.1",
       "C7.1",
       "C8.1",
       "C9.1",
       "J2.1",
       "Q1.1",
       "Q3.1",
+      "R10.1",
       "R2.1",
+      "R9.1",
       "U2.16",
       "U3.10",
       "U3.16",
@@ -9389,24 +9660,10 @@
       "U5.4",
       "U6.14",
       "Y1.8"
-     ],
-     [
-      "C14.1"
-     ],
-     [
-      "C15.1"
-     ],
-     [
-      "R9.1"
-     ],
-     [
-      "R10.1"
      ]
     ],
     "name": "+5V",
-    "pending": [
-     "C4"
-    ],
+    "pending": [],
     "pins": [
      "C10.1",
      "C11.1",
@@ -9452,54 +9709,24 @@
      "B16",
      "B18",
      "B29",
-     "F4",
-     "F40",
-     "F42",
-     "I10",
-     "J17",
-     "J25",
-     "L2",
-     "L8",
-     "M2",
-     "M8",
-     "M33",
-     "M34",
-     "N2",
-     "N8",
-     "O2",
-     "O8",
-     "O34",
-     "P34",
-     "Q2",
-     "Q10",
      "T1",
-     "V10",
-     "W17",
-     "Y24",
-     "Y42"
+     "V10"
     ],
     "rail": false,
-    "shortWith": [
-     "-10V",
-     "GN1",
-     "GND",
-     "PH2"
-    ],
-    "status": "short"
+    "shortWith": [],
+    "status": "ok"
    },
    {
     "groups": [
      [
       "C14.2",
       "C15.2",
-      "R5.2"
-     ],
-     [
+      "D1.2",
+      "D2.2",
       "J2.2",
       "Q2.3",
-      "Q4.3"
-     ],
-     [
+      "Q4.3",
+      "R5.2",
       "R6.2"
      ]
     ],
@@ -9508,53 +9735,24 @@
     "pins": [
      "C14.2",
      "C15.2",
+     "D1.2",
+     "D2.2",
      "J2.2",
      "Q2.3",
      "Q4.3",
      "R5.2",
      "R6.2"
     ],
-    "points": [
-     "F4",
-     "F40",
-     "F42",
-     "I10",
-     "J17",
-     "J25",
-     "L2",
-     "L8",
-     "M2",
-     "M8",
-     "M33",
-     "M34",
-     "N2",
-     "N8",
-     "O2",
-     "O8",
-     "O34",
-     "P34",
-     "Q2",
-     "Q10",
-     "W17",
-     "Y24",
-     "Y42"
-    ],
+    "points": [],
     "rail": false,
-    "shortWith": [
-     "+5V",
-     "GN1",
-     "GND",
-     "PH2"
-    ],
-    "status": "short"
+    "shortWith": [],
+    "status": "ok"
    },
    {
     "groups": [
      [
       "Q1.3",
-      "Q2.1"
-     ],
-     [
+      "Q2.1",
       "R7.1"
      ]
     ],
@@ -9568,15 +9766,13 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
      [
       "Q3.3",
-      "Q4.1"
-     ],
-     [
+      "Q4.1",
       "R8.1"
      ]
     ],
@@ -9590,17 +9786,14 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
      [
-      "C12.2"
-     ],
-     [
-      "Q2.2"
-     ],
-     [
+      "C12.2",
+      "D1.1",
+      "Q2.2",
       "R5.1"
      ]
     ],
@@ -9608,52 +9801,21 @@
     "pending": [],
     "pins": [
      "C12.2",
+     "D1.1",
      "Q2.2",
      "R5.1"
     ],
-    "points": [
-     "F4",
-     "F40",
-     "F42",
-     "I10",
-     "J17",
-     "J25",
-     "L2",
-     "L8",
-     "M2",
-     "M8",
-     "M33",
-     "M34",
-     "N2",
-     "N8",
-     "O2",
-     "O8",
-     "O34",
-     "P34",
-     "Q2",
-     "Q10",
-     "W17",
-     "Y24",
-     "Y42"
-    ],
+    "points": [],
     "rail": false,
-    "shortWith": [
-     "+5V",
-     "-10V",
-     "GND",
-     "PH2"
-    ],
-    "status": "short"
+    "shortWith": [],
+    "status": "ok"
    },
    {
     "groups": [
      [
-      "C13.2"
-     ],
-     [
-      "Q4.2"
-     ],
-     [
+      "C13.2",
+      "D2.1",
+      "Q4.2",
       "R6.1"
      ]
     ],
@@ -9661,13 +9823,14 @@
     "pending": [],
     "pins": [
      "C13.2",
+     "D2.1",
      "Q4.2",
      "R6.1"
     ],
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
@@ -9694,14 +9857,14 @@
       "U4.7",
       "U4.9",
       "U5.7",
+      "U6.10",
       "U6.7",
+      "U6.9",
       "Y1.4"
      ]
     ],
     "name": "GND",
-    "pending": [
-     "C4"
-    ],
+    "pending": [],
     "pins": [
      "C10.2",
      "C11.2",
@@ -9725,11 +9888,15 @@
      "U4.7",
      "U4.9",
      "U5.7",
+     "U6.10",
      "U6.7",
+     "U6.9",
      "Y1.4"
     ],
     "points": [
      "F4",
+     "F22",
+     "F23",
      "F40",
      "F42",
      "I10",
@@ -9754,13 +9921,8 @@
      "Y42"
     ],
     "rail": false,
-    "shortWith": [
-     "+5V",
-     "-10V",
-     "GN1",
-     "PH2"
-    ],
-    "status": "short"
+    "shortWith": [],
+    "status": "ok"
    },
    {
     "groups": [
@@ -9837,9 +9999,7 @@
    {
     "groups": [
      [
-      "C12.1"
-     ],
-     [
+      "C12.1",
       "Q1.2",
       "U4.2"
      ]
@@ -9854,14 +10014,12 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
      [
-      "C13.1"
-     ],
-     [
+      "C13.1",
       "Q3.2",
       "U4.4"
      ]
@@ -9873,46 +10031,15 @@
      "Q3.2",
      "U4.4"
     ],
-    "points": [
-     "F4",
-     "F40",
-     "F42",
-     "I10",
-     "J17",
-     "J25",
-     "L2",
-     "L8",
-     "M2",
-     "M8",
-     "M33",
-     "M34",
-     "N2",
-     "N8",
-     "O2",
-     "O8",
-     "O34",
-     "P34",
-     "Q2",
-     "Q10",
-     "W17",
-     "Y24",
-     "Y42"
-    ],
+    "points": [],
     "rail": false,
-    "shortWith": [
-     "+5V",
-     "-10V",
-     "GN1",
-     "GND"
-    ],
-    "status": "short"
+    "shortWith": [],
+    "status": "ok"
    },
    {
     "groups": [
      [
-      "J1.1"
-     ],
-     [
+      "J1.1",
       "R7.2"
      ]
     ],
@@ -9925,16 +10052,14 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
      [
       "R3.1",
+      "R9.2",
       "U6.3"
-     ],
-     [
-      "R9.2"
      ]
     ],
     "name": "PHI1_N",
@@ -9947,14 +10072,12 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
      [
-      "J1.2"
-     ],
-     [
+      "J1.2",
       "R8.2"
      ]
     ],
@@ -9967,16 +10090,14 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
      [
+      "R10.2",
       "R4.1",
       "U6.6"
-     ],
-     [
-      "R10.2"
      ]
     ],
     "name": "PHI2_N",
@@ -9989,7 +10110,7 @@
     "points": [],
     "rail": false,
     "shortWith": [],
-    "status": "open"
+    "status": "ok"
    },
    {
     "groups": [
@@ -10070,42 +10191,6 @@
    {
     "groups": [
      [
-      "U6.8"
-     ]
-    ],
-    "name": "RESET_INV",
-    "pending": [],
-    "pins": [
-     "U6.8"
-    ],
-    "points": [],
-    "rail": false,
-    "shortWith": [],
-    "status": "ok"
-   },
-   {
-    "groups": [
-     [
-      "U6.10",
-      "U6.9"
-     ]
-    ],
-    "name": "RUN_5V",
-    "pending": [],
-    "pins": [
-     "U6.10",
-     "U6.9"
-    ],
-    "points": [
-     "D23"
-    ],
-    "rail": false,
-    "shortWith": [],
-    "status": "ok"
-   },
-   {
-    "groups": [
-     [
       "R2.2",
       "U2.1",
       "U2.10",
@@ -10175,189 +10260,7 @@
    }
   ],
   "offHole": [],
-  "opens": [
-   {
-    "groups": [
-     [
-      "C10.1",
-      "C11.1",
-      "C7.1",
-      "C8.1",
-      "C9.1",
-      "J2.1",
-      "Q1.1",
-      "Q3.1",
-      "R2.1",
-      "U2.16",
-      "U3.10",
-      "U3.16",
-      "U3.7",
-      "U3.9",
-      "U4.14",
-      "U5.1",
-      "U5.10",
-      "U5.13",
-      "U5.14",
-      "U5.4",
-      "U6.14",
-      "Y1.8"
-     ],
-     [
-      "C14.1"
-     ],
-     [
-      "C15.1"
-     ],
-     [
-      "R9.1"
-     ],
-     [
-      "R10.1"
-     ]
-    ],
-    "net": "+5V"
-   },
-   {
-    "groups": [
-     [
-      "C14.2",
-      "C15.2",
-      "R5.2"
-     ],
-     [
-      "J2.2",
-      "Q2.3",
-      "Q4.3"
-     ],
-     [
-      "R6.2"
-     ]
-    ],
-    "net": "-10V"
-   },
-   {
-    "groups": [
-     [
-      "Q1.3",
-      "Q2.1"
-     ],
-     [
-      "R7.1"
-     ]
-    ],
-    "net": "DOUT1"
-   },
-   {
-    "groups": [
-     [
-      "Q3.3",
-      "Q4.1"
-     ],
-     [
-      "R8.1"
-     ]
-    ],
-    "net": "DOUT2"
-   },
-   {
-    "groups": [
-     [
-      "C12.2"
-     ],
-     [
-      "Q2.2"
-     ],
-     [
-      "R5.1"
-     ]
-    ],
-    "net": "GN1"
-   },
-   {
-    "groups": [
-     [
-      "C13.2"
-     ],
-     [
-      "Q4.2"
-     ],
-     [
-      "R6.1"
-     ]
-    ],
-    "net": "GN2"
-   },
-   {
-    "groups": [
-     [
-      "C12.1"
-     ],
-     [
-      "Q1.2",
-      "U4.2"
-     ]
-    ],
-    "net": "PH1"
-   },
-   {
-    "groups": [
-     [
-      "C13.1"
-     ],
-     [
-      "Q3.2",
-      "U4.4"
-     ]
-    ],
-    "net": "PH2"
-   },
-   {
-    "groups": [
-     [
-      "J1.1"
-     ],
-     [
-      "R7.2"
-     ]
-    ],
-    "net": "PHI1_CLK"
-   },
-   {
-    "groups": [
-     [
-      "R3.1",
-      "U6.3"
-     ],
-     [
-      "R9.2"
-     ]
-    ],
-    "net": "PHI1_N"
-   },
-   {
-    "groups": [
-     [
-      "J1.2"
-     ],
-     [
-      "R8.2"
-     ]
-    ],
-    "net": "PHI2_CLK"
-   },
-   {
-    "groups": [
-     [
-      "R4.1",
-      "U6.6"
-     ],
-     [
-      "R10.2"
-     ]
-    ],
-    "net": "PHI2_N"
-   }
-  ],
+  "opens": [],
   "order": [
    {
     "face": "back",
@@ -10474,7 +10377,7 @@
     "kind": "tape",
     "lengthMm": 33.02,
     "lift": 0,
-    "reason": "copper tape on the back: stick it down first"
+    "reason": "copper tape on the back: stick it down first, then pierce it at J2 (w202), P2 (w203)"
    },
    {
     "face": "back",
@@ -10696,6 +10599,30 @@
     "face": "back",
     "group": "ground",
     "id": "w12",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "lift": 0,
+    "reason": "ground (GND), lies flat",
+    "refs": [
+     "U6"
+    ]
+   },
+   {
+    "face": "back",
+    "group": "ground",
+    "id": "w215",
+    "kind": "wire",
+    "lengthMm": 11.1,
+    "lift": 0,
+    "reason": "ground (GND), lies flat",
+    "refs": [
+     "U6"
+    ]
+   },
+   {
+    "face": "back",
+    "group": "ground",
+    "id": "w216",
     "kind": "wire",
     "lengthMm": 11.1,
     "lift": 0,
@@ -10991,18 +10918,6 @@
    {
     "face": "back",
     "group": "supply",
-    "id": "w57",
-    "kind": "wire",
-    "lengthMm": 36.5,
-    "lift": 0,
-    "reason": "supply (+5V), lies flat",
-    "refs": [
-     "U3"
-    ]
-   },
-   {
-    "face": "back",
-    "group": "supply",
     "id": "w135",
     "kind": "wire",
     "lengthMm": 39,
@@ -11022,6 +10937,19 @@
     "reason": "supply (+5V), lies flat",
     "refs": [
      "U3"
+    ]
+   },
+   {
+    "face": "back",
+    "group": "supply",
+    "id": "w172",
+    "kind": "wire",
+    "lengthMm": 51.7,
+    "lift": 0,
+    "reason": "supply (+5V), lies flat",
+    "refs": [
+     "Q3",
+     "U5"
     ]
    },
    {
@@ -11047,21 +10975,34 @@
     ]
    },
    {
-    "face": "front",
+    "face": "back",
     "group": "signal",
-    "id": "w109",
+    "id": "j2",
+    "kind": "jumper",
+    "lengthMm": 0,
+    "lift": 0,
+    "reason": "lies flat",
+    "refs": [
+     "R9",
+     "R3"
+    ]
+   },
+   {
+    "face": "back",
+    "group": "signal",
+    "id": "w196",
     "kind": "wire",
     "lengthMm": 8.5,
     "lift": 0,
     "reason": "lies flat",
     "refs": [
-     "U3"
+     "U2"
     ]
    },
    {
-    "face": "front",
+    "face": "back",
     "group": "signal",
-    "id": "w83",
+    "id": "w199",
     "kind": "wire",
     "lengthMm": 8.5,
     "lift": 0,
@@ -11073,25 +11014,40 @@
    {
     "face": "front",
     "group": "signal",
-    "id": "w85",
+    "id": "w173",
     "kind": "wire",
-    "lengthMm": 8.5,
+    "lengthMm": 11.1,
     "lift": 0,
     "reason": "lies flat",
     "refs": [
-     "U6"
+     "D2",
+     "R6"
     ]
    },
    {
     "face": "front",
     "group": "signal",
-    "id": "w86",
+    "id": "w174",
     "kind": "wire",
-    "lengthMm": 16.2,
+    "lengthMm": 11.1,
     "lift": 0,
     "reason": "lies flat",
     "refs": [
-     "U6"
+     "D1",
+     "R5"
+    ]
+   },
+   {
+    "face": "both",
+    "group": "signal",
+    "id": "w210",
+    "kind": "wire",
+    "lengthMm": 18.7,
+    "lift": 0,
+    "reason": "lies flat",
+    "refs": [
+     "U6",
+     "R10"
     ]
    },
    {
@@ -11109,7 +11065,20 @@
    {
     "face": "front",
     "group": "signal",
-    "id": "w90",
+    "id": "w180",
+    "kind": "wire",
+    "lengthMm": 21.2,
+    "lift": 0,
+    "reason": "lies flat",
+    "refs": [
+     "R7",
+     "Q2"
+    ]
+   },
+   {
+    "face": "both",
+    "group": "signal",
+    "id": "w203",
     "kind": "wire",
     "lengthMm": 23.8,
     "lift": 0,
@@ -11119,9 +11088,22 @@
     ]
    },
    {
-    "face": "front",
+    "face": "both",
     "group": "signal",
-    "id": "w113",
+    "id": "w133",
+    "kind": "wire",
+    "lengthMm": 28.9,
+    "lift": 0,
+    "reason": "lies flat",
+    "refs": [
+     "U2",
+     "R2"
+    ]
+   },
+   {
+    "face": "both",
+    "group": "signal",
+    "id": "w198",
     "kind": "wire",
     "lengthMm": 39,
     "lift": 0,
@@ -11131,9 +11113,9 @@
     ]
    },
    {
-    "face": "front",
+    "face": "both",
     "group": "signal",
-    "id": "w89",
+    "id": "w202",
     "kind": "wire",
     "lengthMm": 44.1,
     "lift": 0,
@@ -11143,11 +11125,11 @@
     ]
    },
    {
-    "face": "front",
+    "face": "both",
     "group": "signal",
-    "id": "w82",
+    "id": "w197",
     "kind": "wire",
-    "lengthMm": 51.7,
+    "lengthMm": 56.8,
     "lift": 0,
     "reason": "lies flat",
     "refs": [
@@ -11156,67 +11138,181 @@
     ]
    },
    {
-    "face": "front",
-    "group": "signal",
-    "id": "w114",
-    "kind": "wire",
-    "lengthMm": 56.8,
-    "lift": 0,
-    "reason": "lies flat",
-    "refs": [
-     "U5"
-    ]
-   },
-   {
-    "face": "front",
-    "group": "signal",
-    "id": "w77",
-    "kind": "wire",
-    "lengthMm": 21.2,
-    "lift": 1,
-    "reason": "lies over 1 level of wire: after what it crosses",
-    "refs": [
-     "U2",
-     "R2"
-    ]
-   },
-   {
-    "face": "both",
-    "group": "signal",
-    "id": "w133",
-    "kind": "wire",
-    "lengthMm": 28.9,
-    "lift": 1,
-    "reason": "lies over 1 level of wire: after what it crosses",
-    "refs": [
-     "U2",
-     "R2"
-    ]
-   },
-   {
     "face": "back",
     "group": "signal",
-    "id": "w132",
+    "id": "w193",
     "kind": "wire",
-    "lengthMm": 31.4,
-    "lift": 2,
-    "reason": "lies over 2 levels of wire: after what it crosses",
+    "lengthMm": 41.6,
+    "lift": 1,
+    "reason": "lies over 1 level of wire: after what it crosses",
     "refs": [
      "Y1",
      "U2"
     ]
    },
    {
+    "face": "back",
+    "group": "signal",
+    "id": "j3",
+    "kind": "jumper",
+    "lengthMm": 0,
+    "lift": 3,
+    "reason": "lies over 3 levels of wire: after what it crosses",
+    "refs": [
+     "R4",
+     "R10"
+    ]
+   },
+   {
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w137",
+    "id": "w158",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, on supply (+5V), lies on the board",
+    "refs": [
+     "C15",
+     "J2"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w159",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, on supply (-10V), lies on the board",
+    "refs": [
+     "D1",
+     "D2"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w160",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, on supply (-10V), lies on the board",
+    "refs": [
+     "R6",
+     "C15"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w161",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, on supply (-10V), lies on the board",
+    "refs": [
+     "J2",
+     "C15"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w162",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, on supply (-10V), lies on the board",
+    "refs": [
+     "R6",
+     "D2"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w163",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, on supply (-10V), lies on the board",
+    "refs": [
+     "R5",
+     "D1"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w206",
+    "kind": "wire",
+    "lengthMm": 8.5,
+    "lift": 0,
+    "reason": "direct, lies on the board",
+    "refs": [
+     "U3"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w177",
     "kind": "wire",
     "lengthMm": 11.1,
+    "lift": 0,
+    "reason": "direct, lies on the board",
+    "refs": [
+     "R8",
+     "J1"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w156",
+    "kind": "wire",
+    "lengthMm": 11.7,
+    "lift": 0,
+    "reason": "direct, on supply (+5V), lies on the board",
+    "refs": [
+     "Q3",
+     "C14"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w167",
+    "kind": "wire",
+    "lengthMm": 13.2,
     "lift": 0,
     "reason": "direct, on supply (-10V), lies on the board",
     "refs": [
      "Q2",
+     "C14"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w171",
+    "kind": "wire",
+    "lengthMm": 13.2,
+    "lift": 0,
+    "reason": "direct, on supply (-10V), lies on the board",
+    "refs": [
+     "C14",
      "Q4"
     ]
    },
@@ -11224,14 +11320,55 @@
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w141",
+    "id": "w178",
     "kind": "wire",
-    "lengthMm": 11.1,
+    "lengthMm": 13.6,
     "lift": 0,
-    "reason": "direct, on supply (+5V), lies on the board",
+    "reason": "direct, lies on the board",
     "refs": [
-     "Q1",
-     "Q3"
+     "J1",
+     "R7"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w185",
+    "kind": "wire",
+    "lengthMm": 13.6,
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
+    "refs": [
+     "U4",
+     "C12"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w188",
+    "kind": "wire",
+    "lengthMm": 14,
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
+    "refs": [
+     "U4",
+     "C13"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w208",
+    "kind": "wire",
+    "lengthMm": 14,
+    "lift": 0,
+    "reason": "direct, lies on the board",
+    "refs": [
+     "U5"
     ]
    },
    {
@@ -11251,14 +11388,70 @@
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w138",
+    "id": "w155",
+    "kind": "wire",
+    "lengthMm": 15.2,
+    "lift": 0,
+    "reason": "direct, on supply (+5V), lies on the board",
+    "refs": [
+     "Q1",
+     "C14"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w194",
+    "kind": "wire",
+    "lengthMm": 15.2,
+    "lift": 0,
+    "reason": "direct, lies on the board",
+    "refs": [
+     "U2",
+     "U3"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w175",
     "kind": "wire",
     "lengthMm": 16.8,
     "lift": 0,
-    "reason": "direct, on supply (-10V), lies on the board",
+    "reason": "direct, lies on the board",
     "refs": [
      "Q4",
-     "J2"
+     "R6"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w189",
+    "kind": "wire",
+    "lengthMm": 16.8,
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
+    "refs": [
+     "Q3",
+     "C13"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w186",
+    "kind": "wire",
+    "lengthMm": 18.7,
+    "lift": 2,
+    "reason": "direct, lies over 2 levels of wire: after what it crosses",
+    "refs": [
+     "C12",
+     "Q1"
     ]
    },
    {
@@ -11278,6 +11471,20 @@
     "direct": true,
     "face": "back",
     "group": "direct",
+    "id": "w214",
+    "kind": "wire",
+    "lengthMm": 20.8,
+    "lift": 0,
+    "reason": "direct, lies on the board",
+    "refs": [
+     "U4",
+     "R3"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
     "id": "w140",
     "kind": "wire",
     "lengthMm": 21.2,
@@ -11291,27 +11498,13 @@
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w145",
+    "id": "w170",
     "kind": "wire",
-    "lengthMm": 21.2,
+    "lengthMm": 23,
     "lift": 0,
-    "reason": "direct, lies on the board",
+    "reason": "direct, on supply (-10V), lies on the board",
     "refs": [
-     "Q2",
-     "Q1"
-    ]
-   },
-   {
-    "direct": true,
-    "face": "back",
-    "group": "direct",
-    "id": "w146",
-    "kind": "wire",
-    "lengthMm": 21.2,
-    "lift": 0,
-    "reason": "direct, lies on the board",
-    "refs": [
-     "Q3",
+     "R6",
      "Q4"
     ]
    },
@@ -11319,28 +11512,69 @@
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w148",
+    "id": "w187",
     "kind": "wire",
-    "lengthMm": 27.7,
-    "lift": 1,
-    "reason": "direct, lies over 1 level of wire: after what it crosses",
+    "lengthMm": 27.8,
+    "lift": 2,
+    "reason": "direct, lies over 2 levels of wire: after what it crosses",
     "refs": [
-     "Q1",
-     "U4"
+     "C12",
+     "Q2"
     ]
    },
    {
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w149",
+    "id": "w57",
+    "kind": "wire",
+    "lengthMm": 28.7,
+    "lift": 1,
+    "reason": "direct, on supply (+5V), lies over 1 level of wire: after what it crosses",
+    "refs": [
+     "U3"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w176",
+    "kind": "wire",
+    "lengthMm": 29.4,
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
+    "refs": [
+     "R5",
+     "Q2"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w204",
     "kind": "wire",
     "lengthMm": 31.5,
-    "lift": 2,
-    "reason": "direct, lies over 2 levels of wire: after what it crosses",
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
     "refs": [
-     "Q3",
-     "U4"
+     "U5",
+     "U6"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "back",
+    "group": "direct",
+    "id": "w205",
+    "kind": "wire",
+    "lengthMm": 31.5,
+    "lift": 0,
+    "reason": "direct, lies on the board",
+    "refs": [
+     "U6",
+     "U5"
     ]
    },
    {
@@ -11350,8 +11584,8 @@
     "id": "w96",
     "kind": "wire",
     "lengthMm": 31.9,
-    "lift": 0,
-    "reason": "direct, lies on the board",
+    "lift": 2,
+    "reason": "direct, lies over 2 levels of wire: after what it crosses",
     "refs": [
      "R3",
      "U6"
@@ -11364,8 +11598,8 @@
     "id": "w93",
     "kind": "wire",
     "lengthMm": 34.4,
-    "lift": 0,
-    "reason": "direct, lies on the board",
+    "lift": 2,
+    "reason": "direct, lies over 2 levels of wire: after what it crosses",
     "refs": [
      "U5",
      "U6"
@@ -11375,14 +11609,14 @@
     "direct": true,
     "face": "back",
     "group": "direct",
-    "id": "w143",
+    "id": "w207",
     "kind": "wire",
-    "lengthMm": 40.5,
-    "lift": 0,
-    "reason": "direct, on supply (+5V), lies on the board",
+    "lengthMm": 36.6,
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
     "refs": [
-     "Q3",
-     "J2"
+     "U5",
+     "U3"
     ]
    },
    {
@@ -11403,20 +11637,6 @@
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w70",
-    "kind": "wire",
-    "lengthMm": 15.2,
-    "lift": 0,
-    "reason": "direct, lies on the board",
-    "refs": [
-     "U2",
-     "U3"
-    ]
-   },
-   {
-    "direct": true,
-    "face": "front",
-    "group": "direct",
     "id": "w81",
     "kind": "wire",
     "lengthMm": 18.7,
@@ -11431,97 +11651,96 @@
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w127",
+    "id": "w182",
     "kind": "wire",
-    "lengthMm": 18.7,
+    "lengthMm": 19.6,
     "lift": 0,
     "reason": "direct, lies on the board",
     "refs": [
-     "U6",
-     "R4"
+     "Q2",
+     "Q1"
     ]
    },
    {
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w79",
+    "id": "w183",
     "kind": "wire",
-    "lengthMm": 19.8,
+    "lengthMm": 19.6,
     "lift": 0,
-    "reason": "direct, on supply (+5V), lies on the board",
+    "reason": "direct, lies on the board",
     "refs": [
-     "R2",
-     "U3"
+     "Q4",
+     "Q3"
     ]
    },
    {
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w130",
+    "id": "w181",
     "kind": "wire",
     "lengthMm": 20.8,
     "lift": 0,
     "reason": "direct, lies on the board",
     "refs": [
-     "R3",
-     "U4"
+     "R8",
+     "Q4"
     ]
    },
    {
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w91",
+    "id": "w152",
     "kind": "wire",
-    "lengthMm": 31.5,
+    "lengthMm": 21.5,
     "lift": 0,
-    "reason": "direct, lies on the board",
+    "reason": "direct, on supply (+5V), lies on the board",
     "refs": [
-     "U6",
-     "U5"
+     "R9"
     ]
    },
    {
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w92",
+    "id": "w154",
     "kind": "wire",
-    "lengthMm": 31.5,
+    "lengthMm": 22.1,
     "lift": 0,
-    "reason": "direct, lies on the board",
+    "reason": "direct, on supply (+5V), lies on the board",
     "refs": [
-     "U5",
-     "U6"
+     "R10"
     ]
    },
    {
     "direct": true,
     "face": "front",
     "group": "direct",
-    "id": "w129",
+    "id": "w190",
     "kind": "wire",
-    "lengthMm": 33.8,
-    "lift": 0,
-    "reason": "direct, lies on the board",
-    "refs": [
-     "R4",
-     "U4"
-    ]
-   },
-   {
-    "direct": true,
-    "face": "front",
-    "group": "direct",
-    "id": "w112",
-    "kind": "wire",
-    "lengthMm": 34.7,
+    "lengthMm": 27.4,
     "lift": 1,
     "reason": "direct, lies over 1 level of wire: after what it crosses",
     "refs": [
-     "U5"
+     "Q4",
+     "C13"
+    ]
+   },
+   {
+    "direct": true,
+    "face": "both",
+    "group": "direct",
+    "id": "w213",
+    "kind": "wire",
+    "lengthMm": 35.2,
+    "lift": 1,
+    "reason": "direct, lies over 1 level of wire: after what it crosses",
+    "refs": [
+     "U4",
+     "R4"
     ]
    }
   ],
@@ -11618,51 +11837,51 @@
    },
    {
     "first": {
-     "hole": "S39",
-     "label": "S39",
+     "hole": "Q36",
+     "label": "Q36",
      "num": "1"
     },
     "height": 6,
     "kind": "disc",
     "last": {
-     "hole": "S41",
-     "label": "S41",
+     "hole": "Q35",
+     "label": "Q35",
      "num": "2"
     },
     "pins": 2,
     "ref": "C12",
     "socket": false,
-    "value": "1nF C0G"
+    "value": "0.1uF"
    },
    {
     "first": {
-     "hole": "R33",
-     "label": "R33",
+     "hole": "Q39",
+     "label": "Q39",
      "num": "1"
     },
     "height": 6,
     "kind": "disc",
     "last": {
-     "hole": "R35",
-     "label": "R35",
+     "hole": "Q40",
+     "label": "Q40",
      "num": "2"
     },
     "pins": 2,
     "ref": "C13",
     "socket": false,
-    "value": "1nF C0G"
+    "value": "0.1uF"
    },
    {
     "first": {
-     "hole": "W26",
-     "label": "W26",
+     "hole": "V38",
+     "label": "V38",
      "num": "1"
     },
     "height": 6,
     "kind": "disc",
     "last": {
-     "hole": "W28",
-     "label": "W28",
+     "hole": "V37",
+     "label": "V37",
      "num": "2"
     },
     "pins": 2,
@@ -11672,15 +11891,15 @@
    },
    {
     "first": {
-     "hole": "U26",
-     "label": "U26",
+     "hole": "AB28",
+     "label": "AB28",
      "num": "1"
     },
     "height": 6,
     "kind": "disc",
     "last": {
-     "hole": "U28",
-     "label": "U28",
+     "hole": "AA28",
+     "label": "AA28",
      "num": "2"
     },
     "pins": 2,
@@ -11690,15 +11909,51 @@
    },
    {
     "first": {
-     "hole": "AD35",
-     "label": "AD35",
+     "hole": "AC32",
+     "label": "AC32",
+     "num": "1"
+    },
+    "height": 2.5,
+    "kind": "do35",
+    "last": {
+     "hole": "AC29",
+     "label": "AC29",
+     "num": "2"
+    },
+    "pins": 2,
+    "ref": "D1",
+    "socket": false,
+    "value": "1N4148"
+   },
+   {
+    "first": {
+     "hole": "AB32",
+     "label": "AB32",
+     "num": "1"
+    },
+    "height": 2.5,
+    "kind": "do35",
+    "last": {
+     "hole": "AB29",
+     "label": "AB29",
+     "num": "2"
+    },
+    "pins": 2,
+    "ref": "D2",
+    "socket": false,
+    "value": "1N4148"
+   },
+   {
+    "first": {
+     "hole": "AD34",
+     "label": "AD34",
      "num": "1"
     },
     "height": 2.5,
     "kind": "header",
     "last": {
-     "hole": "AD34",
-     "label": "AD34",
+     "hole": "AC34",
+     "label": "AC34",
      "num": "2"
     },
     "pins": 2,
@@ -11726,15 +11981,15 @@
    },
    {
     "first": {
-     "hole": "V40",
-     "label": "V40",
+     "hole": "T41",
+     "label": "T41",
      "num": "1"
     },
     "height": 7.3,
     "kind": "to92",
     "last": {
-     "hole": "V38",
-     "label": "V38",
+     "hole": "T39",
+     "label": "T39",
      "num": "3"
     },
     "pins": 3,
@@ -11744,15 +11999,15 @@
    },
    {
     "first": {
-     "hole": "V32",
-     "label": "V32",
+     "hole": "X41",
+     "label": "X41",
      "num": "1"
     },
     "height": 7.3,
     "kind": "to92",
     "last": {
-     "hole": "V30",
-     "label": "V30",
+     "hole": "X39",
+     "label": "X39",
      "num": "3"
     },
     "pins": 3,
@@ -11762,15 +12017,15 @@
    },
    {
     "first": {
-     "hole": "X40",
-     "label": "X40",
+     "hole": "T37",
+     "label": "T37",
      "num": "1"
     },
     "height": 7.3,
     "kind": "to92",
     "last": {
-     "hole": "X38",
-     "label": "X38",
+     "hole": "T35",
+     "label": "T35",
      "num": "3"
     },
     "pins": 3,
@@ -11780,15 +12035,15 @@
    },
    {
     "first": {
-     "hole": "X32",
-     "label": "X32",
+     "hole": "X37",
+     "label": "X37",
      "num": "1"
     },
     "height": 7.3,
     "kind": "to92",
     "last": {
-     "hole": "X30",
-     "label": "X30",
+     "hole": "X35",
+     "label": "X35",
      "num": "3"
     },
     "pins": 3,
@@ -11852,15 +12107,15 @@
    },
    {
     "first": {
-     "hole": "Z35",
-     "label": "Z35",
+     "hole": "AD33",
+     "label": "AD33",
      "num": "1"
     },
     "height": 2.5,
     "kind": "axial",
     "last": {
-     "hole": "Z39",
-     "label": "Z39",
+     "hole": "AD29",
+     "label": "AD29",
      "num": "2"
     },
     "pins": 2,
@@ -11870,15 +12125,15 @@
    },
    {
     "first": {
-     "hole": "AB35",
-     "label": "AB35",
+     "hole": "AA33",
+     "label": "AA33",
      "num": "1"
     },
     "height": 2.5,
     "kind": "axial",
     "last": {
-     "hole": "AB39",
-     "label": "AB39",
+     "hole": "AA29",
+     "label": "AA29",
      "num": "2"
     },
     "pins": 2,
@@ -11888,15 +12143,15 @@
    },
    {
     "first": {
-     "hole": "AD17",
-     "label": "AD17",
+     "hole": "AD41",
+     "label": "AD41",
      "num": "1"
     },
     "height": 2.5,
     "kind": "axial",
     "last": {
-     "hole": "AD21",
-     "label": "AD21",
+     "hole": "AD37",
+     "label": "AD37",
      "num": "2"
     },
     "pins": 2,
@@ -11906,15 +12161,15 @@
    },
    {
     "first": {
-     "hole": "AD22",
-     "label": "AD22",
+     "hole": "AC40",
+     "label": "AC40",
      "num": "1"
     },
     "height": 2.5,
     "kind": "axial",
     "last": {
-     "hole": "AD26",
-     "label": "AD26",
+     "hole": "AC36",
+     "label": "AC36",
      "num": "2"
     },
     "pins": 2,
@@ -11924,15 +12179,15 @@
    },
    {
     "first": {
-     "hole": "T31",
-     "label": "T31",
+     "hole": "H30",
+     "label": "H30",
      "num": "1"
     },
     "height": 2.5,
     "kind": "axial",
     "last": {
-     "hole": "T35",
-     "label": "T35",
+     "hole": "L30",
+     "label": "L30",
      "num": "2"
     },
     "pins": 2,
@@ -11942,15 +12197,15 @@
    },
    {
     "first": {
-     "hole": "AD38",
-     "label": "AD38",
+     "hole": "H27",
+     "label": "H27",
      "num": "1"
     },
     "height": 2.5,
     "kind": "axial",
     "last": {
-     "hole": "AD42",
-     "label": "AD42",
+     "hole": "L27",
+     "label": "L27",
      "num": "2"
     },
     "pins": 2,
@@ -12067,75 +12322,21 @@
     "value": "24.545MHz"
    }
   ],
-  "shorts": [
-   {
-    "holes": [
-     "J16",
-     "H4",
-     "W16",
-     "L33",
-     "H10",
-     "R33",
-     "W26",
-     "W28"
-    ],
-    "nets": [
-     "+5V",
-     "-10V",
-     "GN1",
-     "GND",
-     "PH2"
-    ],
-    "pins": [
-     "C10.2",
-     "C11.2",
-     "C13.1",
-     "C14.1",
-     "C14.2",
-     "C15.2",
-     "C7.2",
-     "C8.2",
-     "C9.2",
-     "J2.3",
-     "R5.1",
-     "R5.2",
-     "U2.3",
-     "U2.4",
-     "U2.5",
-     "U2.6",
-     "U2.8",
-     "U3.3",
-     "U3.4",
-     "U3.5",
-     "U3.6",
-     "U3.8",
-     "U4.11",
-     "U4.13",
-     "U4.5",
-     "U4.7",
-     "U4.9",
-     "U5.7",
-     "U6.7",
-     "Y1.4"
-    ]
-   }
-  ],
+  "shorts": [],
   "summary": {
-   "advisories": 4,
-   "blockers": 40,
-   "jumpers": 0,
-   "nets": 26,
-   "netsOk": 13,
-   "opens": 12,
-   "shorts": 1,
+   "advisories": 2,
+   "blockers": 0,
+   "jumpers": 2,
+   "nets": 24,
+   "netsOk": 24,
+   "opens": 0,
+   "shorts": 0,
    "tapes": 17,
-   "unplaced": 1,
-   "wires": 81
+   "unplaced": 0,
+   "wires": 102
   },
-  "unplaced": [
-   "C4"
-  ],
-  "verdict": "fail"
+  "unplaced": [],
+  "verdict": "pass"
  },
  "sheet": null,
  "solderPoints": [
@@ -12265,29 +12466,39 @@
    "label": "B29",
    "net": "+5V",
    "wires": [
-    "w135"
-   ]
-  },
-  {
-   "hole": "D23",
-   "label": "D23",
-   "net": "RUN_5V",
-   "wires": [
-    "w86"
+    "w135",
+    "w152",
+    "w154"
    ]
   },
   {
    "hole": "F4",
    "label": "F4",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w25"
    ]
   },
   {
+   "hole": "F22",
+   "label": "F22",
+   "net": "GND",
+   "wires": [
+    "w216"
+   ]
+  },
+  {
+   "hole": "F23",
+   "label": "F23",
+   "net": "GND",
+   "wires": [
+    "w215"
+   ]
+  },
+  {
    "hole": "F40",
    "label": "F40",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w7"
    ]
@@ -12295,7 +12506,7 @@
   {
    "hole": "F42",
    "label": "F42",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w1"
    ]
@@ -12303,7 +12514,7 @@
   {
    "hole": "I10",
    "label": "I10",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w26"
    ]
@@ -12311,7 +12522,7 @@
   {
    "hole": "J17",
    "label": "J17",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w14"
    ]
@@ -12319,7 +12530,7 @@
   {
    "hole": "J25",
    "label": "J25",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w12"
    ]
@@ -12327,7 +12538,7 @@
   {
    "hole": "L2",
    "label": "L2",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w31"
    ]
@@ -12335,7 +12546,7 @@
   {
    "hole": "L8",
    "label": "L8",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w27"
    ]
@@ -12343,7 +12554,7 @@
   {
    "hole": "M2",
    "label": "M2",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w32"
    ]
@@ -12351,7 +12562,7 @@
   {
    "hole": "M8",
    "label": "M8",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w28"
    ]
@@ -12361,16 +12572,14 @@
    "label": "M13",
    "net": "/TICK",
    "wires": [
-    "w109",
-    "w112",
-    "w113",
-    "w114"
+    "w198",
+    "w206"
    ]
   },
   {
    "hole": "M33",
    "label": "M33",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w10"
    ]
@@ -12378,7 +12587,7 @@
   {
    "hole": "M34",
    "label": "M34",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w6",
     "w9"
@@ -12387,7 +12596,7 @@
   {
    "hole": "N2",
    "label": "N2",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w33"
    ]
@@ -12395,7 +12604,7 @@
   {
    "hole": "N8",
    "label": "N8",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w30"
    ]
@@ -12403,7 +12612,7 @@
   {
    "hole": "O2",
    "label": "O2",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w34"
    ]
@@ -12411,7 +12620,7 @@
   {
    "hole": "O8",
    "label": "O8",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w29"
    ]
@@ -12419,7 +12628,7 @@
   {
    "hole": "O34",
    "label": "O34",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w5"
    ]
@@ -12427,7 +12636,7 @@
   {
    "hole": "P34",
    "label": "P34",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w4"
    ]
@@ -12435,7 +12644,7 @@
   {
    "hole": "Q2",
    "label": "Q2",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w35"
    ]
@@ -12443,7 +12652,7 @@
   {
    "hole": "Q10",
    "label": "Q10",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w20"
    ]
@@ -12464,8 +12673,8 @@
    "net": "/S163_HI",
    "wires": [
     "w76",
-    "w89",
-    "w90"
+    "w202",
+    "w203"
    ]
   },
   {
@@ -12480,7 +12689,7 @@
   {
    "hole": "W17",
    "label": "W17",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w15"
    ]
@@ -12488,7 +12697,7 @@
   {
    "hole": "Y24",
    "label": "Y24",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w17"
    ]
@@ -12496,23 +12705,23 @@
   {
    "hole": "Y42",
    "label": "Y42",
-   "net": "+5V + -10V + /GN1 + GND + PH2",
+   "net": "GND",
    "wires": [
     "w1"
    ]
   }
  ],
  "summary": {
-  "advisories": 4,
-  "blockers": 40,
-  "jumpers": 0,
-  "nets": 26,
-  "netsOk": 13,
-  "opens": 12,
-  "shorts": 1,
+  "advisories": 2,
+  "blockers": 0,
+  "jumpers": 2,
+  "nets": 24,
+  "netsOk": 24,
+  "opens": 0,
+  "shorts": 0,
   "tapes": 17,
-  "unplaced": 1,
-  "wires": 81
+  "unplaced": 0,
+  "wires": 102
  },
  "tapes": [
   {
@@ -12604,11 +12813,7 @@
    "id": "t1",
    "lengthMm": 101.6,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12693,11 +12898,7 @@
    "id": "t3",
    "lengthMm": 91.44,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12754,11 +12955,7 @@
    "id": "t4",
    "lengthMm": 55.88,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12797,11 +12994,7 @@
    "id": "t6",
    "lengthMm": 33.02,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12840,11 +13033,7 @@
    "id": "t7",
    "lengthMm": 33.02,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12883,11 +13072,7 @@
    "id": "t9",
    "lengthMm": 33.02,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12910,11 +13095,7 @@
    "id": "t11",
    "lengthMm": 12.7,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -12967,11 +13148,7 @@
    "id": "t12",
    "lengthMm": 50.8,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -13028,11 +13205,7 @@
    "id": "t15",
    "lengthMm": 55.88,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -13073,11 +13246,7 @@
    "id": "t16",
    "lengthMm": 35.56,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -13104,11 +13273,7 @@
    "id": "t17",
    "lengthMm": 17.78,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -13137,11 +13302,7 @@
    "id": "t18",
    "lengthMm": 20.32,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "pierced": [
     {
@@ -13186,11 +13347,17 @@
    "id": "t19",
    "lengthMm": 33.02,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
+   ],
+   "pierced": [
+    {
+     "hole": "J2",
+     "wire": "w202"
+    },
+    {
+     "hole": "P2",
+     "wire": "w203"
+    }
    ],
    "widthMm": 6
   },
@@ -13225,11 +13392,7 @@
    "id": "t20",
    "lengthMm": 27.94,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "widthMm": 6
   },
@@ -13276,11 +13439,7 @@
    "id": "t25",
    "lengthMm": 43.18,
    "nets": [
-    "+5V",
-    "-10V",
-    "/GN1",
-    "GND",
-    "PH2"
+    "GND"
    ],
    "pierced": [
     {
@@ -13417,24 +13576,20 @@
    "widthMm": 6
   }
  ],
- "verdict": "fail",
- "wireCount": 81,
+ "verdict": "pass",
+ "wireCount": 102,
  "wireLengths": [
   {
    "longestMm": 56.8,
-   "mm": 147.6,
-   "net": "/TICK",
+   "mm": 56.8,
+   "net": "/MOD3_CLR",
    "wires": [
-    "w83",
-    "w109",
-    "w112",
-    "w113",
-    "w114"
+    "w197"
    ]
   },
   {
    "longestMm": 54.3,
-   "mm": 310.7,
+   "mm": 332.9,
    "net": "GND",
    "wires": [
     "w1",
@@ -13459,12 +13614,14 @@
     "w32",
     "w33",
     "w34",
-    "w35"
+    "w35",
+    "w215",
+    "w216"
    ]
   },
   {
    "longestMm": 51.7,
-   "mm": 642.1,
+   "mm": 693.6,
    "net": "+5V",
    "wires": [
     "w38",
@@ -13487,33 +13644,36 @@
     "w60",
     "w62",
     "w66",
-    "w79",
     "w81",
     "w131",
     "w135",
     "w140",
-    "w141",
-    "w143"
-   ]
-  },
-  {
-   "longestMm": 51.7,
-   "mm": 51.7,
-   "net": "/MOD3_CLR",
-   "wires": [
-    "w82"
+    "w152",
+    "w154",
+    "w155",
+    "w156",
+    "w158",
+    "w172"
    ]
   },
   {
    "longestMm": 44.1,
-   "mm": 136.7,
+   "mm": 124,
    "net": "/S163_HI",
    "wires": [
     "w76",
-    "w77",
-    "w89",
-    "w90",
-    "w133"
+    "w133",
+    "w196",
+    "w202",
+    "w203"
+   ]
+  },
+  {
+   "longestMm": 41.6,
+   "mm": 41.6,
+   "net": "/OSC",
+   "wires": [
+    "w193"
    ]
   },
   {
@@ -13522,6 +13682,26 @@
    "net": "/QA_N",
    "wires": [
     "w105"
+   ]
+  },
+  {
+   "longestMm": 39,
+   "mm": 106.7,
+   "net": "/TICK",
+   "wires": [
+    "w198",
+    "w199",
+    "w206",
+    "w207",
+    "w208"
+   ]
+  },
+  {
+   "longestMm": 35.2,
+   "mm": 35.2,
+   "net": "Net-(R4-Pad2)",
+   "wires": [
+    "w213"
    ]
   },
   {
@@ -13534,14 +13714,6 @@
    ]
   },
   {
-   "longestMm": 33.8,
-   "mm": 33.8,
-   "net": "Net-(R4-Pad2)",
-   "wires": [
-    "w129"
-   ]
-  },
-  {
    "longestMm": 31.9,
    "mm": 31.9,
    "net": "/PHI1_N",
@@ -13551,59 +13723,72 @@
   },
   {
    "longestMm": 31.5,
-   "mm": 31.5,
-   "net": "/QB",
-   "wires": [
-    "w91"
-   ]
-  },
-  {
-   "longestMm": 31.5,
    "mm": 46.7,
    "net": "/QA",
    "wires": [
-    "w92",
-    "w104"
+    "w104",
+    "w205"
    ]
   },
   {
    "longestMm": 31.5,
    "mm": 31.5,
-   "net": "PH2",
+   "net": "/QB",
    "wires": [
-    "w149"
+    "w204"
    ]
   },
   {
-   "longestMm": 31.4,
-   "mm": 31.4,
-   "net": "/OSC",
+   "longestMm": 29.4,
+   "mm": 68.3,
+   "net": "/GN1",
    "wires": [
-    "w132"
+    "w174",
+    "w176",
+    "w187"
    ]
   },
   {
-   "longestMm": 27.7,
-   "mm": 27.7,
-   "net": "PH1",
+   "longestMm": 27.4,
+   "mm": 55.3,
+   "net": "/GN2",
    "wires": [
-    "w148"
+    "w173",
+    "w175",
+    "w190"
+   ]
+  },
+  {
+   "longestMm": 23,
+   "mm": 92.1,
+   "net": "-10V",
+   "wires": [
+    "w159",
+    "w160",
+    "w161",
+    "w162",
+    "w163",
+    "w167",
+    "w170",
+    "w171"
    ]
   },
   {
    "longestMm": 21.2,
-   "mm": 21.2,
+   "mm": 40.8,
    "net": "/DOUT1",
    "wires": [
-    "w145"
+    "w180",
+    "w182"
    ]
   },
   {
-   "longestMm": 21.2,
-   "mm": 21.2,
+   "longestMm": 20.8,
+   "mm": 40.4,
    "net": "/DOUT2",
    "wires": [
-    "w146"
+    "w181",
+    "w183"
    ]
   },
   {
@@ -13611,7 +13796,16 @@
    "mm": 20.8,
    "net": "Net-(R3-Pad2)",
    "wires": [
-    "w130"
+    "w214"
+   ]
+  },
+  {
+   "longestMm": 18.7,
+   "mm": 32.3,
+   "net": "PH1",
+   "wires": [
+    "w185",
+    "w186"
    ]
   },
   {
@@ -13619,25 +13813,16 @@
    "mm": 18.7,
    "net": "/PHI2_N",
    "wires": [
-    "w127"
+    "w210"
    ]
   },
   {
    "longestMm": 16.8,
-   "mm": 27.9,
-   "net": "-10V",
+   "mm": 30.8,
+   "net": "PH2",
    "wires": [
-    "w137",
-    "w138"
-   ]
-  },
-  {
-   "longestMm": 16.2,
-   "mm": 24.7,
-   "net": "RUN_5V",
-   "wires": [
-    "w85",
-    "w86"
+    "w188",
+    "w189"
    ]
   },
   {
@@ -13645,7 +13830,23 @@
    "mm": 15.2,
    "net": "/TICK6M",
    "wires": [
-    "w70"
+    "w194"
+   ]
+  },
+  {
+   "longestMm": 13.6,
+   "mm": 13.6,
+   "net": "/PHI1_CLK",
+   "wires": [
+    "w178"
+   ]
+  },
+  {
+   "longestMm": 11.1,
+   "mm": 11.1,
+   "net": "/PHI2_CLK",
+   "wires": [
+    "w177"
    ]
   }
  ]

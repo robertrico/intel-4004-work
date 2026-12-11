@@ -7,7 +7,7 @@ case runs 600 us and measures the last period; unclamped cases start at the\ncal
 Cases: coupling cap value, with and without a clamp diode (anode -10 V,
 cathode gate) that pins the gate's low level at -10 V.
 
-    ../.venv/bin/python coupling.py   -> out/coupling.png, printed table
+    ../.venv/bin/python coupling.py   -> out/coupling_gate.png, out/coupling_phi.png, printed table
 """
 import os
 import subprocess
@@ -64,7 +64,9 @@ def netlist(cap, diode, csv, rg="100k"):
 def main():
     span = SVS - SVD
     hi, lo = SVS - 0.1 * span, SVD + 0.1 * span
-    fig, ax = plt.subplots(2, 1, figsize=(10, 11))
+    # one standalone full-width figure per graph: they go into a blog column
+    figs = {k: plt.subplots(figsize=(10, 5.5)) for k in ("gate", "phi")}
+    ax = [figs["gate"][1], figs["phi"][1]]
     print(f"{'case':>22} {'gate lo':>8} {'gate hi':>8} {'VGS on':>7} {'phi low':>8} {'fall':>6} {'width@90%':>10}  verdict")
     for label, cap, diode, rg in CASES:
         tag = label.replace(" ", "_").replace(",", "").replace("+", "").replace("(", "").replace(")", "")
@@ -91,18 +93,19 @@ def main():
         a.axhline(SVD, color="purple", ls="--", lw=0.7)
         a.grid(alpha=0.3)
         a.set_xlabel("ns into the last period (after 600 us)")
-        a.legend(fontsize=10, loc="center right")
+        a.legend(fontsize=10, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, frameon=False)
         a.set_ylabel("V")
     ax[0].axhline(SVD + 3.0, color="red", ls=":", lw=0.7)
     ax[0].set_title("BS170 gate (purple = -10 V source;\nred = VGS 3 V, top of BS170 threshold range)")
     for y, c in ((SVS, "purple"), (hi, "green"), (lo, "red")):
         ax[1].axhline(y, color=c, ls="--", lw=0.7)
     ax[1].set_title("phi at the 4004, RD 100")
-    fig.suptitle("BS170 gate coupling at steady state: cap value and clamp diode")
-    fig.tight_layout()
-    fig.savefig(os.path.join(run.OUT, "coupling.png"), dpi=200)
-    fig.savefig(os.path.join(run.OUT, "coupling.svg"))
-
+    figs["gate"][0].suptitle("BS170 gate coupling at steady state: cap value and clamp diode")
+    figs["phi"][0].suptitle("Clock at the 4004 at steady state: cap value and clamp diode")
+    for k, (fig, _) in figs.items():
+        fig.tight_layout()
+        fig.savefig(os.path.join(run.OUT, f"coupling_{k}.png"), dpi=200, bbox_inches="tight")
+        fig.savefig(os.path.join(run.OUT, f"coupling_{k}.svg"), bbox_inches="tight")
 
 if __name__ == "__main__":
     main()

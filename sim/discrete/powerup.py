@@ -14,8 +14,8 @@ Ratings (datasheets/): BS170 (onsemi) ID 0.5 A DC, PD 350 mW at TA 25 C,
 VGS +-20 V. TP0606 (Supertex) ID 320 mA DC, 3.5 A pulsed, 1 W at TC 25 C,
 theta-ja 170 C/W.
 
-    ../.venv/bin/python powerup.py         -> out/powerup.png, printed table
-    ../.venv/bin/python powerup.py --fix   -> out/powerup_fix.png (C12 / R5 candidates)
+    ../.venv/bin/python powerup.py         -> out/powerup_{current,power,vgs,rail}.png, printed table
+    ../.venv/bin/python powerup.py --fix   -> out/powerup_fix_{current,power,vgs}.png (C12 / R5 candidates)
 """
 import os
 import subprocess
@@ -102,7 +102,10 @@ def winmin(t, y, grid):
 
 def main(cases=None, name="powerup", title=None):
     cases = [c + ("100n", "100k") if len(c) == 4 else c for c in (cases or CASES)]
-    fig, ax = plt.subplots(2, 2, figsize=(15, 9), sharex=True)
+    # one standalone full-width figure per graph: they go into a blog column
+    keys = ("current", "power", "vgs", "rail")
+    figs = {k: plt.subplots(figsize=(10, 5.5)) for k in keys}
+    ax = np.array([[figs["current"][1], figs["power"][1]], [figs["vgs"][1], figs["rail"][1]]])
     rows = []
     print(f"{'case':>44} {'Q1 Iavg pk':>10} {'Q2 Pavg pk':>10} {'Q2 E':>7} {'Q1 E':>7} {'Q2 Ppk':>7} {'over by':>8}")
     for label, tr, ilim, clocked, cg, rg in cases:
@@ -134,36 +137,38 @@ def main(cases=None, name="powerup", title=None):
         ax[1, 1].plot(ms, winavg(t, vdd, grid), lw=1, label=label)
     ax[0, 0].axhline(500, color="red", ls="--", lw=0.8)
     ax[0, 0].axhline(320, color="orange", ls="--", lw=0.8)
-    ax[0, 0].set_title("Current +5 V -> Q1 -> Q2 -> -10 V, 20 us average "
-                       "(red = BS170 0.5 A DC, orange = TP0606 320 mA DC)", fontsize=9)
+    ax[0, 0].set_title("Current +5 V -> Q1 -> Q2 -> -10 V, 20 us average\n"
+                       "(red = BS170 0.5 A DC, orange = TP0606 320 mA DC)")
     ax[0, 0].set_ylabel("mA")
     ax[0, 1].axhline(0.35, color="red", ls="--", lw=0.8)
-    ax[0, 1].set_title("BS170 dissipation, 20 us average (red = 350 mW continuous at TA 25 C)", fontsize=9)
+    ax[0, 1].set_title("BS170 dissipation, 20 us average\n(red = 350 mW continuous at TA 25 C)")
     ax[0, 1].set_ylabel("W")
     ax[1, 0].axhline(3.0, color="red", ls=":", lw=0.8)
     ax[1, 0].axhline(0.8, color="green", ls=":", lw=0.8)
-    ax[1, 0].set_title("BS170 VGS, lowest in each 20 us (= PH1-low level; red 3 V / green 0.8 V threshold range)",
-                       fontsize=9)
+    ax[1, 0].set_title("BS170 VGS, lowest in each 20 us (the PH1-low level)\n"
+                       "(red 3 V / green 0.8 V = threshold range)")
     ax[1, 0].set_ylabel("V")
-    ax[1, 1].set_title("-10 V rail at the board", fontsize=9)
+    ax[1, 1].set_title("-10 V rail at the board")
     ax[1, 1].set_ylabel("V")
     for a in ax.flat:
         a.grid(alpha=0.3)
-        a.legend(fontsize=7)
-    for a in ax[1]:
-        a.set_xlabel("ms after the -10 V rail starts to ramp (+5 V already up, C12 empty)")
-    fig.suptitle(title or "Clock stage power-up: TP0606 + BS170, C12 100 nF starting at 0 V, R5 100k, D1 1N4148",
-                 fontsize=10)
-    fig.tight_layout()
-    fig.savefig(os.path.join(run.OUT, f"{name}.png"), dpi=200)
-    fig.savefig(os.path.join(run.OUT, f"{name}.svg"))
+        a.legend(fontsize=10, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, frameon=False)
+    for a in ax.flat:
+        a.set_xlabel("ms after the -10 V rail starts to ramp (+5 V up, C12 empty)")
+    for k, (fig, _) in figs.items():
+        if k == "rail" and len({c[1] for c in cases}) == 1 and not any(c[2] for c in cases):
+            plt.close(fig)  # same ideal ramp in every case: nothing to compare
+            continue
+        fig.suptitle(title or "Clock stage power-up: C12 100 nF starting at 0 V, R5 100k, D1 1N4148")
+        fig.tight_layout()
+        fig.savefig(os.path.join(run.OUT, f"{name}_{k}.png"), dpi=200, bbox_inches="tight")
+        fig.savefig(os.path.join(run.OUT, f"{name}_{k}.svg"), bbox_inches="tight")
     return rows
 
 
 if __name__ == "__main__":
     import sys
     if "--fix" in sys.argv:
-        main(FIX_CASES, "powerup_fix", "Power-up fix candidates: C12 / R5, -10 V ramp 1 ms, no current limit, "
-             "C12 starting at 0 V, D1 1N4148")
+        main(FIX_CASES, "powerup_fix", "Power-up, C12 / R5 candidates, -10 V ramp 1 ms, C12 empty")
     else:
         main()

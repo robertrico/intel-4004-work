@@ -1,0 +1,24 @@
+{
+ "board": {
+  "cols": 50,
+  "id": "medium",
+  "name": "Medium  50 x 20, rails top and bottom",
+  "rails": "both",
+  "rows": 20
+ },
+ "fills": [],
+ "jumpers": [],
+ "layoutName": "main",
+ "name": "4004-clock-shifted",
+ "netlistHash": "0ba8fa73",
+ "parts": {},
+ "railNets": {
+  "R1": "+5V",
+  "R2": "GND",
+  "R3": "-10V",
+  "R4": "GND"
+ },
+ "tapes": [],
+ "version": 1,
+ "wires": []
+}

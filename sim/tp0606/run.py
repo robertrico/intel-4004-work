@@ -13,6 +13,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+plt.rcParams.update({"font.size": 13})
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BUILD, OUT = os.path.join(HERE, "build"), os.path.join(HERE, "out")
@@ -65,7 +66,7 @@ def main():
     span = VSS - VDD
     hi90, lo10 = VSS - 0.1 * span, VDD + 0.1 * span
     t0 = 100e-9 + 1550e-9 - 20e-9            # second pulse
-    fig, ax = plt.subplots(1, 3, figsize=(15, 4.8))
+    fig, ax = plt.subplots(3, 1, figsize=(10, 14))
     print(f"{'RPD':>6} {'fall 10-90':>11} {'rise 10-90':>11} {'width@50%':>10} {'low level':>10} {'avg P(RPD)':>11}")
     for rpd, label in CASES:
         csv = os.path.join(BUILD, f"r{rpd}.csv")
@@ -95,12 +96,12 @@ def main():
             ax[k].axhline(y, color=c, ls="--", lw=0.7)
         if k:
             ax[k].axvspan(30, 80, color="orange", alpha=0.1)
-        ax[k].set_title(titles[k] + ("" if not k else "  (shaded = 50 ns budget)"), fontsize=9)
+        ax[k].set_title(titles[k] + ("" if not k else "  (shaded = 50 ns budget)"))
         ax[k].set_xlabel("ns")
+        ax[k].set_ylabel("V")
         ax[k].grid(alpha=0.3)
-    ax[0].set_ylabel("V")
-    ax[0].legend(fontsize=8)
-    fig.suptitle("TP0606 + pull-down to -10 V, max load (Supertex/Microchip TP0606 model)", fontsize=10)
+    ax[0].legend(loc="lower right")
+    fig.suptitle("TP0606 + pull-down to -10 V, max load (Supertex/Microchip TP0606 model)")
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "tp0606.png"), dpi=200)
     fig.savefig(os.path.join(OUT, "tp0606.svg"))

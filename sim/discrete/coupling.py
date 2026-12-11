@@ -62,7 +62,7 @@ def netlist(cap, diode, csv):
 def main():
     span = SVS - SVD
     hi, lo = SVS - 0.1 * span, SVD + 0.1 * span
-    fig, ax = plt.subplots(1, 2, figsize=(15, 5))
+    fig, ax = plt.subplots(2, 1, figsize=(10, 11))
     print(f"{'case':>22} {'gate lo':>8} {'gate hi':>8} {'VGS on':>7} {'phi low':>8} {'fall':>6} {'width@90%':>10}  verdict")
     for label, cap, diode in CASES:
         tag = label.replace(" ", "_").replace(",", "").replace("+", "")
@@ -89,14 +89,14 @@ def main():
         a.axhline(SVD, color="purple", ls="--", lw=0.7)
         a.grid(alpha=0.3)
         a.set_xlabel("ns into the last period (after 600 us)")
-        a.legend(fontsize=7)
+        a.legend(fontsize=10, loc="center right")
+        a.set_ylabel("V")
     ax[0].axhline(SVD + 3.0, color="red", ls=":", lw=0.7)
-    ax[0].set_ylabel("V")
-    ax[0].set_title("BS170 gate (purple = -10 V source; red = VGS 3 V, top of BS170 threshold range)", fontsize=9)
+    ax[0].set_title("BS170 gate (purple = -10 V source;\nred = VGS 3 V, top of BS170 threshold range)")
     for y, c in ((SVS, "purple"), (hi, "green"), (lo, "red")):
         ax[1].axhline(y, color=c, ls="--", lw=0.7)
-    ax[1].set_title("phi at the 4004, RD 100", fontsize=9)
-    fig.suptitle("BS170 gate coupling at steady state: cap value and clamp diode", fontsize=10)
+    ax[1].set_title("phi at the 4004, RD 100")
+    fig.suptitle("BS170 gate coupling at steady state: cap value and clamp diode")
     fig.tight_layout()
     fig.savefig(os.path.join(run.OUT, "coupling.png"), dpi=200)
     fig.savefig(os.path.join(run.OUT, "coupling.svg"))

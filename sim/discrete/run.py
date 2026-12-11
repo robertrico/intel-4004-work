@@ -13,6 +13,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+plt.rcParams.update({"font.size": 13})
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BUILD, OUT = os.path.join(HERE, "build"), os.path.join(HERE, "out")
@@ -159,8 +160,10 @@ def main():
               f"w {m4['width']*1e9:4.0f} hi {m4['high']:+.2f} lo {m4['low']:+.2f} "
               f"pk {max(m4['vmax'], mr['vmax'])-VSS:+.2f}/{VDD-min(m4['vmin'], mr['vmin']):+.2f} P {pwr:.2f} W Ipk {ipk*1e3:.0f} mA  {'; '.join(fails)}")
 
-    fig, ax = plt.subplots(1, 3, figsize=(17, 5.2))
+    fig, ax = plt.subplots(3, 1, figsize=(10, 16))
     for name, (label, ok, t, v, m) in waves.items():
+        if name.startswith("tc4426"):
+            continue  # reference only, in results.md
         lab = f"{label}: {'PASS' if ok else 'FAIL'}"
         w = (t > t0 - 100e-9) & (t < t0 + PERIOD)
         ax[0].plot((t[w] - t0) * 1e9, v[w], lw=1, label=lab)
@@ -172,12 +175,12 @@ def main():
             ax[k].axhline(y, color=c, ls="--", lw=0.7)
         if k:
             ax[k].axvspan(-25, 25, color="orange", alpha=0.1)
-        ax[k].set_title(title + ("" if not k else "  (shaded = 50 ns)"), fontsize=9)
+        ax[k].set_title(title + ("" if not k else "  (shaded = 50 ns)"))
         ax[k].set_xlabel("ns" if not k else "ns from 50% crossing")
+        ax[k].set_ylabel("V")
         ax[k].grid(alpha=0.3)
-    ax[0].set_ylabel("V")
-    ax[1].legend(fontsize=7, loc="upper right")
-    fig.suptitle("4004 clock driver from drawer parts vs TC4426, +5 / -10 V, max load", fontsize=10)
+    ax[0].legend(fontsize=10, loc="lower right")
+    fig.suptitle("4004 clock driver stages from parts on hand, +5 / -10 V, max load")
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "compare.png"), dpi=200)
     fig.savefig(os.path.join(OUT, "compare.svg"))

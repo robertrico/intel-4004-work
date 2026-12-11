@@ -91,14 +91,14 @@ All chips: 0.1 µF ceramic across VCC and GND, right at the pins. 24.5 MHz exist
 
 ### Oscillator
 
-24.545 MHz can, full-size 14-pin footprint: pin 1 no connect (or enable), pin 7 GND, pin 8 output, pin 14 5 V. Output to S163 pin 2 only. Check it on the scope first: 5 V swing, 24.5 MHz.
+24.545 MHz can, half-size 8-pin footprint (Oscillator_DIP-8): pin 1 no connect (or enable), pin 4 GND, pin 5 output, pin 8 5 V. Output to S163 pin 2 only. Check it on the scope first: 5 V swing, 24.5 MHz.
 
 ### SN74S163J, divide by 4
 
 | Pin | Connect to |
 |---|---|
 | 16 VCC, 8 GND | 5 V, GND |
-| 2 CLK | 24.545 MHz can pin 8 |
+| 2 CLK | 24.545 MHz can pin 5 |
 | 1 /CLR, 9 /LOAD, 7 ENP, 10 ENT | 5 V (count forever) |
 | 3, 4, 5, 6 (A, B, C, D) | GND |
 | 13 QB | 6.136 MHz, 50 % duty, to LS163A pin 2 |

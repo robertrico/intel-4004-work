@@ -1,0 +1,2336 @@
+{
+ "board": {
+  "def": {
+   "color": "green",
+   "cols": 42,
+   "rails": "none",
+   "rows": 30
+  },
+  "fixed": [],
+  "holes": 1260,
+  "kind": "perfboard",
+  "name": "42 x 30",
+  "railNets": {},
+  "railsJoined": false,
+  "ref": null,
+  "strips": []
+ },
+ "card": {
+  "broken": false,
+  "complete": false,
+  "units": []
+ },
+ "cardDropped": null,
+ "cardPads": [],
+ "design": "host-interface",
+ "footprintWarnings": [],
+ "format": "protosnap-review/1",
+ "generated": "2026-12-02T02:05:21.416Z",
+ "holes": {},
+ "jumperCount": 0,
+ "layoutName": "main",
+ "layoutSha256": "169c56bcf360a0d34867d1fd061b591aa22ea73565f253b879bc66c16db4b108",
+ "netlistChanged": false,
+ "netlistHash": "74d30e9a",
+ "pins": [],
+ "placements": [],
+ "report": {
+  "advisories": [],
+  "beep": {
+   "mustBeep": [],
+   "mustNotBeep": [
+    {
+     "a": {
+      "hole": null,
+      "label": "+5V rail",
+      "net": "+5V"
+     },
+     "b": {
+      "hole": null,
+      "label": "GND rail",
+      "net": "GND"
+     },
+     "why": "two rails"
+    }
+   ]
+  },
+  "blockers": [
+   {
+    "code": "unplaced",
+    "message": "C1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C10 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C11 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C12 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C13 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C14 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C15 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C16 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C17 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C18 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C19 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C2 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C20 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C21 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C22 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C23 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C24 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C3 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C4 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C5 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C6 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C7 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C8 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "C9 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "D1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "D2 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "D3 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "F1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "J1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "J2 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "PS1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q10 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q2 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q3 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q4 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q5 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q6 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q7 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q8 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Q9 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R10 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R11 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R12 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R13 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R14 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R15 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R16 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R17 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R18 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R19 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R2 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R20 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R21 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R22 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R23 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R24 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R25 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R26 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R27 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R28 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R29 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R3 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R30 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R31 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R32 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R33 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R34 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R35 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R36 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R37 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R38 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R39 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R4 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R40 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R41 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R42 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R43 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R44 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R45 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R46 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R47 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R48 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R49 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R5 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R50 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R51 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R52 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R53 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R54 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R55 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R56 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R57 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R58 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R59 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R6 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R60 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R61 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R62 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R63 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R64 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R7 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R8 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "R9 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "SW1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U10 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U11 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U12 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U13 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U14 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U15 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U2 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U3 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U4 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U5 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U6 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U7 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U8 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "U9 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "XU1 is not placed on the card"
+   },
+   {
+    "code": "unplaced",
+    "message": "Y1 is not placed on the card"
+   },
+   {
+    "code": "off-grid",
+    "message": "F1: footprint \"Fuse:Fuse_Bourns_MF-RHT050\" has pads up to 1.20 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q1: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q2: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q3: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q4: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q5: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q6: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q7: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q8: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q9: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "Q10: footprint \"Package_TO_SOT_THT:TO-92_Inline\" has pads up to 1.27 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   },
+   {
+    "code": "off-grid",
+    "message": "SW1: footprint \"Button_Switch_THT:SW_PUSH_6mm\" has pads up to 1.26 mm off the 2.54 mm grid, so its pins cannot all land in perfboard holes"
+   }
+  ],
+  "cut": [],
+  "fingerprint": "74d30e9a-2772e8a5",
+  "layoutName": "main",
+  "nets": [
+   {
+    "groups": [],
+    "name": "+15V",
+    "pending": [
+     "C2",
+     "C3",
+     "C6",
+     "C18",
+     "C20",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "D1",
+     "D2",
+     "PS1",
+     "Q1",
+     "Q3",
+     "Q5",
+     "Q7",
+     "R36",
+     "R63",
+     "R64",
+     "U1",
+     "U13",
+     "U14",
+     "U15",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "+3V3",
+    "pending": [
+     "C10",
+     "J2",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R46",
+     "R47",
+     "R48",
+     "R49",
+     "R60",
+     "R61",
+     "U4"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "+5V",
+    "pending": [
+     "C1",
+     "C4",
+     "C5",
+     "C7",
+     "C8",
+     "C9",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C16",
+     "C17",
+     "F1",
+     "PS1",
+     "R2",
+     "SW1",
+     "U1",
+     "U2",
+     "U3",
+     "U5",
+     "U6",
+     "U7",
+     "U8",
+     "U9",
+     "U10",
+     "U11",
+     "U12",
+     "Y1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/MOD3_CLR",
+    "pending": [
+     "U3",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/OSC",
+    "pending": [
+     "U2",
+     "Y1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/PHI1_N",
+    "pending": [
+     "R3",
+     "U1",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/PHI2_N",
+    "pending": [
+     "R4",
+     "U1",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/QA",
+    "pending": [
+     "U5",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/QA_N",
+    "pending": [
+     "U5",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/QB",
+    "pending": [
+     "U5",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/QB_N",
+    "pending": [
+     "U5",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/S163_HI",
+    "pending": [
+     "R2",
+     "U2"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/TICK",
+    "pending": [
+     "U3",
+     "U5",
+     "U6"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "2 Clock/TICK6M",
+    "pending": [
+     "U2",
+     "U3"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/BUS_OE",
+    "pending": [
+     "J2",
+     "R9",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D0_5V",
+    "pending": [
+     "U7",
+     "U9"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D0_N",
+    "pending": [
+     "U9"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D1_5V",
+    "pending": [
+     "U7",
+     "U10"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D1_N",
+    "pending": [
+     "U10"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D2_5V",
+    "pending": [
+     "U7",
+     "U11"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D2_N",
+    "pending": [
+     "U11"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D3_5V",
+    "pending": [
+     "U7",
+     "U12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D3_N",
+    "pending": [
+     "U12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D_OUT0",
+    "pending": [
+     "J2",
+     "R5",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D_OUT1",
+    "pending": [
+     "J2",
+     "R6",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D_OUT2",
+    "pending": [
+     "J2",
+     "R7",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/D_OUT3",
+    "pending": [
+     "J2",
+     "R8",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/LOW_0",
+    "pending": [
+     "U8",
+     "U9"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/LOW_1",
+    "pending": [
+     "U8",
+     "U10"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/LOW_2",
+    "pending": [
+     "U8",
+     "U11"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/LOW_3",
+    "pending": [
+     "U8",
+     "U12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/N1_0",
+    "pending": [
+     "U9"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/N1_1",
+    "pending": [
+     "U10"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/N1_2",
+    "pending": [
+     "U11"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/N1_3",
+    "pending": [
+     "U12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/OE_5V",
+    "pending": [
+     "U7",
+     "U9",
+     "U10",
+     "U11",
+     "U12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/RUN",
+    "pending": [
+     "J2",
+     "R10",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "3 Host buffers and gating/TEST",
+    "pending": [
+     "J2",
+     "R11",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "5 Receivers/VREF",
+    "pending": [
+     "C19",
+     "R24",
+     "R25",
+     "R26",
+     "R27",
+     "R36",
+     "R37",
+     "R38",
+     "R39",
+     "R40",
+     "R41",
+     "R56",
+     "R57",
+     "U15"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "6 4004 socket RESET TEST/RESET_PIN",
+    "pending": [
+     "Q9",
+     "R63",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "6 4004 socket RESET TEST/RST_G",
+    "pending": [
+     "Q9",
+     "R62",
+     "SW1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "6 4004 socket RESET TEST/TEST_PIN",
+    "pending": [
+     "Q10",
+     "R64",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM0_IN",
+    "pending": [
+     "J2",
+     "R45",
+     "R49",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM0_PIN",
+    "pending": [
+     "R52",
+     "U14",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM1_IN",
+    "pending": [
+     "J2",
+     "R44",
+     "R48",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM1_PIN",
+    "pending": [
+     "R53",
+     "U14",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM2_IN",
+    "pending": [
+     "J2",
+     "R58",
+     "R60",
+     "U15"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM2_PIN",
+    "pending": [
+     "R54",
+     "U15",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM3_IN",
+    "pending": [
+     "J2",
+     "R59",
+     "R61",
+     "U15"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMRAM3_PIN",
+    "pending": [
+     "R55",
+     "U15",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMROM_IN",
+    "pending": [
+     "J2",
+     "R43",
+     "R47",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "CMROM_PIN",
+    "pending": [
+     "R51",
+     "U14",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "D_IN0",
+    "pending": [
+     "J2",
+     "R28",
+     "R32",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "D_IN1",
+    "pending": [
+     "J2",
+     "R29",
+     "R33",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "D_IN2",
+    "pending": [
+     "J2",
+     "R31",
+     "R35",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "D_IN3",
+    "pending": [
+     "J2",
+     "R30",
+     "R34",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "GND",
+    "pending": [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C9",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "D1",
+     "J1",
+     "J2",
+     "PS1",
+     "Q2",
+     "Q4",
+     "Q6",
+     "Q8",
+     "Q9",
+     "Q10",
+     "R1",
+     "R5",
+     "R6",
+     "R7",
+     "R8",
+     "R9",
+     "R10",
+     "R11",
+     "R14",
+     "R17",
+     "R20",
+     "R23",
+     "R37",
+     "R50",
+     "R51",
+     "R52",
+     "R53",
+     "R54",
+     "R55",
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "U6",
+     "U7",
+     "U8",
+     "U9",
+     "U10",
+     "U11",
+     "U12",
+     "U13",
+     "U14",
+     "U15",
+     "XU1",
+     "Y1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "HS0",
+    "pending": [
+     "U1",
+     "U9"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "HS1",
+    "pending": [
+     "U1",
+     "U10"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "HS2",
+    "pending": [
+     "U1",
+     "U11"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "HS3",
+    "pending": [
+     "U1",
+     "U12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "LG0",
+    "pending": [
+     "Q2",
+     "U8"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "LG1",
+    "pending": [
+     "Q4",
+     "U8"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "LG2",
+    "pending": [
+     "Q6",
+     "U8"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "LG3",
+    "pending": [
+     "Q8",
+     "U8"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(D2-A)",
+    "pending": [
+     "D2",
+     "D3"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(D3-K)",
+    "pending": [
+     "D3",
+     "R1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(J1-Pin_1)",
+    "pending": [
+     "F1",
+     "J1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q1-D)",
+    "pending": [
+     "Q1",
+     "R12"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q2-D)",
+    "pending": [
+     "Q2",
+     "R13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q3-D)",
+    "pending": [
+     "Q3",
+     "R15"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q4-D)",
+    "pending": [
+     "Q4",
+     "R16"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q5-D)",
+    "pending": [
+     "Q5",
+     "R18"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q6-D)",
+    "pending": [
+     "Q6",
+     "R19"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q7-D)",
+    "pending": [
+     "Q7",
+     "R21"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(Q8-D)",
+    "pending": [
+     "Q8",
+     "R22"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(R3-Pad2)",
+    "pending": [
+     "R3",
+     "U4"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(R4-Pad2)",
+    "pending": [
+     "R4",
+     "U4"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U13A-+)",
+    "pending": [
+     "R24",
+     "R28",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U13B-+)",
+    "pending": [
+     "R25",
+     "R29",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U13C-+)",
+    "pending": [
+     "R26",
+     "R30",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U13D-+)",
+    "pending": [
+     "R27",
+     "R31",
+     "U13"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U14A-+)",
+    "pending": [
+     "R38",
+     "R42",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U14B-+)",
+    "pending": [
+     "R39",
+     "R43",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U14C-+)",
+    "pending": [
+     "R40",
+     "R44",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U14D-+)",
+    "pending": [
+     "R41",
+     "R45",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U15A-+)",
+    "pending": [
+     "R56",
+     "R58",
+     "U15"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "Net-(U15B-+)",
+    "pending": [
+     "R57",
+     "R59",
+     "U15"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PG0",
+    "pending": [
+     "Q1",
+     "U1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PG1",
+    "pending": [
+     "Q3",
+     "U1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PG2",
+    "pending": [
+     "Q5",
+     "U1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PG3",
+    "pending": [
+     "Q7",
+     "U1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PH1",
+    "pending": [
+     "J2",
+     "U4"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PH2",
+    "pending": [
+     "J2",
+     "U4"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PHI1_PIN",
+    "pending": [
+     "U1",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PHI2_PIN",
+    "pending": [
+     "U1",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PIN0",
+    "pending": [
+     "R12",
+     "R13",
+     "R14",
+     "U13",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PIN1",
+    "pending": [
+     "R15",
+     "R16",
+     "R17",
+     "U13",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PIN2",
+    "pending": [
+     "R18",
+     "R19",
+     "R20",
+     "U13",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "PIN3",
+    "pending": [
+     "R21",
+     "R22",
+     "R23",
+     "U13",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "RESET_INV",
+    "pending": [
+     "U6",
+     "U8"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "RST_DRV",
+    "pending": [
+     "R62",
+     "U8"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "RUN_5V",
+    "pending": [
+     "U6",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "SYNC_IN",
+    "pending": [
+     "J2",
+     "R42",
+     "R46",
+     "U14"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "SYNC_PIN",
+    "pending": [
+     "R50",
+     "U14",
+     "XU1"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   },
+   {
+    "groups": [],
+    "name": "TEST_5V",
+    "pending": [
+     "Q10",
+     "U7"
+    ],
+    "pins": [],
+    "points": [],
+    "rail": false,
+    "shortWith": [],
+    "status": "pending"
+   }
+  ],
+  "offHole": [],
+  "opens": [],
+  "order": [],
+  "shorts": [],
+  "summary": {
+   "advisories": 0,
+   "blockers": 135,
+   "jumpers": 0,
+   "nets": 106,
+   "netsOk": 0,
+   "opens": 0,
+   "shorts": 0,
+   "unplaced": 123,
+   "wires": 0
+  },
+  "unplaced": [
+   "C1",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C2",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8",
+   "C9",
+   "D1",
+   "D2",
+   "D3",
+   "F1",
+   "J1",
+   "J2",
+   "PS1",
+   "Q1",
+   "Q10",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "R1",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R2",
+   "R20",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R3",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R36",
+   "R37",
+   "R38",
+   "R39",
+   "R4",
+   "R40",
+   "R41",
+   "R42",
+   "R43",
+   "R44",
+   "R45",
+   "R46",
+   "R47",
+   "R48",
+   "R49",
+   "R5",
+   "R50",
+   "R51",
+   "R52",
+   "R53",
+   "R54",
+   "R55",
+   "R56",
+   "R57",
+   "R58",
+   "R59",
+   "R6",
+   "R60",
+   "R61",
+   "R62",
+   "R63",
+   "R64",
+   "R7",
+   "R8",
+   "R9",
+   "SW1",
+   "U1",
+   "U10",
+   "U11",
+   "U12",
+   "U13",
+   "U14",
+   "U15",
+   "U2",
+   "U3",
+   "U4",
+   "U5",
+   "U6",
+   "U7",
+   "U8",
+   "U9",
+   "XU1",
+   "Y1"
+  ],
+  "verdict": "fail"
+ },
+ "sheet": null,
+ "solderPoints": [],
+ "summary": {
+  "advisories": 0,
+  "blockers": 135,
+  "jumpers": 0,
+  "nets": 106,
+  "netsOk": 0,
+  "opens": 0,
+  "shorts": 0,
+  "unplaced": 123,
+  "wires": 0
+ },
+ "verdict": "fail",
+ "wireCount": 0,
+ "wireLengths": []
+}

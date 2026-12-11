@@ -3301,7 +3301,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Y"
+			(property "Reference" "Y1"
 				(at -5.08 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3312,8 +3312,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "ACO-xxxMHz"
-				(at 1.27 -6.35 0)
+			(property "Value" "24.545MHz"
+				(at 10.16 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3323,8 +3323,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Oscillator:Oscillator_DIP-14"
-				(at 11.43 -8.89 0)
+			(property "Footprint" "Oscillator:Oscillator_DIP-8"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3335,7 +3335,7 @@
 				)
 			)
 			(property "Datasheet" "http://www.conwin.com/datasheets/cx/cx030.pdf"
-				(at -2.54 0 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3434,7 +3434,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3452,7 +3452,7 @@
 							)
 						)
 					)
-					(number "8"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3470,7 +3470,7 @@
 							)
 						)
 					)
-					(number "14"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4260,16 +4260,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 85.09) (xy 22.86 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14434e4a-9827-4fd9-9da1-f59d8c2f4618")
-	)
-	(wire
-		(pts
 			(xy 322.58 142.24) (xy 317.5 142.24)
 		)
 		(stroke
@@ -4647,16 +4637,6 @@
 			(type default)
 		)
 		(uuid "76eac350-03c8-42cb-ad6f-8a1f239aef03")
-	)
-	(wire
-		(pts
-			(xy 22.86 92.71) (xy 22.86 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ae3736d-395b-4b37-a812-47f7e764742c")
 	)
 	(wire
 		(pts
@@ -6753,87 +6733,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 22.86 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2c694cc8-17d3-44b0-9740-2d0fa5a796b7")
-		(property "Reference" "C4"
-			(at 23.495 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 23.495 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 22.86 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 22.86 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1321aac-308d-4c1a-af7c-963ad6ee4c58")
-		)
-		(pin "2"
-			(uuid "3d46c026-6c2f-4192-9755-61b6238c5f75")
-		)
-		(instances
-			(project "4004-host-interface"
-				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094/a60155f3-44d6-4fea-99d1-ffa198b3671a"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 50.8 184.15 0)
 		(unit 1)
@@ -6943,7 +6842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 180.34 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7217,7 +7116,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 292.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7298,7 +7197,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 381 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8239,83 +8138,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 22.86 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "87a1e3db-993e-473e-a5c9-2e72f2aa66cd")
-		(property "Reference" "#PWR012"
-			(at 22.86 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 22.86 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 22.86 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45dbad90-30a3-4507-8256-1e92fe0d0359")
-		)
-		(instances
-			(project "4004-host-interface"
-				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094/a60155f3-44d6-4fea-99d1-ffa198b3671a"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 165.1 66.04 0)
 		(unit 1)
@@ -8888,7 +8710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 101.6 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9046,7 +8868,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 50.8 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9628,7 +9450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Oscillator:Oscillator_DIP-14"
+		(property "Footprint" "Oscillator:Oscillator_DIP-8"
 			(at 38.1 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9664,13 +9486,13 @@
 		(pin "1"
 			(uuid "3aee3e28-a3c5-4073-98d9-eb0a5653fc5e")
 		)
-		(pin "7"
+		(pin "5"
 			(uuid "ac456253-c5d0-4b03-afda-b7bf268a3025")
 		)
 		(pin "8"
 			(uuid "ac856b2d-68d1-4209-a2fd-1304978c7a6e")
 		)
-		(pin "14"
+		(pin "4"
 			(uuid "145cf502-2887-4a01-a862-f20c5d0ee797")
 		)
 		(instances
@@ -9760,83 +9582,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 22.86 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b58bdef3-19c3-4cf2-bc9f-e58cb1abf2d7")
-		(property "Reference" "#PWR011"
-			(at 22.86 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 22.86 78.994 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 22.86 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc14334b-f16c-456e-834f-d11548cebc86")
-		)
-		(instances
-			(project "4004-host-interface"
-				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094/a60155f3-44d6-4fea-99d1-ffa198b3671a"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 330.2 215.9 0)
 		(unit 1)
@@ -9869,7 +9614,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 330.2 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -10220,7 +9965,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 116.84 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10714,7 +10459,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74S163"
+		(property "Value" "74F163APC"
 			(at 93.98 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10912,7 +10657,7 @@
 				)
 			)
 		)
-		(property "Value" "DM74LS163AN"
+		(property "Value" "74F163APC"
 			(at 157.48 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)

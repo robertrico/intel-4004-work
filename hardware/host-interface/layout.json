@@ -1,0 +1,16 @@
+{
+ "board": {
+  "color": "green",
+  "cols": 42,
+  "rails": "none",
+  "rows": 30
+ },
+ "jumpers": [],
+ "layoutName": "main",
+ "name": "host-interface",
+ "netlistHash": "74d30e9a",
+ "parts": {},
+ "railNets": {},
+ "version": 1,
+ "wires": []
+}

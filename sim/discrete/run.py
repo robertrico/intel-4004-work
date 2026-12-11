@@ -27,7 +27,7 @@ CRAM ram vss 45p
 CT2 ram 0 5p"""
 
 DRIVERS = {
-    # TC4426: AC-coupled input, inverting (the chosen design)
+    # TC4426: AC-coupled input, inverting (reference)
     "tc4426": ("models/TC4426_VNEG.lib", """CIN pld din 1n
 RBIAS din vdd 100k
 XU din out vss vdd TC4426_VNEG"""),
@@ -48,7 +48,7 @@ QP vdd b out {pnp}"""),
 }
 
 CASES = [  # name, driver, params, label
-    ("tc4426_47", "tc4426", {"rd": 47}, "TC4426, RD 47 (chosen)"),
+    ("tc4426_47", "tc4426", {"rd": 47}, "TC4426, RD 47 (reference, not on hand)"),
     ("fet_47", "fet", {"rd": 47}, "TP0606 + BS170, RD 47"),
     ("fet_22", "fet", {"rd": 22}, "TP0606 + BS170, RD 22"),
     ("bjt2222_sat", "bjt", {"rd": 22, "rl": "1k", "rb": "1k", "cs": "100p", "npn": "2N2222A", "pnp": "2N2907A"},

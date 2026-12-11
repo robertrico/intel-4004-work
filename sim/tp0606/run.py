@@ -4,7 +4,7 @@ One phase, same max load as the TC4426 sim (4004 20 pF, 4002 x2 + 4289 45 pF,
 50 nH / 5 pF per trace segment). PLD gate drive 0/5 V, 25 ohm, 3 ns edges.
 Gate high -> FET off -> RPD pulls the clock to -10 V (phase active).
 
-    ../.venv/bin/python run.py      -> out/tp0606.png, printed table
+    ../.venv/bin/python run.py      -> out/tp0606_{period,fall,rise}.png, printed table
 """
 import os
 import subprocess
@@ -66,7 +66,10 @@ def main():
     span = VSS - VDD
     hi90, lo10 = VSS - 0.1 * span, VDD + 0.1 * span
     t0 = 100e-9 + 1550e-9 - 20e-9            # second pulse
-    fig, ax = plt.subplots(3, 1, figsize=(10, 14))
+    # one standalone full-width figure per graph: they go into a blog column
+    keys = ("period", "fall", "rise")
+    figs = {k: plt.subplots(figsize=(10, 5.5)) for k in keys}
+    ax = [figs[k][1] for k in keys]
     print(f"{'RPD':>6} {'fall 10-90':>11} {'rise 10-90':>11} {'width@50%':>10} {'low level':>10} {'avg P(RPD)':>11}")
     for rpd, label in CASES:
         csv = os.path.join(BUILD, f"r{rpd}.csv")
@@ -100,11 +103,12 @@ def main():
         ax[k].set_xlabel("ns")
         ax[k].set_ylabel("V")
         ax[k].grid(alpha=0.3)
-    ax[0].legend(loc="lower right")
-    fig.suptitle("TP0606 + pull-down to -10 V, max load (Supertex/Microchip TP0606 model)")
-    fig.tight_layout()
-    fig.savefig(os.path.join(OUT, "tp0606.png"), dpi=200)
-    fig.savefig(os.path.join(OUT, "tp0606.svg"))
+        ax[k].legend(fontsize=10, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, frameon=False)
+    for k, (fig, _) in figs.items():
+        fig.suptitle("TP0606 + pull-down to -10 V, max load (Supertex/Microchip TP0606 model)")
+        fig.tight_layout()
+        fig.savefig(os.path.join(OUT, f"tp0606_{k}.png"), dpi=200, bbox_inches="tight")
+        fig.savefig(os.path.join(OUT, f"tp0606_{k}.svg"), bbox_inches="tight")
 
 
 if __name__ == "__main__":

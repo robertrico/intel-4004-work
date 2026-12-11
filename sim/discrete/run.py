@@ -4,7 +4,7 @@ One phase, max load (4004 20 pF, 4002 x2 + 4289 45 pF, 50 nH / 5 pF per trace
 segment), PLD output 0/5 V through 25 ohm, 3 ns edges, 9-count (447 ns) pulse,
 1550 ns period. PLD high = phase active (clock low) for every driver.
 
-    ../.venv/bin/python run.py   -> out/compare.png, out/results.md
+    ../.venv/bin/python run.py   -> out/compare_{period,fall,rise}.png, out/results.md
 """
 import os
 import subprocess
@@ -160,7 +160,10 @@ def main():
               f"w {m4['width']*1e9:4.0f} hi {m4['high']:+.2f} lo {m4['low']:+.2f} "
               f"pk {max(m4['vmax'], mr['vmax'])-VSS:+.2f}/{VDD-min(m4['vmin'], mr['vmin']):+.2f} P {pwr:.2f} W Ipk {ipk*1e3:.0f} mA  {'; '.join(fails)}")
 
-    fig, ax = plt.subplots(3, 1, figsize=(10, 16))
+    # one standalone full-width figure per graph: they go into a blog column
+    keys = ("period", "fall", "rise")
+    figs = {k: plt.subplots(figsize=(10, 5.5)) for k in keys}
+    ax = [figs[k][1] for k in keys]
     for name, (label, ok, t, v, m) in waves.items():
         if name.startswith("tc4426"):
             continue  # reference only, in results.md
@@ -179,11 +182,12 @@ def main():
         ax[k].set_xlabel("ns" if not k else "ns from 50% crossing")
         ax[k].set_ylabel("V")
         ax[k].grid(alpha=0.3)
-    ax[0].legend(fontsize=10, loc="lower right")
-    fig.suptitle("4004 clock driver stages from parts on hand, +5 / -10 V, max load")
-    fig.tight_layout()
-    fig.savefig(os.path.join(OUT, "compare.png"), dpi=200)
-    fig.savefig(os.path.join(OUT, "compare.svg"))
+        ax[k].legend(fontsize=10, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, frameon=False)
+    for k, (fig, _) in figs.items():
+        fig.suptitle("4004 clock driver stages from parts on hand, +5 / -10 V, max load")
+        fig.tight_layout()
+        fig.savefig(os.path.join(OUT, f"compare_{k}.png"), dpi=200, bbox_inches="tight")
+        fig.savefig(os.path.join(OUT, f"compare_{k}.svg"), bbox_inches="tight")
 
     md = ["# Clock driver shoot-out, +5 / -10 V, max load", "",
           "| case | result | fall / rise at 4004 | width | high / low plateau | overshoot above VSS / below VDD | avg supply power | peak +5 V current | failures |",

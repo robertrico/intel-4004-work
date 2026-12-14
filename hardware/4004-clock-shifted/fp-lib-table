@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "4004_clock") (type "KiCad") (uri "${KIPRJMOD}/4004_clock.pretty") (options "") (descr "This board's own parts"))
+)

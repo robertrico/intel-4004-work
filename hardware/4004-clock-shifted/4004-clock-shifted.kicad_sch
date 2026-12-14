@@ -5599,7 +5599,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Logic_Programmable:PEEL22CV10AP"
+		(symbol "4004_clock:ATF22V10C"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5615,7 +5615,7 @@
 					)
 				)
 			)
-			(property "Value" "PEEL22CV10AP"
+			(property "Value" "ATF22V10C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5625,18 +5625,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.alldatasheet.com/datasheet-pdf/pdf/149182/ANACHIP/PEEL22CV10AP-15L.html"
+			(property "Footprint" "4004_clock:DIP-24_W7.62mm_ATF22V10C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5647,7 +5636,7 @@
 					)
 				)
 			)
-			(property "Description" "Not in Production, CMOS Programmable Electrically Erasable Logic Device, DIP-24"
+			(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0735.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5658,7 +5647,18 @@
 					)
 				)
 			)
-			(property "ki_keywords" "PLD"
+			(property "Description" "Microchip ATF22V10C: 5 V flash PLD, 10 macrocells, 22V10 pinout, DIP-24. Pin 4 is power-down when that option is programmed."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PLD GAL 22V10 ATF22V10"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5680,7 +5680,7 @@
 					)
 				)
 			)
-			(symbol "PEEL22CV10AP_1_0"
+			(symbol "ATF22V10C_1_0"
 				(pin power_in line
 					(at 0 -20.32 90)
 					(length 3.81)
@@ -5718,7 +5718,7 @@
 					)
 				)
 			)
-			(symbol "PEEL22CV10AP_1_1"
+			(symbol "ATF22V10C_1_1"
 				(rectangle
 					(start -11.43 16.51)
 					(end 11.43 -16.51)
@@ -5787,7 +5787,7 @@
 				(pin input line
 					(at -15.24 5.08 0)
 					(length 3.81)
-					(name "I4"
+					(name "I4/PD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8111,7 +8111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+		(property "Footprint" "4004_clock:TO-92_Inline_Wide_BS170"
 			(at 140.97 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8349,7 +8349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+		(property "Footprint" "4004_clock:TO-92_Inline_Wide_TP0606N3"
 			(at 128.27 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -9230,7 +9230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+		(property "Footprint" "4004_clock:TO-92_Inline_Wide_TP0606N3"
 			(at 130.81 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -9393,7 +9393,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+		(property "Footprint" "4004_clock:TO-92_Inline_Wide_BS170"
 			(at 138.43 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -10148,7 +10148,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Logic_Programmable:PEEL22CV10AP")
+		(lib_id "4004_clock:ATF22V10C")
 		(at 101.6 88.9 0)
 		(unit 1)
 		(in_bom yes)
@@ -10171,7 +10171,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
+		(property "Footprint" "4004_clock:DIP-24_W7.62mm_ATF22V10C"
 			(at 101.6 88.9 0)
 			(hide yes)
 			(effects
@@ -10180,7 +10180,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.alldatasheet.com/datasheet-pdf/pdf/149182/ANACHIP/PEEL22CV10AP-15L.html"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0735.pdf"
 			(at 101.6 88.9 0)
 			(hide yes)
 			(effects
@@ -10189,7 +10189,7 @@
 				)
 			)
 		)
-		(property "Description" "Not in Production, CMOS Programmable Electrically Erasable Logic Device, DIP-24"
+		(property "Description" "Microchip ATF22V10C: 5 V flash PLD, 10 macrocells, 22V10 pinout, DIP-24. Pin 4 is power-down when that option is programmed."
 			(at 101.6 88.9 0)
 			(hide yes)
 			(effects

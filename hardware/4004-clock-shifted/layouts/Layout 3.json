@@ -1,0 +1,1001 @@
+{
+ "board": {
+  "color": "green",
+  "cols": 20,
+  "rails": "none",
+  "rows": 14
+ },
+ "fills": [],
+ "jumpers": [
+  {
+   "bend": null,
+   "face": "back",
+   "from": "M7",
+   "id": "j1",
+   "to": "M8"
+  },
+  {
+   "bend": null,
+   "face": "back",
+   "from": "N17",
+   "id": "j2",
+   "to": "M17"
+  },
+  {
+   "bend": null,
+   "face": "back",
+   "from": "M16",
+   "id": "j3",
+   "to": "N16"
+  },
+  {
+   "bend": null,
+   "face": "back",
+   "from": "E2",
+   "id": "j4",
+   "to": "F2"
+  },
+  {
+   "bend": null,
+   "face": "front",
+   "from": "F2",
+   "id": "j5",
+   "to": "F3"
+  }
+ ],
+ "layoutName": "Layout 3",
+ "name": "4004-clock-shifted",
+ "netlistHash": "292cccf0",
+ "parts": {
+  "C12": {
+   "origin": {
+    "x": 45.72,
+    "y": 7.62
+   },
+   "rot": 90
+  },
+  "C13": {
+   "origin": {
+    "x": 38.1,
+    "y": 7.62
+   },
+   "rot": 90
+  },
+  "C14": {
+   "origin": {
+    "x": 33.02,
+    "y": 20.32
+   },
+   "rot": 90
+  },
+  "C15": {
+   "origin": {
+    "x": 17.78,
+    "y": 25.4
+   },
+   "rot": 0
+  },
+  "C7": {
+   "origin": {
+    "x": 2.54,
+    "y": 7.62
+   },
+   "rot": 90
+  },
+  "D1": {
+   "origin": {
+    "x": 27.94,
+    "y": 30.48
+   },
+   "rot": 180
+  },
+  "D2": {
+   "origin": {
+    "x": 27.94,
+    "y": 33.02
+   },
+   "rot": 180
+  },
+  "J1": {
+   "origin": {
+    "x": 43.18,
+    "y": 35.56
+   },
+   "rot": 90
+  },
+  "J2": {
+   "origin": {
+    "x": 17.78,
+    "y": 30.48
+   },
+   "rot": 0
+  },
+  "J3": {
+   "origin": {
+    "x": 2.54,
+    "y": 17.78
+   },
+   "rot": 270
+  },
+  "Q1": {
+   "origin": {
+    "x": 48.26,
+    "y": 17.78
+   },
+   "rot": 180
+  },
+  "Q2": {
+   "origin": {
+    "x": 45.72,
+    "y": 25.4
+   },
+   "rot": 0
+  },
+  "Q3": {
+   "origin": {
+    "x": 35.56,
+    "y": 17.78
+   },
+   "rot": 0
+  },
+  "Q4": {
+   "origin": {
+    "x": 38.1,
+    "y": 25.4
+   },
+   "rot": 180
+  },
+  "R2": {
+   "origin": {
+    "x": 17.78,
+    "y": 15.24
+   },
+   "rot": 180
+  },
+  "R3": {
+   "origin": {
+    "x": 7.62,
+    "y": 17.78
+   },
+   "rot": 0
+  },
+  "R5": {
+   "origin": {
+    "x": 30.48,
+    "y": 27.94
+   },
+   "rot": 180
+  },
+  "R6": {
+   "origin": {
+    "x": 30.48,
+    "y": 35.56
+   },
+   "rot": 180
+  },
+  "R7": {
+   "origin": {
+    "x": 43.18,
+    "y": 22.86
+   },
+   "rot": 90
+  },
+  "R8": {
+   "origin": {
+    "x": 40.64,
+    "y": 22.86
+   },
+   "rot": 90
+  },
+  "U2": {
+   "origin": {
+    "x": 5.08,
+    "y": 12.7
+   },
+   "rot": 270
+  },
+  "Y1": {
+   "origin": {
+    "x": 5.08,
+    "y": 33.02
+   },
+   "rot": 0
+  }
+ },
+ "railNets": {},
+ "tapes": [
+  {
+   "a": "C2",
+   "b": "D13",
+   "face": "back",
+   "id": "t1",
+   "width": 6
+  },
+  {
+   "a": "I4",
+   "b": "C5",
+   "face": "back",
+   "id": "t6",
+   "width": 6
+  },
+  {
+   "a": "N3",
+   "b": "H4",
+   "face": "back",
+   "id": "t7",
+   "width": 6
+  },
+  {
+   "a": "D13",
+   "b": "E5",
+   "face": "back",
+   "id": "t8",
+   "width": 6
+  },
+  {
+   "a": "N8",
+   "b": "I9",
+   "face": "back",
+   "id": "t9",
+   "width": 6
+  }
+ ],
+ "version": 1,
+ "wires": [
+  {
+   "color": "black",
+   "gauge": 26,
+   "id": "w1",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "M5",
+     "x": 12.7,
+     "y": 33.02
+    },
+    {
+     "face": "back",
+     "holeId": "M4",
+     "x": 10.16,
+     "y": 33.02
+    }
+   ]
+  },
+  {
+   "color": "black",
+   "gauge": 26,
+   "id": "w2",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "N7",
+     "x": 17.78,
+     "y": 35.56
+    },
+    {
+     "face": "back",
+     "holeId": "N4",
+     "x": 10.16,
+     "y": 35.56
+    }
+   ]
+  },
+  {
+   "color": "black",
+   "gauge": 26,
+   "id": "w3",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "G5",
+     "x": 12.7,
+     "y": 17.78
+    },
+    {
+     "face": "back",
+     "holeId": "G7",
+     "x": 17.78,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "black",
+   "gauge": 26,
+   "id": "w5",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "D1",
+     "x": 2.54,
+     "y": 10.16
+    },
+    {
+     "face": "back",
+     "holeId": "D2",
+     "x": 5.08,
+     "y": 10.16
+    }
+   ]
+  },
+  {
+   "color": "black",
+   "gauge": 26,
+   "id": "w6",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "B13",
+     "x": 33.02,
+     "y": 5.08
+    },
+    {
+     "face": "back",
+     "holeId": "D13",
+     "x": 33.02,
+     "y": 10.16
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "gauge": 26,
+   "id": "w8",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J20",
+     "x": 50.8,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "K20",
+     "x": 50.8,
+     "y": 27.94
+    },
+    {
+     "face": "back",
+     "holeId": "K13",
+     "x": 33.02,
+     "y": 27.94
+    },
+    {
+     "face": "back",
+     "holeId": "J13",
+     "x": 33.02,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "gauge": 26,
+   "id": "w9",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J13",
+     "x": 33.02,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "J9",
+     "x": 22.86,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "gauge": 26,
+   "id": "w10",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "G19",
+     "x": 48.26,
+     "y": 17.78
+    },
+    {
+     "face": "back",
+     "holeId": "H19",
+     "x": 48.26,
+     "y": 20.32
+    },
+    {
+     "face": "back",
+     "x": 35.56,
+     "y": 20.32
+    },
+    {
+     "face": "back",
+     "holeId": "G14",
+     "x": 35.56,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w12",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "L7",
+     "x": 17.78,
+     "y": 30.48
+    },
+    {
+     "face": "back",
+     "holeId": "J2",
+     "x": 5.08,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w13",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "G1",
+     "x": 2.54,
+     "y": 17.78
+    },
+    {
+     "face": "back",
+     "holeId": "J2",
+     "x": 5.08,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w14",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "B2",
+     "x": 5.08,
+     "y": 5.08
+    },
+    {
+     "face": "back",
+     "holeId": "C1",
+     "x": 2.54,
+     "y": 7.62
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w15",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "C1",
+     "x": 2.54,
+     "y": 7.62
+    },
+    {
+     "face": "back",
+     "holeId": "G1",
+     "x": 2.54,
+     "y": 17.78
+    }
+   ],
+   "sides": {
+    "D1": -1
+   }
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w16",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "L7",
+     "x": 17.78,
+     "y": 30.48
+    },
+    {
+     "face": "back",
+     "holeId": "J7",
+     "x": 17.78,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "yellow",
+   "direct": true,
+   "gauge": 30,
+   "id": "w20",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J5",
+     "x": 12.7,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "F7",
+     "x": 17.78,
+     "y": 15.24
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w22",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J18",
+     "x": 45.72,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "I17",
+     "x": 43.18,
+     "y": 22.86
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w23",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "I17",
+     "x": 43.18,
+     "y": 22.86
+    },
+    {
+     "face": "back",
+     "holeId": "G17",
+     "x": 43.18,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w24",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "G16",
+     "x": 40.64,
+     "y": 17.78
+    },
+    {
+     "face": "back",
+     "holeId": "I16",
+     "x": 40.64,
+     "y": 22.86
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w25",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "I16",
+     "x": 40.64,
+     "y": 22.86
+    },
+    {
+     "face": "back",
+     "holeId": "J15",
+     "x": 38.1,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w26",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J19",
+     "x": 48.26,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "D18",
+     "x": 45.72,
+     "y": 10.16
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "gauge": 30,
+   "id": "w28",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J19",
+     "x": 48.26,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "L19",
+     "x": 48.26,
+     "y": 30.48
+    },
+    {
+     "face": "back",
+     "holeId": "L11",
+     "x": 27.94,
+     "y": 30.48
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w29",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "L11",
+     "x": 27.94,
+     "y": 30.48
+    },
+    {
+     "face": "back",
+     "holeId": "K12",
+     "x": 30.48,
+     "y": 27.94
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w30",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "D15",
+     "x": 38.1,
+     "y": 10.16
+    },
+    {
+     "face": "back",
+     "holeId": "J14",
+     "x": 35.56,
+     "y": 25.4
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "gauge": 30,
+   "id": "w31",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J14",
+     "x": 35.56,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "N14",
+     "x": 35.56,
+     "y": 35.56
+    },
+    {
+     "face": "back",
+     "holeId": "N12",
+     "x": 30.48,
+     "y": 35.56
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w32",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "M11",
+     "x": 27.94,
+     "y": 33.02
+    },
+    {
+     "face": "back",
+     "holeId": "N12",
+     "x": 30.48,
+     "y": 35.56
+    }
+   ]
+  },
+  {
+   "color": "yellow",
+   "gauge": 30,
+   "id": "w33",
+   "points": [
+    {
+     "face": "front",
+     "holeId": "G18",
+     "x": 45.72,
+     "y": 17.78
+    },
+    {
+     "face": "front",
+     "holeId": "F18",
+     "x": 45.72,
+     "y": 15.24
+    },
+    {
+     "face": "front",
+     "holeId": "F19",
+     "x": 48.26,
+     "y": 15.24
+    },
+    {
+     "face": "front",
+     "holeId": "C19",
+     "x": 48.26,
+     "y": 7.62
+    },
+    {
+     "face": "front",
+     "holeId": "C18",
+     "x": 45.72,
+     "y": 7.62
+    }
+   ]
+  },
+  {
+   "color": "yellow",
+   "gauge": 30,
+   "id": "w34",
+   "points": [
+    {
+     "face": "front",
+     "holeId": "C18",
+     "x": 45.72,
+     "y": 7.62
+    },
+    {
+     "face": "front",
+     "holeId": "A18",
+     "x": 45.72,
+     "y": 2.54
+    },
+    {
+     "face": "back",
+     "holeId": "A18",
+     "x": 45.72,
+     "y": 2.54
+    },
+    {
+     "face": "back",
+     "x": 7.62,
+     "y": 2.54
+    },
+    {
+     "face": "back",
+     "holeId": "B3",
+     "x": 7.62,
+     "y": 5.08
+    }
+   ]
+  },
+  {
+   "color": "yellow",
+   "gauge": 30,
+   "id": "w35",
+   "points": [
+    {
+     "face": "front",
+     "holeId": "C15",
+     "x": 38.1,
+     "y": 7.62
+    },
+    {
+     "face": "front",
+     "holeId": "A15",
+     "x": 38.1,
+     "y": 2.54
+    },
+    {
+     "face": "front",
+     "holeId": "A4",
+     "x": 10.16,
+     "y": 2.54
+    },
+    {
+     "face": "back",
+     "holeId": "A4",
+     "x": 10.16,
+     "y": 2.54
+    },
+    {
+     "face": "back",
+     "holeId": "B4",
+     "x": 10.16,
+     "y": 5.08
+    }
+   ]
+  },
+  {
+   "color": "yellow",
+   "gauge": 30,
+   "id": "w36",
+   "points": [
+    {
+     "face": "front",
+     "holeId": "G15",
+     "x": 38.1,
+     "y": 17.78
+    },
+    {
+     "face": "front",
+     "holeId": "F15",
+     "x": 38.1,
+     "y": 15.24
+    },
+    {
+     "face": "front",
+     "holeId": "F14",
+     "x": 35.56,
+     "y": 15.24
+    },
+    {
+     "face": "front",
+     "holeId": "C14",
+     "x": 35.56,
+     "y": 7.62
+    },
+    {
+     "face": "front",
+     "holeId": "C15",
+     "x": 38.1,
+     "y": 7.62
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w37",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "E3",
+     "x": 7.62,
+     "y": 12.7
+    },
+    {
+     "face": "back",
+     "holeId": "G2",
+     "x": 5.08,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "white",
+   "direct": true,
+   "gauge": 30,
+   "id": "w38",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "G3",
+     "x": 7.62,
+     "y": 17.78
+    },
+    {
+     "face": "back",
+     "holeId": "G2",
+     "x": 5.08,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w43",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "J2",
+     "x": 5.08,
+     "y": 25.4
+    },
+    {
+     "face": "back",
+     "holeId": "G14",
+     "x": 35.56,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "direct": true,
+   "gauge": 26,
+   "id": "w44",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "H13",
+     "x": 33.02,
+     "y": 20.32
+    },
+    {
+     "face": "back",
+     "holeId": "G14",
+     "x": 35.56,
+     "y": 17.78
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "direct": true,
+   "gauge": 26,
+   "id": "w45",
+   "points": [
+    {
+     "face": "back",
+     "holeId": "I13",
+     "x": 33.02,
+     "y": 22.86
+    },
+    {
+     "face": "back",
+     "holeId": "J13",
+     "x": 33.02,
+     "y": 25.4
+    }
+   ]
+  }
+ ]
+}

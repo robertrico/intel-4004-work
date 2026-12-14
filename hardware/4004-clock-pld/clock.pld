@@ -1,0 +1,43 @@
+GAL22V10
+CLK4004
+
+CLK  S    NC3  NC4  NC5  NC6  NC7  NC8  NC9  NC10 NC11 GND
+NC13 Q0   Q1   Q2   Q3   Q4   Q5   NC20 NC21 PH2  PH1  VCC
+
+Q0.R = /Q0 * /Q1 * /Q5 + /Q0 * /Q2 * /Q5 + /Q0 * /Q3 * /Q5 + /Q0 * /Q4 * /Q5 + /Q0 * /Q5 * /S + /Q0 * /Q1 * /Q3 * /Q4 * /S + /Q0 * /Q2 * /Q3 * /Q4 * /S
+Q1.R = Q0 * /Q1 * /Q5 + /Q0 * Q1 * /Q2 * /Q5 + /Q0 * Q1 * /Q3 * /Q5 + /Q0 * Q1 * /Q4 * /Q5 + /Q0 * Q1 * /Q5 * /S + Q0 * /Q1 * /Q2 * /Q3 * /Q4 * /S + /Q0 * Q1 * /Q2 * /Q3 * /Q4 * /S
+Q2.R = /Q1 * Q2 * /Q5 + Q0 * Q1 * /Q2 * /Q5 + /Q0 * Q2 * /Q3 * /Q5 + /Q0 * Q2 * /Q4 * /Q5 + /Q0 * Q2 * /Q5 * /S + Q0 * Q1 * /Q2 * /Q3 * /Q4 * /S + /Q0 * /Q1 * Q2 * /Q3 * /Q4 * /S
+Q3.R = /Q1 * Q3 * /Q5 + /Q2 * Q3 * /Q5 + /Q0 * Q3 * /Q4 * /Q5 + /Q0 * Q3 * /Q5 * /S + Q0 * Q1 * Q2 * /Q3 * /Q5
+Q4.R = /Q1 * Q4 * /Q5 + /Q2 * Q4 * /Q5 + /Q3 * Q4 * /Q5 + /Q0 * Q4 * /Q5 * /S + Q0 * Q1 * Q2 * Q3 * /Q4 * /Q5
+Q5.R = /Q2 * /Q3 * /Q4 * Q5 * /S + Q0 * Q1 * Q2 * Q3 * Q4 * /Q5 * /S + /Q0 * /Q1 * /Q3 * /Q4 * Q5 * /S
+PH1.R = Q3 * Q5 + Q4 * Q5 + Q5 * S + Q0 * Q2 * Q5 + Q1 * Q2 * Q5 + Q1 * Q2 * Q3 * Q4 * S + /Q3 * /Q4 * /Q5 + /Q1 * /Q2 * /Q4 * /Q5 * /S
+PH2.R = Q3 * Q4 * /Q5 * /S + Q0 * Q2 * Q4 * /Q5 * /S + Q0 * /Q3 * Q4 * /Q5 * S + Q1 * Q2 * Q4 * /Q5 * /S + Q1 * /Q3 * Q4 * /Q5 * S + Q2 * /Q3 * Q4 * /Q5 * S + /Q1 * /Q2 * Q3 * Q4 * /Q5
+
+DESCRIPTION
+4004 two-phase clock, ATF22V10C on 4004-clock-shifted.kicad_sch.
+Build: galette clock.pld, then jed_pal.py clock.jed clock_pal.jed,
+then minipro -p ATF22V10C -w clock_pal.jed (5828 fuses, PAL mode).
+
+All outputs registered on CLK (pin 1) rising edge.
+S (pin 2): 0 = 24.545 MHz can (J3 open, R3 pulls low)
+           1 = 20 MHz can (J3 fitted to +5V)
+
+  S=0: N = 38, W = 11, G = 11  (40.74 ns per count)
+  S=1: N = 31, W = 9,  G = 9   (50 ns per count)
+
+  NEXT = (CNT >= N-1) ? 0 : CNT + 1     CNT = Q5..Q0
+  PH1 <= (NEXT <= W-1)
+  PH2 <= (W+G <= NEXT <= 2W+G-1)
+
+  Count  S=0 (24.545)   S=1 (20)    PH1 PH2
+         0-10           0-8          1   0
+         11-21          9-17         0   0
+         22-32          18-26        0   1
+         33-37          27-30        0   0
+  Period 1548 ns        1550 ns
+
+Every state 0-63 is specified, none are don't-cares: any count at or past
+N-1 goes to 0, so changing S while running or a bad power-up state
+recovers within one count. Outputs registered, so PH1/PH2 do not glitch.
+Equations minimized with sympy SOPform; regenerate and check with
+clock_check.py. Largest term count is PH1 at 8, the limit of pin 23.

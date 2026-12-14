@@ -1,0 +1,16 @@
+GAL22V10
+INVTEST
+
+CLK  A    NC3  NC4  NC5  NC6  NC7  NC8  NC9  NC10 NC11 GND
+NC13 NC14 NC15 NC16 NC17 NC18 NC19 NC20 NC21 TOG  Y    VCC
+
+Y     = /A
+TOG.R = /TOG
+
+DESCRIPTION
+T48 write-path test for the ATF22V10C (PAL mode, 5828 fuses).
+Pin 23 Y is pin 2 inverted (combinational). Pin 22 TOG toggles on every
+rising edge of pin 1 (registered, divide-by-2). Power: pin 24 +5 V,
+pin 12 GND. Check with a meter: pin 2 to GND -> pin 23 high, pin 2 to
++5 V -> pin 23 low. Tap pin 1 (or feed the 24.545 MHz can) -> pin 22
+toggles (12.27 MHz on the can).

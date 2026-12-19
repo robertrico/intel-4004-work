@@ -1,0 +1,55 @@
+=== RUN 1 overview 200ns
+CH1: high med 4.80 mean 4.90; low med -10.20 mean -10.12; max 6.0 min -10.6; mid -2.70; samples > 5.5: 7; < -10.5: 2
+  +3.5: falls [-5.2] rises [-1106.1, 442.2] LOW width [447.4] fall-fall [] rise-rise [1548.3]
+  50%: falls [3.7] rises [-1111.2, 436.8] LOW width [433.1] fall-fall [] rise-rise [1548.0]
+  -8.5: falls [10.2] rises [-1115.2, 433.0] LOW width [422.8] fall-fall [] rise-rise [1548.2]
+  fall 90-10 [15.2] rise 10-90 [9.1, 9.1]
+CH2: high med 5.00 mean 5.00; low med -9.80 mean -9.84; max 6.2 min -10.4; mid -2.40; samples > 5.5: 15; < -10.5: 0
+  +3.5: falls [-658.5, 889.2] rises [-211.6, 1336.4] LOW width [446.9, 447.1] fall-fall [1547.8] rise-rise [1548.0]
+  50%: falls [-649.6, 898.7] rises [-215.7, 1332.5] LOW width [433.9, 433.8] fall-fall [1548.2] rise-rise [1548.1]
+  -8.5: falls [-643.0, 905.1] rises [-219.8, 1328.5] LOW width [423.2, 423.3] fall-fall [1548.1] rise-rise [1548.2]
+  fall 90-10 [15.3, 15.7] rise 10-90 [8.0, 7.8]
+gaps +3.5: phi1 rise->phi2 fall [447.6, 447.1]; phi2 rise->phi1 fall [206.4]
+gaps 50%: phi1 rise->phi2 fall [461.7, 461.9]; phi2 rise->phi1 fall [219.3]
+gaps -8.5: phi1 rise->phi2 fall [472.2, 472.1]; phi2 rise->phi1 fall [229.9]
+both below +3.5: 0 both below -2.5: 0 of 1400
+
+=== RUN 4 1us and LONG 200us stats
+periods_1us CH1: n 7000 max 6.2 min -10.6 >5.5: 35 >6.0: 1 <-10.5: 9
+   50%: falls 9 rises 9 | period n 8 mean 1548.13 min 1548.0 max 1548.4 sd 0.15 | low width n 9 mean 433.59 min 433.5 max 433.8 sd 0.10
+   -8.5: falls 9 rises 9 | period n 8 mean 1548.20 min 1547.8 max 1548.5 sd 0.22 | low width n 9 mean 422.78 min 422.6 max 422.9 sd 0.12
+   +3.5: falls 9 rises 9 | period n 8 mean 1548.18 min 1547.8 max 1548.5 sd 0.23 | low width n 9 mean 447.98 min 447.6 max 448.5 sd 0.28
+periods_1us CH2: n 7000 max 6.2 min -10.6 >5.5: 72 >6.0: 10 <-10.5: 6
+   50%: falls 9 rises 9 | period n 8 mean 1548.16 min 1548.0 max 1548.3 sd 0.14 | low width n 9 mean 433.68 min 433.5 max 433.8 sd 0.09
+   -8.5: falls 9 rises 9 | period n 8 mean 1548.15 min 1548.0 max 1548.3 sd 0.13 | low width n 9 mean 423.15 min 423.1 max 423.3 sd 0.08
+   +3.5: falls 9 rises 9 | period n 8 mean 1548.14 min 1547.3 max 1548.6 sd 0.36 | low width n 9 mean 447.00 min 446.6 max 447.6 sd 0.28
+   gaps 50%: phi1 rise->phi2 fall n 8 mean 461.81 min 461.7 max 461.9; phi2 rise->phi1 fall n 9 mean 219.08 min 218.9 max 219.3
+long_200us CH1: n 1400000 max 6.2 min -10.6 >5.5: 6892 >6.0: 46 <-10.5: 1183
+   50%: falls 1809 rises 1809 | period n 1808 mean 1548.15 min 1547.8 max 1548.6 sd 0.13 | low width n 1809 mean 433.60 min 433.2 max 433.9 sd 0.12
+   -8.5: falls 1809 rises 1809 | period n 1808 mean 1548.15 min 1547.6 max 1548.7 sd 0.15 | low width n 1809 mean 422.82 min 422.3 max 423.2 sd 0.14
+   +3.5: falls 1809 rises 1809 | period n 1808 mean 1548.15 min 1547.2 max 1549.3 sd 0.38 | low width n 1809 mean 447.94 min 447.2 max 448.9 sd 0.31
+long_200us CH2: n 1400000 max 6.4 min -10.8 >5.5: 13772 >6.0: 1202 <-10.5: 1302
+   50%: falls 1808 rises 1809 | period n 1807 mean 1548.15 min 1547.8 max 1548.5 sd 0.13 | low width n 1808 mean 433.69 min 433.4 max 434.0 sd 0.10
+   -8.5: falls 1808 rises 1809 | period n 1807 mean 1548.15 min 1547.7 max 1548.7 sd 0.18 | low width n 1808 mean 423.14 min 422.5 max 423.6 sd 0.16
+   +3.5: falls 1808 rises 1809 | period n 1807 mean 1548.15 min 1546.8 max 1549.3 sd 0.42 | low width n 1808 mean 446.89 min 446.1 max 447.8 sd 0.32
+   gaps 50%: phi1 rise->phi2 fall n 1808 mean 461.79 min 461.5 max 462.1; phi2 rise->phi1 fall n 1809 mean 219.07 min 218.8 max 219.4
+
+=== RUN 3 zooms (1 ns step single-channel; 2 ns for 'both')
+phi1 fall top: dt 1.0 ns n 280; settled 4.96; max 5.36 at -20 ns; min -8.00 at 11 ns; peak above settled 0.40; samples > 5.5: 0 (0 ns)
+    samples around pre-fall bump: 4.96 4.96 5.04 4.96 5.04 4.96 5.04 4.96 5.12 5.12 5.28 5.28 5.36 5.20 5.36 5.36 5.28 5.20 5.20 5.12 4.96 4.96
+phi1 fall bottom: dt 1.0 ns n 280; settled -9.96; max 0.92 at -140 ns; min -10.36 at 11 ns; peak below settled 0.40; samples < -10.5: 0 (0 ns); extrema after: [(55, -0.16), (61, -0.16), (65, -0.16), (96, -0.16)]; last beyond +/-0.16 V at 12 ns (peak at 11)
+    samples from 6 ns before min, 1 ns step: -8.76 -9.32 -9.64 -10.04 -10.20 -10.28 -10.36 -10.20 -10.12 -10.12 -10.04 -10.04 -10.04 -10.04 -9.96 -10.04 -9.96 -9.96 -9.96 -9.96 -9.96 -10.04 -10.04 -10.04 -10.04 -10.04 -10.04 -10.04 -10.04 -10.04 -9.96 -9.96 -9.96 -9.96 -9.96 -9.96
+phi1 rise bottom: dt 1.0 ns n 280; settled -9.96; max 0.92 at 4 ns; min -10.28 at -9 ns; peak below settled 0.32; samples < -10.5: 0 (0 ns)
+phi1 rise top: dt 1.0 ns n 280; settled 4.96; max 5.28 at 7 ns; min -8.00 at -140 ns; peak above settled 0.32; samples > 5.5: 0 (0 ns); extrema after peak (t ns, dV): [(13, -0.08), (16, -0.08), (19, -0.08), (21, 0.16), (24, 0.24), (26, 0.32), (28, 0.32), (36, 0.08)]; last sample beyond +/-0.16 V of settled at 108 ns (peak at 7)
+    samples from 6 ns before peak, 1 ns step: 2.64 3.44 4.00 4.56 4.96 5.12 5.28 5.28 5.20 5.12 5.04 4.96 4.88 4.96 4.96 4.88 4.96 4.96 4.88 5.04 5.12 5.12 5.12 5.20 5.20 5.28 5.20 5.28 5.20 5.12 5.12 4.96 4.96 4.96 4.96 5.04 4.88 4.96 4.96 5.04 5.04 4.88 5.04 5.04 4.96 4.96
+phi2 fall top: dt 1.0 ns n 280; settled 4.96; max 5.36 at -18 ns; min -8.00 at 12 ns; peak above settled 0.40; samples > 5.5: 0 (0 ns)
+    samples around pre-fall bump: 4.96 4.96 4.96 5.04 5.04 4.96 5.04 5.04 5.12 5.20 5.28 5.28 5.36 5.36 5.36 5.28 5.28 5.28 5.04 4.96 4.88 4.72
+phi2 fall bottom: dt 1.0 ns n 280; settled -9.80; max 0.92 at -140 ns; min -10.52 at 11 ns; peak below settled 0.72; samples < -10.5: 1 (1 ns); extrema after: [(21, 0.16), (26, -0.08), (31, -0.08), (35, 0.08), (39, 0.08), (42, 0.16), (46, 0.08), (49, 0.08)]; last beyond +/-0.16 V at 42 ns (peak at 11)
+    samples from 6 ns before min, 1 ns step: -8.68 -9.24 -9.64 -10.12 -10.36 -10.36 -10.52 -10.44 -10.28 -10.12 -10.12 -9.96 -9.96 -9.88 -9.80 -9.72 -9.64 -9.80 -9.80 -9.80 -9.80 -9.88 -9.88 -9.88 -9.88 -9.80 -9.88 -9.88 -9.88 -9.80 -9.72 -9.72 -9.80 -9.80 -9.72 -9.80
+phi2 rise bottom: dt 1.0 ns n 280; settled -9.88; max 0.92 at 4 ns; min -10.12 at -8 ns; peak below settled 0.24; samples < -10.5: 0 (0 ns)
+phi2 rise top: dt 1.0 ns n 280; settled 4.96; max 6.00 at 7 ns; min -8.00 at -140 ns; peak above settled 1.04; samples > 5.5: 5 (5 ns); extrema after peak (t ns, dV): [(16, -0.16), (18, -0.24), (23, 0.16), (26, 0.32), (32, 0.16), (38, -0.08), (47, 0.08), (53, 0.16)]; last sample beyond +/-0.16 V of settled at 110 ns (peak at 7)
+    samples from 6 ns before peak, 1 ns step: 2.24 3.44 4.32 4.96 5.44 5.84 6.00 6.00 5.76 5.68 5.44 5.28 5.04 4.96 4.96 4.80 4.88 4.72 4.88 4.88 4.96 4.96 5.12 5.12 5.20 5.28 5.28 5.28 5.28 5.20 5.04 5.12 5.04 4.96 4.96 4.96 4.96 4.88 4.88 4.88 4.88 4.88 4.88 4.88 4.88 4.96
+both_phi2rise_top: victim CH1 settled 4.96, min 3.92 at -2 ns, max 6.00 at 8 ns, samples > 5.5: 4 (x2 ns); aggressor CH2 settled 4.96 max 6.08 at 8 ns, samples > 5.5: 3
+    victim samples -20..+60 ns, 2 ns step: 4.96 4.96 4.96 4.96 5.04 4.96 4.72 4.40 4.00 3.92 4.00 4.64 5.36 5.84 6.00 6.00 5.60 5.20 4.88 4.80 4.88 5.12 5.12 5.12 5.12 5.12 5.12 5.04 4.96 4.80 4.80 4.88 4.96 4.96 4.88 4.96 4.96 5.04 4.96 5.04 5.04
+both_phi1rise_top: victim CH2 settled 4.96, min 3.84 at -2 ns, max 6.00 at 8 ns, samples > 5.5: 4 (x2 ns); aggressor CH1 settled 5.04 max 5.28 at 28 ns, samples > 5.5: 0
+    victim samples -20..+60 ns, 2 ns step: 4.96 4.96 4.96 5.04 5.04 4.80 4.56 4.24 4.00 3.84 4.16 5.04 5.60 5.92 6.00 5.76 5.44 5.12 4.88 4.80 4.96 5.04 5.12 5.12 5.12 5.12 5.12 5.04 4.88 4.80 4.80 4.88 4.96 4.96 4.88 4.96 4.96 5.04 5.04 5.04 4.96

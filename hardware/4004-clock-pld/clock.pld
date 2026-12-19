@@ -10,8 +10,8 @@ Q2.R = /Q1 * Q2 * /Q5 + Q0 * Q1 * /Q2 * /Q5 + /Q0 * Q2 * /Q3 * /Q5 + /Q0 * Q2 * 
 Q3.R = /Q1 * Q3 * /Q5 + /Q2 * Q3 * /Q5 + /Q0 * Q3 * /Q4 * /Q5 + /Q0 * Q3 * /Q5 * /S + Q0 * Q1 * Q2 * /Q3 * /Q5
 Q4.R = /Q1 * Q4 * /Q5 + /Q2 * Q4 * /Q5 + /Q3 * Q4 * /Q5 + /Q0 * Q4 * /Q5 * /S + Q0 * Q1 * Q2 * Q3 * /Q4 * /Q5
 Q5.R = /Q2 * /Q3 * /Q4 * Q5 * /S + Q0 * Q1 * Q2 * Q3 * Q4 * /Q5 * /S + /Q0 * /Q1 * /Q3 * /Q4 * Q5 * /S
-PH1.R = Q3 * Q5 + Q4 * Q5 + Q5 * S + Q0 * Q2 * Q5 + Q1 * Q2 * Q5 + Q1 * Q2 * Q3 * Q4 * S + /Q3 * /Q4 * /Q5 + /Q1 * /Q2 * /Q4 * /Q5 * /S
-PH2.R = Q3 * Q4 * /Q5 * /S + Q0 * Q2 * Q4 * /Q5 * /S + Q0 * /Q3 * Q4 * /Q5 * S + Q1 * Q2 * Q4 * /Q5 * /S + Q1 * /Q3 * Q4 * /Q5 * S + Q2 * /Q3 * Q4 * /Q5 * S + /Q1 * /Q2 * Q3 * Q4 * /Q5
+/PH1.R = Q3 * Q5 + Q4 * Q5 + Q5 * S + Q0 * Q2 * Q5 + Q1 * Q2 * Q5 + Q1 * Q2 * Q3 * Q4 * S + /Q3 * /Q4 * /Q5 + /Q1 * /Q2 * /Q4 * /Q5 * /S
+/PH2.R = Q3 * Q4 * /Q5 * /S + Q0 * Q2 * Q4 * /Q5 * /S + Q0 * /Q3 * Q4 * /Q5 * S + Q1 * Q2 * Q4 * /Q5 * /S + Q1 * /Q3 * Q4 * /Q5 * S + Q2 * /Q3 * Q4 * /Q5 * S + /Q1 * /Q2 * Q3 * Q4 * /Q5
 
 DESCRIPTION
 4004 two-phase clock, ATF22V10C on 4004-clock-shifted.kicad_sch.
@@ -19,6 +19,12 @@ Build: galette clock.pld, then jed_pal.py clock.jed clock_pal.jed,
 then minipro -p ATF22V10C -w clock_pal.jed (5828 fuses, PAL mode).
 
 All outputs registered on CLK (pin 1) rising edge.
+PH1 (pin 23) and PH2 (pin 22) are active LOW: the pin is low while the
+phase is active. A 74HC14 inverter sits between each pin and its stage
+(C12/C13 node, TP0606 gate), so stage input high = phase active = clock
+line at -10 V. Registers clear at power-up, so both pins start high and
+both clock lines start inactive (+5 V). The equations and tables below
+are for the registered phase signal (1 = active).
 S (pin 2): 0 = 24.545 MHz can (J3 open, R3 pulls low)
            1 = 20 MHz can (J3 fitted to +5V)
 

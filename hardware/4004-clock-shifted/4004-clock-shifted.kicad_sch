@@ -6466,6 +6466,22 @@
 		(at 116.84 99.06)
 		(uuid "53d2a7c4-338b-4637-abed-22cfe010ffea")
 	)
+	(no_connect
+		(at 149.86 101.6)
+		(uuid "d385fc06-23c4-4e80-8e6c-35805d0bb992")
+	)
+	(no_connect
+		(at 149.86 111.76)
+		(uuid "7740c32f-735a-41e3-b4be-4105d938507a")
+	)
+	(no_connect
+		(at 172.72 101.6)
+		(uuid "0a4a226d-f217-4585-a612-5f91d1a5bf9c")
+	)
+	(no_connect
+		(at 172.72 111.76)
+		(uuid "d91b0b66-d0f8-47b3-bf94-631c79731615")
+	)
 	(wire
 		(pts
 			(xy 143.51 151.13)
@@ -7148,6 +7164,90 @@
 		)
 		(uuid "9a538c71-9ca0-49ce-9d78-a7dbe651d742")
 	)
+	(wire
+		(pts
+			(xy 116.84 76.2)
+			(xy 134.62 76.2)
+		)
+		(uuid "88fef75c-f8e7-47ab-813d-faa0c04ee4e3")
+	)
+	(wire
+		(pts
+			(xy 116.84 78.74)
+			(xy 125.73 78.74)
+		)
+		(uuid "590fe123-3b2c-48d7-b933-6a8f0824a639")
+	)
+	(wire
+		(pts
+			(xy 125.73 78.74)
+			(xy 125.73 88.9)
+		)
+		(uuid "f79d8047-1ee4-46a9-aa76-97bb0cd2f86a")
+	)
+	(wire
+		(pts
+			(xy 125.73 88.9)
+			(xy 134.62 88.9)
+		)
+		(uuid "3bd20948-877d-472b-bf21-8362fbe4cc3f")
+	)
+	(wire
+		(pts
+			(xy 134.62 101.6)
+			(xy 132.08 101.6)
+		)
+		(uuid "38bc096e-4259-46a9-a124-3c02b568377f")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6)
+			(xy 132.08 104.14)
+		)
+		(uuid "5954b1f6-3a86-4974-a98a-81f07edf3594")
+	)
+	(wire
+		(pts
+			(xy 134.62 111.76)
+			(xy 132.08 111.76)
+		)
+		(uuid "391a17da-5d01-4aac-9d5d-cdcd4d59a234")
+	)
+	(wire
+		(pts
+			(xy 132.08 111.76)
+			(xy 132.08 114.3)
+		)
+		(uuid "1e39e1c8-de6a-4c6e-a95c-74e3e28b9431")
+	)
+	(wire
+		(pts
+			(xy 157.48 101.6)
+			(xy 154.94 101.6)
+		)
+		(uuid "d1a5a2d4-5b0a-4e24-8e32-3e530f5393f7")
+	)
+	(wire
+		(pts
+			(xy 154.94 101.6)
+			(xy 154.94 104.14)
+		)
+		(uuid "19df63ed-d40d-4feb-9f6f-503ed2f55636")
+	)
+	(wire
+		(pts
+			(xy 157.48 111.76)
+			(xy 154.94 111.76)
+		)
+		(uuid "4aa0bec7-cd65-4e74-b9f4-b82c1561df72")
+	)
+	(wire
+		(pts
+			(xy 154.94 111.76)
+			(xy 154.94 114.3)
+		)
+		(uuid "d768c07e-938b-42ad-b2d7-01532caaabbb")
+	)
 	(text "Clock generator (ATF22V10C, +5V) and discrete 5V/-10V shifting"
 		(at 300.736 257.81 0)
 		(effects
@@ -7248,16 +7348,6 @@
 		)
 		(uuid "d812bdb9-b57b-4c17-bc92-c2d1e3ff20a0")
 	)
-	(text "PH1 = pin 23, PH2 = pin 22. High = phase active (clock at -10 V). S = pin 2. Unused inputs to GND."
-		(at 16 30 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "827e3698-7603-44a2-9faf-62ca693a58f1")
-	)
 	(text "  S = 0 (J3 open, R3 pulls low): 24.545 MHz, N = 38, W = 11, G = 11.   S = 1 (J3 fitted): 20 MHz, N = 31, W = 9, G = 9."
 		(at 16 39 0)
 		(effects
@@ -7267,6 +7357,16 @@
 			(justify left bottom)
 		)
 		(uuid "34d6698e-61ac-47b5-89c6-60925f187d95")
+	)
+	(text "  NEXT = (CNT >= N-1) ? 0 : CNT + 1;   CNT <= NEXT   (6-bit counter on pins 14-19, Q0-Q5; any start state recovers)"
+		(at 16 42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "930a7080-8ac0-4fc7-9024-5c3fc59f0e14")
 	)
 	(label "DOUT2"
 		(at 130.81 210.82 0)
@@ -7378,6 +7478,26 @@
 		)
 		(uuid "7ec3f8c5-5b65-4d3c-a82b-a924706cfe5e")
 	)
+	(label "PH1_N"
+		(at 119.38 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58698b1a-df6a-484e-958b-a433197bd971")
+	)
+	(label "PH2_N"
+		(at 127 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "284f4a7e-4b6e-4998-bfd8-762768590e86")
+	)
 	(global_label "PH1"
 		(shape input)
 		(at 118.11 143.51 180)
@@ -7424,30 +7544,35 @@
 	)
 	(global_label "PH1"
 		(shape output)
-		(at 116.84 76.2 0)
+		(at 149.86 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "63c3bccf-0501-4289-8277-99c2b6c12ea2")
+		(uuid "6843f59a-1164-4c74-85e9-549b023fd8a9")
 	)
 	(global_label "PH2"
 		(shape output)
-		(at 116.84 78.74 0)
+		(at 149.86 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "27ebb337-0f91-4549-aad1-66b5879adf6b")
+		(uuid "0f854227-ddca-49cb-bc41-22b0ca9f56e0")
 	)
-  (text "  NEXT = (CNT >= N-1) ? 0 : CNT + 1;   CNT <= NEXT   (6-bit counter on pins 14-19, Q0-Q5; any start state recovers)"
-    (at 16 42 0)
+  (text "PH1_N = pin 23, PH2_N = pin 22, active LOW. U3 (74HC14) inverts each: PH1/PH2 high = phase active (clock at -10 V). S = pin 2. Unused inputs to GND."
+    (at 16 30 0)
+    (effects (font (size 1.5 1.5)) (justify left bottom))
+    (uuid "cbef28ec-8b14-44fe-936c-031ea2cc163c")
+  )
+  (text "U3 74HC14 buffers the PLD: the ATF22V10C pin sagged to ~3.2 V under the TP0606 + BS170 Miller load (80 ns fall). U3 mounted off the board edge. C16 on U3 pins 7/14. C17 at Q1 source to GND."
+    (at 121.92 63.5 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid "930a7080-8ac0-4fc7-9024-5c3fc59f0e14")
+    (uuid "b6fa4480-f680-43ef-92d8-7528d216bead")
   )
 	(symbol
 		(lib_id "Diode:1N4148")
@@ -10748,6 +10873,1160 @@
 			(project "4004-clock-shifted"
 				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 142.24 76.2 0)
+		(unit 2)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd12e073-738b-4d56-9467-410d9b23dfd6")
+		(property "Reference" "U3"
+			(at 142.24 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 142.24 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 142.24 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 142.24 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 142.24 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 142.24 88.9 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b3d726a8-77c0-45d9-8778-355a22c99cec")
+		(property "Reference" "U3"
+			(at 142.24 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 142.24 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 142.24 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 142.24 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 142.24 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 142.24 101.6 0)
+		(unit 3)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5a064bba-dcf2-4855-a6b7-0a704620b3dc")
+		(property "Reference" "U3"
+			(at 142.24 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 142.24 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 142.24 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 142.24 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 142.24 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 142.24 111.76 0)
+		(unit 4)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0e947f68-51af-414e-abe2-059774b72121")
+		(property "Reference" "U3"
+			(at 142.24 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 142.24 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 142.24 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 142.24 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 142.24 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 165.1 101.6 0)
+		(unit 5)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cb45aadb-587c-4567-8b1e-b62398bfde92")
+		(property "Reference" "U3"
+			(at 165.1 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 165.1 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 165.1 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 165.1 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 165.1 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 165.1 111.76 0)
+		(unit 6)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16a58ba9-1791-4e17-a545-ca5627048e99")
+		(property "Reference" "U3"
+			(at 165.1 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 165.1 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 165.1 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 165.1 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 165.1 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 6)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 185.42 88.9 0)
+		(unit 7)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4e440b3-ed0c-45f1-924c-d4e9c77adec5")
+		(property "Reference" "U3"
+			(at 185.42 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 185.42 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 185.42 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 185.42 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 185.42 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "U3")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 200.66 88.9 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9aead5a3-c39f-4ec6-a715-e3ee4544f7a6")
+		(property "Reference" "C16"
+			(at 201.295 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 201.295 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 200.66 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 200.66 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 148.59 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "573defd1-4a09-46f4-ad10-862492def9f1")
+		(property "Reference" "C17"
+			(at 149.225 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 149.225 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 148.59 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 148.59 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 185.42 76.2 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2e8793ee-5353-4181-a6d9-9a4ecbfa8e4a")
+		(property "Reference" "#PWR012"
+			(at 185.42 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 185.42 72.644 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 185.42 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 101.6 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "260f3156-821b-4798-855a-72efbf72a0a7")
+		(property "Reference" "#PWR015"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 200.66 85.09 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39b3a53f-91f6-44c9-8b45-708f7b683bb7")
+		(property "Reference" "#PWR016"
+			(at 200.66 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 200.66 81.534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 85.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 85.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 200.66 85.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 92.71 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "021ef4ea-aefb-4ae5-8f20-f3e0592858e0")
+		(property "Reference" "#PWR019"
+			(at 200.66 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 148.59 132.08 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "308cf89d-9ed8-45d4-b515-ac7a82388a15")
+		(property "Reference" "#PWR022"
+			(at 148.59 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 148.59 128.524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 148.59 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 148.59 139.7 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f7ee8c8-f819-4faf-976d-2adddfd81240")
+		(property "Reference" "#PWR023"
+			(at 148.59 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 104.14 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b77ffb4c-6d57-47b5-be46-794eb669c214")
+		(property "Reference" "#PWR024"
+			(at 132.08 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 114.3 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "40272f59-a40f-4120-a18f-c339b218057e")
+		(property "Reference" "#PWR029"
+			(at 132.08 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 104.14 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f517ea93-b523-4d78-a8ed-01c3ece77fca")
+		(property "Reference" "#PWR030"
+			(at 154.94 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 114.3 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6076e334-0c3a-4d6c-911b-6aa6cb8c7a46")
+		(property "Reference" "#PWR031"
+			(at 154.94 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 114.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "4004-clock-shifted"
+				(path "/230f0e2d-d6ee-421e-af6b-9d66de40b094"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)

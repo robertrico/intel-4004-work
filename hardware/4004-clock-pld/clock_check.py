@@ -4,8 +4,8 @@
 1. Simulates the equations in clock.pld for S=0 (24.545 MHz) and S=1 (20 MHz):
    period, PH1/PH2 widths, both gaps, and recovery from every start state.
 2. Decodes the AND array of clock_pal.jed back to sum-of-products with the
-   ATF22V10C fuse layout, checks every used macrocell is registered and
-   active-high, and checks the decode gives the same truth table as clock.pld.
+   ATF22V10C fuse layout, checks every used macrocell is registered, Q0-Q5
+   active-high and PH1/PH2 active-low, and checks the decode gives the same truth table as clock.pld.
 
 Run: python3 clock_check.py   (exit 0 = pass)
 """
@@ -15,12 +15,13 @@ from pathlib import Path
 HERE = Path(__file__).parent
 SPEC = {0: dict(N=38, W=11, G=11, ns=1e3 / 24.545), 1: dict(N=31, W=9, G=9, ns=50.0)}
 OUTS = ["Q0", "Q1", "Q2", "Q3", "Q4", "Q5", "PH1", "PH2"]
+ACTIVE_LOW = {"PH1", "PH2"}  # pins 23/22 inverted: a 74HC14 follows each one
 
 
 def parse_pld(path):
     eqs = {}
     for line in path.read_text().splitlines():
-        m = re.match(r"\s*(\w+)\.R\s*=\s*(.+)", line)
+        m = re.match(r"\s*/?(\w+)\.R\s*=\s*(.+)", line)
         if m:
             eqs[m.group(1)] = [[l.strip() for l in t.split("*")] for t in m.group(2).split("+")]
     return eqs
@@ -100,8 +101,10 @@ def decode_jed(path, pinname):
     # carry the opposite literal (galette swaps them to compensate).
     mode = {pin: (f[5808 + 2 * k], f[5809 + 2 * k]) for k, pin in enumerate(range(23, 13, -1))}
     for pin in range(23, 13, -1):
-        if pinname.get(pin) in OUTS and mode[pin] != (1, 0):
-            raise SystemExit(f"pin {pin}: S0/S1 = {mode[pin]}, want (1, 0) active-high registered")
+        want = (0, 0) if pinname.get(pin) in ACTIVE_LOW else (1, 0)
+        if pinname.get(pin) in OUTS and mode[pin] != want:
+            raise SystemExit(f"pin {pin}: S0/S1 = {mode[pin]}, want {want} registered "
+                             f"{'active-low' if want[0] == 0 else 'active-high'}")
     reg = {p for p, (_, s1) in mode.items() if s1 == 0}
     r = 1
     eqs = {}

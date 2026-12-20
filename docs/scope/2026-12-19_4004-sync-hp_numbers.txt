@@ -1,0 +1,28 @@
+=== OVERVIEW 5 us/div, 5 V/div (0.2 V step), 1 GSa/s, time = row index x 1 ns
+n 70000 high median 4.80 low median -7.40 max 5.4 min -9.0; most common levels (V,count): [(4.8, 37431), (5.0, 21780), (-7.2, 3087), (-7.4, 1846), (-8.8, 1774), (4.6, 1380)]
+falls [10230.2, 22615.8, 35001.2, 47386.2, 59770.8]
+rises [11791.2, 24175.5, 36560.5, 48947.2, 61332.5]
+period (fall-fall) [12385.5, 12385.5, 12385.0, 12384.5] mean 12385.1 min 12384.5 max 12385.5 ns -> 80.742 kHz; low width 50% [1561.0, 1559.8, 1559.2, 1560.9, 1561.8]; samples >5.5 V: 0
+
+=== PULSE 200 ns/div, 2 V/div offset +2 V (0.08 V step), 1 GSa/s, time = row index x 1 ns, trigger (falling -1.1 V) at 350 ns
+n 2800 high before 4.96 high after 4.96 max 5.36 at 559 ns min -8.80 at 1701 ns; samples >5.5 V: 0
+levels inside the pulse (V,count): [(-7.2, 640), (-8.72, 237), (-7.12, 165), (-7.28, 157), (-8.64, 121), (-8.8, 53)]
+  threshold   3.50 V: falls [667.1] rises [2279.9] width [1612.8]
+  threshold  -1.92 V: falls [702.8] rises [2257.5] width [1554.8]
+  threshold  -2.50 V: falls [706.1] rises [2254.9] width [1548.8]
+  threshold  -5.00 V: falls [722.2] rises [2243.2] width [1521.0]
+  threshold  -7.00 V: falls [758.5, 1448.5, 2196.2] rises [760.5, 1447.8, 2195.5] width [2.0, 747.0]
+  threshold  -8.00 V: falls [1675.0] rises [2103.5] width [428.5]
+  threshold  -8.50 V: falls [1682.6] rises [1683.8, 2098.9] width [1.1]
+  threshold  -8.80 V: falls [] rises [] width []
+  first-step level -7.20 V: 90% 3.74 10% -5.98; fall 90-10 [69.6]; rise 10-90 [44.5]
+  every 20 ns from 0: 4.96 4.96 4.96 4.96 4.96 4.96 4.88 4.80 4.80 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 5.28 4.96 4.96 4.96 4.56 3.92 2.40 -1.44 -4.72 -6.48 -7.04 -7.20 -7.20 -7.20 -7.20 -7.12 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.28 -7.12 -7.28 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.20 -7.28 -7.20 -7.20 -7.28 -7.20 -7.12 -7.12 -7.12 -7.20 -7.20 -7.20 -7.20 -7.20 -7.12 -7.20 -8.40 -8.72 -8.72 -8.80 -8.72 -8.72 -8.72 -8.80 -8.72 -8.72 -8.72 -8.64 -8.64 -8.72 -8.72 -8.64 -8.72 -8.72 -8.72 -8.64 -8.72 -8.40 -7.20 -7.20 -7.12 -7.12 -7.04 -7.04 -5.52 -1.28 3.52 4.88 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 4.96 5.04 4.88 4.88 4.96 4.88 4.96 4.88 4.96 4.96 4.96 4.96
+
+=== LONG 1 ms/div, 14 ms, 1 GSa/s, 5 V/div (0.2 V step), time = row index x 1 ns
+n 14000000 falling edges 1135 rising 1155 periods 1134
+period mean 12341.54 min 1553.0 max 12387.0 stdev 648.42 ns -> 81.0272 kHz; expected 12385.6 (8 x 1548.2), diff -44.06 ns; 8 x 1548.15 = 12385.2
+periods outside mean +/- 20 ns: 1134; shorter than 0.5x: 4; longer than 1.5x: 0
+low width at -2 V: mean -134272.4 min -233767.0 max 1555.5 stdev 65013.83 n 1135
+max 5.6 min -9.2; samples >5.5 V: 9; levels (V,count): [(4.8, 7349158), (5.0, 4286368), (-7.2, 686422), (-7.4, 421944), (-8.8, 405505), (4.6, 278404)]
+sync raw runs 1131 pulses 1131 period mean 12385.22 min 12384 max 12386 sd 0.42; width mean 1546.5 min 1546 max 1547 sd 0.50; max 5.44 min -8.96; >5.5: 0 rel to next fall []; count of 5.4 V samples 31514
+sync-hp raw runs 1159 pulses 1131 period mean 12385.22 min 12384 max 12387 sd 0.65; width mean 1553.8 min 1551 max 1555 sd 0.62; max 5.6 min -9.2; >5.5: 9 rel to next fall [-802, -8543, -6995, -2351, -803, -5447, -6995, -5447, -7882]; count of 5.4 V samples 46338
